@@ -1,0 +1,360 @@
+{
+  "nodes": [
+    {
+      "id": "file:16-透视校正/gpu/clipper.cpp",
+      "type": "file",
+      "name": "clipper.cpp",
+      "filePath": "16-透视校正/gpu/clipper.cpp",
+      "summary": "Clipper 类的实现，使用 Sutherland-Hodgman 算法对图元进行裁剪空间裁剪，处理三角形和线段与六个裁剪平面的相交测试。",
+      "tags": ["clipping", "gpu-pipeline", "sutherland-hodgman"],
+      "complexity": "moderate",
+      "languageNotes": "Sutherland-Hodgman 是经典的多边形裁剪算法，通过依次对六个裁剪平面（近、远、左、右、上、下）进行裁剪，逐步生成裁剪后的多边形。"
+    },
+    {
+      "id": "file:16-透视校正/gpu/clipper.h",
+      "type": "file",
+      "name": "clipper.h",
+      "filePath": "16-透视校正/gpu/clipper.h",
+      "summary": "Clipper 类的头文件，定义裁剪器接口，提供裁剪空间裁剪和 Sutherland-Hodgman 算法方法。",
+      "tags": ["type-definition", "clipping", "gpu-pipeline"],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:16-透视校正/gpu/clipper.h:Clipper",
+      "type": "class",
+      "name": "Clipper",
+      "filePath": "16-透视校正/gpu/clipper.h",
+      "lineRange": [4, 14],
+      "summary": "裁剪器类，实现 Sutherland-Hodgman 多边形裁剪算法，对图元进行视锥体六个面的裁剪测试。",
+      "tags": ["clipping", "gpu-pipeline", "geometry-processing"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:16-透视校正/gpu/clipper.cpp:doClipSpace",
+      "type": "function",
+      "name": "doClipSpace",
+      "filePath": "16-透视校正/gpu/clipper.cpp",
+      "lineRange": [4, 49],
+      "summary": "裁剪空间裁剪入口函数，根据绘制模式（三角形或线段）对图元进行裁剪，支持退化三角形拆分为线段的处理。",
+      "tags": ["clipping", "gpu-pipeline", "entry-point"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:16-透视校正/gpu/clipper.cpp:sutherlandHodgman",
+      "type": "function",
+      "name": "sutherlandHodgman",
+      "filePath": "16-透视校正/gpu/clipper.cpp",
+      "lineRange": [52, 124],
+      "summary": "Sutherland-Hodgman 裁剪算法核心实现，依次对六个裁剪平面执行内外测试和交点计算，生成裁剪后的多边形顶点列表。",
+      "tags": ["clipping", "algorithm", "sutherland-hodgman"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:16-透视校正/gpu/clipper.cpp:intersect",
+      "type": "function",
+      "name": "intersect",
+      "filePath": "16-透视校正/gpu/clipper.cpp",
+      "lineRange": [131, 143],
+      "summary": "计算线段与裁剪平面的交点，通过线性插值计算交点处的位置和属性值。",
+      "tags": ["clipping", "geometry", "intersection"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:16-透视校正/gpu/raster.cpp",
+      "type": "file",
+      "name": "raster.cpp",
+      "filePath": "16-透视校正/gpu/raster.cpp",
+      "summary": "Raster 类的实现，提供线段和三角形的光栅化算法，使用 Bresenham 画线算法和重心坐标法进行像素级别的属性插值。",
+      "tags": ["rasterization", "gpu-pipeline", "bresenham", "barycentric"],
+      "complexity": "complex",
+      "languageNotes": "线段光栅化使用 Bresenham 算法，三角形光栅化使用重心坐标法（barycentric coordinates）进行属性插值，这是软件光栅化器的经典实现方式。"
+    },
+    {
+      "id": "file:16-透视校正/gpu/raster.h",
+      "type": "file",
+      "name": "raster.h",
+      "filePath": "16-透视校正/gpu/raster.h",
+      "summary": "Raster 类的头文件，定义光栅化器接口，提供线段和三角形的光栅化及插值方法。",
+      "tags": ["type-definition", "rasterization", "gpu-pipeline"],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:16-透视校正/gpu/raster.h:Raster",
+      "type": "class",
+      "name": "Raster",
+      "filePath": "16-透视校正/gpu/raster.h",
+      "lineRange": [9, 38],
+      "summary": "光栅化器类，实现线段和三角形的光栅化，将几何图元转换为像素片段，支持顶点属性的重心坐标插值。",
+      "tags": ["rasterization", "gpu-pipeline", "geometry-processing"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:16-透视校正/gpu/raster.cpp:rasterize",
+      "type": "function",
+      "name": "rasterize",
+      "filePath": "16-透视校正/gpu/raster.cpp",
+      "lineRange": [10, 28],
+      "summary": "光栅化入口函数，根据绘制模式分发到线段光栅化或三角形光栅化流程。",
+      "tags": ["rasterization", "entry-point", "dispatch"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:16-透视校正/gpu/raster.cpp:rasterizeLine",
+      "type": "function",
+      "name": "rasterizeLine",
+      "filePath": "16-透视校正/gpu/raster.cpp",
+      "lineRange": [30, 107],
+      "summary": "线段光栅化实现，使用 Bresenham 算法逐像素生成片段，支持任意斜率的线段并进行属性插值。",
+      "tags": ["rasterization", "bresenham", "line-drawing"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:16-透视校正/gpu/raster.cpp:interpolantTriangle",
+      "type": "function",
+      "name": "interpolantTriangle",
+      "filePath": "16-透视校正/gpu/raster.cpp",
+      "lineRange": [174, 203],
+      "summary": "三角形属性插值函数，使用重心坐标计算三角形内部任意点的颜色、UV 坐标和深度值。",
+      "tags": ["interpolation", "barycentric", "rasterization"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:16-透视校正/gpu/raster.cpp:rasterizeTriangle",
+      "type": "function",
+      "name": "rasterizeTriangle",
+      "filePath": "16-透视校正/gpu/raster.cpp",
+      "lineRange": [130, 172],
+      "summary": "三角形光栅化实现，遍历包围盒内的每个像素，使用重心坐标法判断是否在三角形内并进行属性插值。",
+      "tags": ["rasterization", "triangle", "barycentric"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:16-透视校正/gpu/shader.cpp",
+      "type": "file",
+      "name": "shader.cpp",
+      "filePath": "16-透视校正/gpu/shader.cpp",
+      "summary": "Shader 基类的工具函数实现，提供从 VBO 中按属性位置提取顶点向量数据的通用方法。",
+      "tags": ["shader", "utility", "attribute-fetching"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:16-透视校正/gpu/shader.h",
+      "type": "file",
+      "name": "shader.h",
+      "filePath": "16-透视校正/gpu/shader.h",
+      "summary": "Shader 基类的头文件，定义着色器抽象接口，声明顶点着色器和片段着色器的虚函数。",
+      "tags": ["type-definition", "shader", "abstract-interface"],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:16-透视校正/gpu/shader.h:Shader",
+      "type": "class",
+      "name": "Shader",
+      "filePath": "16-透视校正/gpu/shader.h",
+      "lineRange": [6, 35],
+      "summary": "着色器基类，定义顶点着色器和片段着色器的虚函数接口，提供向量提取和颜色转换的工具方法。",
+      "tags": ["shader", "abstract-interface", "gpu-pipeline"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:16-透视校正/gpu/shader.cpp:getVector",
+      "type": "function",
+      "name": "getVector",
+      "filePath": "16-透视校正/gpu/shader.cpp",
+      "lineRange": [10, 43],
+      "summary": "从绑定的 VBO 中提取指定属性位置的顶点数据，根据属性分量数返回对应的向量值。",
+      "tags": ["shader", "attribute-fetching", "utility"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:16-透视校正/gpu/shader/defaultShader.cpp",
+      "type": "file",
+      "name": "defaultShader.cpp",
+      "filePath": "16-透视校正/gpu/shader/defaultShader.cpp",
+      "summary": "DefaultShader 的实现，提供默认的顶点着色器（MVP 变换和透视校正准备）和片段着色器（颜色输出）。",
+      "tags": ["shader", "vertex-shader", "fragment-shader", "mvp-transform"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:16-透视校正/gpu/shader/defaultShader.h",
+      "type": "file",
+      "name": "defaultShader.h",
+      "filePath": "16-透视校正/gpu/shader/defaultShader.h",
+      "summary": "DefaultShader 类的头文件，定义默认着色器，继承自 Shader 基类，包含模型、视图和投影矩阵属性。",
+      "tags": ["type-definition", "shader", "mvp-transform"],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:16-透视校正/gpu/shader/defaultShader.h:DefaultShader",
+      "type": "class",
+      "name": "DefaultShader",
+      "filePath": "16-透视校正/gpu/shader/defaultShader.h",
+      "lineRange": [5, 46],
+      "summary": "默认着色器类，继承 Shader 基类，实现标准的 MVP 矩阵变换和简单的颜色输出，包含透视校正所需的 1/w 计算。",
+      "tags": ["shader", "mvp-transform", "perspective-correction"],
+      "complexity": "moderate",
+      "languageNotes": "顶点着色器中计算的 mOneOverW（1/w）是透视校正的关键，用于在光栅化阶段对颜色和 UV 等属性进行正确的透视插值。"
+    },
+    {
+      "id": "function:16-透视校正/gpu/shader/defaultShader.cpp:vertexShader",
+      "type": "function",
+      "name": "vertexShader",
+      "filePath": "16-透视校正/gpu/shader/defaultShader.cpp",
+      "lineRange": [8, 44],
+      "summary": "默认顶点着色器实现，执行模型-视图-投影矩阵变换，提取顶点位置、颜色和 UV 属性，并计算透视校正因子 1/w。",
+      "tags": ["vertex-shader", "mvp-transform", "perspective-correction"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:16-透视校正/gpu/shader/defaultShader.cpp:fragmentShader",
+      "type": "function",
+      "name": "fragmentShader",
+      "filePath": "16-透视校正/gpu/shader/defaultShader.cpp",
+      "lineRange": [49, 57],
+      "summary": "默认片段着色器实现，将插值后的颜色向量转换为 RGBA 像素颜色输出。",
+      "tags": ["fragment-shader", "color-output", "gpu-pipeline"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:16-透视校正/gpu/vao.cpp",
+      "type": "file",
+      "name": "vao.cpp",
+      "filePath": "16-透视校正/gpu/vao.cpp",
+      "summary": "VertexArrayObject 类的实现，管理顶点属性绑定映射表，支持属性设置、查询和调试打印。",
+      "tags": ["gpu-resource", "vertex-array", "attribute-binding"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:16-透视校正/gpu/vao.h",
+      "type": "file",
+      "name": "vao.h",
+      "filePath": "16-透视校正/gpu/vao.h",
+      "summary": "VertexArrayObject 类的头文件，定义顶点数组对象接口，管理顶点属性绑定描述的映射关系。",
+      "tags": ["type-definition", "vertex-array", "gpu-resource"],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:16-透视校正/gpu/vao.h:VertexArrayObject",
+      "type": "class",
+      "name": "VertexArrayObject",
+      "filePath": "16-透视校正/gpu/vao.h",
+      "lineRange": [5, 20],
+      "summary": "顶点数组对象类，模拟 OpenGL 的 VAO，维护属性位置到 BindingDescription 的映射表。",
+      "tags": ["gpu-resource", "vertex-array", "opengl-simulation"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:16-透视校正/main.cpp",
+      "type": "file",
+      "name": "main.cpp",
+      "filePath": "16-透视校正/main.cpp",
+      "summary": "程序入口文件，演示完整的透视校正渲染流程：初始化 GPU、准备顶点数据和着色器、执行渲染循环并将结果输出到 Slint UI。",
+      "tags": ["entry-point", "demo", "rendering", "perspective-correction"],
+      "complexity": "complex",
+      "languageNotes": "使用 Slint 框架创建窗口并显示渲染结果，通过定时器驱动渲染循环，演示了软件光栅化器与 UI 框架的集成方式。"
+    },
+    {
+      "id": "function:16-透视校正/main.cpp:main",
+      "type": "function",
+      "name": "main",
+      "filePath": "16-透视校正/main.cpp",
+      "lineRange": [162, 180],
+      "summary": "程序主函数，初始化 GPU 表面和渲染数据，创建 Slint 窗口并启动渲染循环，将帧缓冲内容实时显示到 UI。",
+      "tags": ["entry-point", "initialization", "render-loop"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:16-透视校正/main.cpp:prepare",
+      "type": "function",
+      "name": "prepare",
+      "filePath": "16-透视校正/main.cpp",
+      "lineRange": [71, 137],
+      "summary": "渲染数据准备函数，配置透视投影矩阵，创建立方体的顶点缓冲和索引缓冲，设置 VAO 属性绑定。",
+      "tags": ["initialization", "geometry-setup", "buffer-management"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:16-透视校正/main.cpp:render",
+      "type": "function",
+      "name": "render",
+      "filePath": "16-透视校正/main.cpp",
+      "lineRange": [54, 69],
+      "summary": "单帧渲染函数，设置变换矩阵、清除帧缓冲、绑定着色器和 VAO，调用 drawElement 绘制几何体。",
+      "tags": ["rendering", "render-loop", "draw-call"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:16-透视校正/main.cpp:createImageFromFrameBuffer",
+      "type": "function",
+      "name": "createImageFromFrameBuffer",
+      "filePath": "16-透视校正/main.cpp",
+      "lineRange": [139, 160],
+      "summary": "将帧缓冲区的像素数据转换为 Slint 图像格式，用于在 UI 窗口中显示渲染结果。",
+      "tags": ["image-conversion", "ui-integration", "frame-buffer"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:16-透视校正/math/math.h",
+      "type": "file",
+      "name": "math.h",
+      "filePath": "16-透视校正/math/math.h",
+      "summary": "数学库的聚合头文件，统一包含向量、矩阵和数学函数定义，作为整个渲染器的数学基础入口。",
+      "tags": ["barrel", "math", "entry-point"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:16-透视校正/math/vector.h",
+      "type": "file",
+      "name": "vector.h",
+      "filePath": "16-透视校正/math/vector.h",
+      "summary": "向量类模板定义，提供 2D、3D 和 4D 向量的数据结构和基本运算，包括加减乘除、取反、下标访问等操作符重载。",
+      "tags": ["type-definition", "math", "linear-algebra", "vector"],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {"source": "file:16-透视校正/gpu/clipper.cpp", "target": "file:16-透视校正/gpu/clipper.h", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:16-透视校正/gpu/clipper.cpp", "target": "file:16-透视校正/math/math.h", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:16-透视校正/gpu/clipper.h", "target": "file:16-透视校正/gpu/dataStructures.h", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:16-透视校正/gpu/dataStructures.h", "target": "file:16-透视校正/global/base.h", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:16-透视校正/gpu/dataStructures.h", "target": "file:16-透视校正/math/math.h", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:16-透视校正/gpu/raster.cpp", "target": "file:16-透视校正/gpu/dataStructures.h", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:16-透视校正/gpu/raster.cpp", "target": "file:16-透视校正/gpu/raster.h", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:16-透视校正/gpu/raster.cpp", "target": "file:16-透视校正/math/math.h", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:16-透视校正/gpu/raster.h", "target": "file:16-透视校正/global/base.h", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:16-透视校正/gpu/raster.h", "target": "file:16-透视校正/gpu/dataStructures.h", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:16-透视校正/gpu/shader.cpp", "target": "file:16-透视校正/gpu/shader.h", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:16-透视校正/gpu/shader.h", "target": "file:16-透视校正/global/base.h", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:16-透视校正/gpu/shader.h", "target": "file:16-透视校正/gpu/bufferObject.h", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:16-透视校正/gpu/shader.h", "target": "file:16-透视校正/gpu/dataStructures.h", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:16-透视校正/gpu/shader/defaultShader.cpp", "target": "file:16-透视校正/gpu/shader/defaultShader.h", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:16-透视校正/gpu/shader/defaultShader.h", "target": "file:16-透视校正/gpu/shader.h", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:16-透视校正/gpu/shader/defaultShader.h", "target": "file:16-透视校正/math/math.h", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:16-透视校正/gpu/vao.cpp", "target": "file:16-透视校正/gpu/vao.h", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:16-透视校正/gpu/vao.h", "target": "file:16-透视校正/global/base.h", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:16-透视校正/gpu/vao.h", "target": "file:16-透视校正/gpu/dataStructures.h", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:16-透视校正/main.cpp", "target": "file:16-透视校正/application/application.h", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:16-透视校正/main.cpp", "target": "file:16-透视校正/gpu/dataStructures.h", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:16-透视校正/main.cpp", "target": "file:16-透视校正/gpu/gpu.h", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:16-透视校正/main.cpp", "target": "file:16-透视校正/gpu/shader/defaultShader.h", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:16-透视校正/gpu/clipper.h", "target": "class:16-透视校正/gpu/clipper.h:Clipper", "type": "contains", "direction": "forward", "weight": 1.0},
+    {"source": "file:16-透视校正/gpu/clipper.cpp", "target": "function:16-透视校正/gpu/clipper.cpp:doClipSpace", "type": "contains", "direction": "forward", "weight": 1.0},
+    {"source": "file:16-透视校正/gpu/clipper.cpp", "target": "function:16-透视校正/gpu/clipper.cpp:sutherlandHodgman", "type": "contains", "direction": "forward", "weight": 1.0},
+    {"source": "file:16-透视校正/gpu/clipper.cpp", "target": "function:16-透视校正/gpu/clipper.cpp:intersect", "type": "contains", "direction": "forward", "weight": 1.0},
+    {"source": "file:16-透视校正/gpu/raster.h", "target": "class:16-透视校正/gpu/raster.h:Raster", "type": "contains", "direction": "forward", "weight": 1.0},
+    {"source": "file:16-透视校正/gpu/raster.cpp", "target": "function:16-透视校正/gpu/raster.cpp:rasterize", "type": "contains", "direction": "forward", "weight": 1.0},
+    {"source": "file:16-透视校正/gpu/raster.cpp", "target": "function:16-透视校正/gpu/raster.cpp:rasterizeLine", "type": "contains", "direction": "forward", "weight": 1.0},
+    {"source": "file:16-透视校正/gpu/raster.cpp", "target": "function:16-透视校正/gpu/raster.cpp:interpolantTriangle", "type": "contains", "direction": "forward", "weight": 1.0},
+    {"source": "file:16-透视校正/gpu/raster.cpp", "target": "function:16-透视校正/gpu/raster.cpp:rasterizeTriangle", "type": "contains", "direction": "forward", "weight": 1.0},
+    {"source": "file:16-透视校正/gpu/shader.h", "target": "class:16-透视校正/gpu/shader.h:Shader", "type": "contains", "direction": "forward", "weight": 1.0},
+    {"source": "file:16-透视校正/gpu/shader.cpp", "target": "function:16-透视校正/gpu/shader.cpp:getVector", "type": "contains", "direction": "forward", "weight": 1.0},
+    {"source": "file:16-透视校正/gpu/shader/defaultShader.h", "target": "class:16-透视校正/gpu/shader/defaultShader.h:DefaultShader", "type": "contains", "direction": "forward", "weight": 1.0},
+    {"source": "file:16-透视校正/gpu/shader/defaultShader.cpp", "target": "function:16-透视校正/gpu/shader/defaultShader.cpp:vertexShader", "type": "contains", "direction": "forward", "weight": 1.0},
+    {"source": "file:16-透视校正/gpu/shader/defaultShader.cpp", "target": "function:16-透视校正/gpu/shader/defaultShader.cpp:fragmentShader", "type": "contains", "direction": "forward", "weight": 1.0},
+    {"source": "file:16-透视校正/gpu/vao.h", "target": "class:16-透视校正/gpu/vao.h:VertexArrayObject", "type": "contains", "direction": "forward", "weight": 1.0},
+    {"source": "file:16-透视校正/main.cpp", "target": "function:16-透视校正/main.cpp:main", "type": "contains", "direction": "forward", "weight": 1.0},
+    {"source": "file:16-透视校正/main.cpp", "target": "function:16-透视校正/main.cpp:prepare", "type": "contains", "direction": "forward", "weight": 1.0},
+    {"source": "file:16-透视校正/main.cpp", "target": "function:16-透视校正/main.cpp:render", "type": "contains", "direction": "forward", "weight": 1.0},
+    {"source": "file:16-透视校正/main.cpp", "target": "function:16-透视校正/main.cpp:createImageFromFrameBuffer", "type": "contains", "direction": "forward", "weight": 1.0}
+  ]
+}

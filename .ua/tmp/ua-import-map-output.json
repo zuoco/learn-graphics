@@ -1,0 +1,2294 @@
+{
+  "scriptCompleted": true,
+  "stats": {
+    "filesScanned": 890,
+    "filesWithImports": 465,
+    "totalEdges": 929
+  },
+  "importMap": {
+    ".agents/skills/.openspec-target": [],
+    ".agents/skills/openspec-apply-change/SKILL.md": [],
+    ".agents/skills/openspec-archive-change/SKILL.md": [],
+    ".agents/skills/openspec-explore/SKILL.md": [],
+    ".agents/skills/openspec-propose/SKILL.md": [],
+    ".agents/skills/openspec-sync-specs/SKILL.md": [],
+    ".claude/settings.local.json": [],
+    ".gitattributes": [],
+    ".ua/.understandignore": [],
+    ".ua/config.json": [],
+    "01-窗口/.zed/debug.json": [],
+    "01-窗口/.zed/settings.json": [],
+    "01-窗口/.zed/tasks.json": [],
+    "01-窗口/CMakeLists.txt": [],
+    "01-窗口/global/base.h": [],
+    "01-窗口/src/application.cpp": [
+      "01-窗口/src/application.h"
+    ],
+    "01-窗口/src/application.h": [],
+    "01-窗口/src/main.cpp": [
+      "01-窗口/src/application.h"
+    ],
+    "01-窗口/ui/main.slint": [],
+    "02-视口/CMakeLists.txt": [],
+    "02-视口/application/application.cpp": [
+      "02-视口/application/application.h",
+      "02-视口/gpu/gpu.h"
+    ],
+    "02-视口/application/application.h": [],
+    "02-视口/global/base.h": [],
+    "02-视口/gpu/frameBuffer.cpp": [
+      "02-视口/gpu/frameBuffer.h"
+    ],
+    "02-视口/gpu/frameBuffer.h": [
+      "02-视口/global/base.h"
+    ],
+    "02-视口/gpu/gpu.cpp": [
+      "02-视口/gpu/gpu.h"
+    ],
+    "02-视口/gpu/gpu.h": [
+      "02-视口/global/base.h",
+      "02-视口/gpu/frameBuffer.h"
+    ],
+    "02-视口/main.cpp": [
+      "02-视口/application/application.h",
+      "02-视口/gpu/gpu.h"
+    ],
+    "02-视口/ui/main.slint": [],
+    "03-直线光栅化/CMakeLists.txt": [],
+    "03-直线光栅化/application/application.cpp": [
+      "03-直线光栅化/application/application.h",
+      "03-直线光栅化/gpu/gpu.h"
+    ],
+    "03-直线光栅化/application/application.h": [],
+    "03-直线光栅化/global/base.h": [],
+    "03-直线光栅化/gpu/frameBuffer.cpp": [
+      "03-直线光栅化/gpu/frameBuffer.h"
+    ],
+    "03-直线光栅化/gpu/frameBuffer.h": [
+      "03-直线光栅化/global/base.h"
+    ],
+    "03-直线光栅化/gpu/gpu.cpp": [
+      "03-直线光栅化/gpu/gpu.h",
+      "03-直线光栅化/gpu/raster.h"
+    ],
+    "03-直线光栅化/gpu/gpu.h": [
+      "03-直线光栅化/global/base.h",
+      "03-直线光栅化/gpu/frameBuffer.h"
+    ],
+    "03-直线光栅化/gpu/raster.cpp": [
+      "03-直线光栅化/gpu/raster.h"
+    ],
+    "03-直线光栅化/gpu/raster.h": [
+      "03-直线光栅化/global/base.h"
+    ],
+    "03-直线光栅化/main.cpp": [
+      "03-直线光栅化/application/application.h",
+      "03-直线光栅化/gpu/gpu.h"
+    ],
+    "03-直线光栅化/ui/main.slint": [],
+    "04-向量计算/CMakeLists.txt": [],
+    "04-向量计算/application/application.cpp": [
+      "04-向量计算/application/application.h",
+      "04-向量计算/gpu/gpu.h"
+    ],
+    "04-向量计算/application/application.h": [],
+    "04-向量计算/global/base.h": [],
+    "04-向量计算/gpu/frameBuffer.cpp": [
+      "04-向量计算/gpu/frameBuffer.h"
+    ],
+    "04-向量计算/gpu/frameBuffer.h": [
+      "04-向量计算/global/base.h"
+    ],
+    "04-向量计算/gpu/gpu.cpp": [
+      "04-向量计算/gpu/gpu.h",
+      "04-向量计算/gpu/raster.h"
+    ],
+    "04-向量计算/gpu/gpu.h": [
+      "04-向量计算/global/base.h",
+      "04-向量计算/gpu/frameBuffer.h"
+    ],
+    "04-向量计算/gpu/raster.cpp": [
+      "04-向量计算/gpu/raster.h"
+    ],
+    "04-向量计算/gpu/raster.h": [
+      "04-向量计算/global/base.h"
+    ],
+    "04-向量计算/main.cpp": [
+      "04-向量计算/application/application.h",
+      "04-向量计算/gpu/gpu.h"
+    ],
+    "04-向量计算/math/math.h": [
+      "04-向量计算/math/mathFunctions.h",
+      "04-向量计算/math/vector.h"
+    ],
+    "04-向量计算/math/mathFunctions.h": [
+      "04-向量计算/math/vector.h"
+    ],
+    "04-向量计算/math/vector.h": [],
+    "04-向量计算/testMath.cpp": [
+      "04-向量计算/global/base.h",
+      "04-向量计算/math/math.h"
+    ],
+    "04-向量计算/ui/main.slint": [],
+    "05-三角形光栅化-颜色插值/CMakeLists.txt": [],
+    "05-三角形光栅化-颜色插值/application/application.cpp": [
+      "05-三角形光栅化-颜色插值/application/application.h",
+      "05-三角形光栅化-颜色插值/gpu/gpu.h"
+    ],
+    "05-三角形光栅化-颜色插值/application/application.h": [],
+    "05-三角形光栅化-颜色插值/global/base.h": [],
+    "05-三角形光栅化-颜色插值/gpu/frameBuffer.cpp": [
+      "05-三角形光栅化-颜色插值/gpu/frameBuffer.h"
+    ],
+    "05-三角形光栅化-颜色插值/gpu/frameBuffer.h": [
+      "05-三角形光栅化-颜色插值/global/base.h"
+    ],
+    "05-三角形光栅化-颜色插值/gpu/gpu.cpp": [
+      "05-三角形光栅化-颜色插值/gpu/gpu.h",
+      "05-三角形光栅化-颜色插值/gpu/raster.h"
+    ],
+    "05-三角形光栅化-颜色插值/gpu/gpu.h": [
+      "05-三角形光栅化-颜色插值/global/base.h",
+      "05-三角形光栅化-颜色插值/gpu/frameBuffer.h"
+    ],
+    "05-三角形光栅化-颜色插值/gpu/raster.cpp": [
+      "05-三角形光栅化-颜色插值/gpu/raster.h",
+      "05-三角形光栅化-颜色插值/math/math.h"
+    ],
+    "05-三角形光栅化-颜色插值/gpu/raster.h": [
+      "05-三角形光栅化-颜色插值/global/base.h"
+    ],
+    "05-三角形光栅化-颜色插值/main.cpp": [
+      "05-三角形光栅化-颜色插值/application/application.h",
+      "05-三角形光栅化-颜色插值/gpu/gpu.h"
+    ],
+    "05-三角形光栅化-颜色插值/math/math.h": [
+      "05-三角形光栅化-颜色插值/math/mathFunctions.h",
+      "05-三角形光栅化-颜色插值/math/vector.h"
+    ],
+    "05-三角形光栅化-颜色插值/math/mathFunctions.h": [
+      "05-三角形光栅化-颜色插值/math/vector.h"
+    ],
+    "05-三角形光栅化-颜色插值/math/vector.h": [],
+    "05-三角形光栅化-颜色插值/ui/main.slint": [],
+    "06-混合-透明度/CMakeLists.txt": [],
+    "06-混合-透明度/application/application.cpp": [
+      "06-混合-透明度/application/application.h",
+      "06-混合-透明度/application/image.h",
+      "06-混合-透明度/gpu/gpu.h"
+    ],
+    "06-混合-透明度/application/application.h": [],
+    "06-混合-透明度/application/image.cpp": [
+      "06-混合-透明度/application/image.h",
+      "06-混合-透明度/application/stb_image.h"
+    ],
+    "06-混合-透明度/application/image.h": [
+      "06-混合-透明度/global/base.h"
+    ],
+    "06-混合-透明度/application/stb_image.h": [],
+    "06-混合-透明度/global/base.h": [],
+    "06-混合-透明度/gpu/frameBuffer.cpp": [
+      "06-混合-透明度/gpu/frameBuffer.h"
+    ],
+    "06-混合-透明度/gpu/frameBuffer.h": [
+      "06-混合-透明度/global/base.h"
+    ],
+    "06-混合-透明度/gpu/gpu.cpp": [
+      "06-混合-透明度/gpu/gpu.h",
+      "06-混合-透明度/gpu/raster.h"
+    ],
+    "06-混合-透明度/gpu/gpu.h": [
+      "06-混合-透明度/application/image.h",
+      "06-混合-透明度/global/base.h",
+      "06-混合-透明度/gpu/frameBuffer.h"
+    ],
+    "06-混合-透明度/gpu/raster.cpp": [
+      "06-混合-透明度/gpu/raster.h",
+      "06-混合-透明度/math/math.h"
+    ],
+    "06-混合-透明度/gpu/raster.h": [
+      "06-混合-透明度/global/base.h"
+    ],
+    "06-混合-透明度/main.cpp": [
+      "06-混合-透明度/application/application.h",
+      "06-混合-透明度/gpu/gpu.h"
+    ],
+    "06-混合-透明度/math/math.h": [
+      "06-混合-透明度/math/mathFunctions.h",
+      "06-混合-透明度/math/vector.h"
+    ],
+    "06-混合-透明度/math/mathFunctions.h": [
+      "06-混合-透明度/math/vector.h"
+    ],
+    "06-混合-透明度/math/vector.h": [],
+    "06-混合-透明度/ui/main.slint": [],
+    "07-纹理/CMakeLists.txt": [],
+    "07-纹理/application/application.cpp": [
+      "07-纹理/application/application.h",
+      "07-纹理/application/image.h",
+      "07-纹理/gpu/gpu.h"
+    ],
+    "07-纹理/application/application.h": [],
+    "07-纹理/application/image.cpp": [
+      "07-纹理/application/image.h",
+      "07-纹理/application/stb_image.h"
+    ],
+    "07-纹理/application/image.h": [
+      "07-纹理/global/base.h"
+    ],
+    "07-纹理/application/stb_image.h": [],
+    "07-纹理/global/base.h": [
+      "07-纹理/math/math.h"
+    ],
+    "07-纹理/gpu/frameBuffer.cpp": [
+      "07-纹理/gpu/frameBuffer.h"
+    ],
+    "07-纹理/gpu/frameBuffer.h": [
+      "07-纹理/global/base.h"
+    ],
+    "07-纹理/gpu/gpu.cpp": [
+      "07-纹理/gpu/gpu.h",
+      "07-纹理/gpu/raster.h"
+    ],
+    "07-纹理/gpu/gpu.h": [
+      "07-纹理/application/image.h",
+      "07-纹理/global/base.h",
+      "07-纹理/gpu/frameBuffer.h",
+      "07-纹理/math/math.h"
+    ],
+    "07-纹理/gpu/raster.cpp": [
+      "07-纹理/gpu/raster.h",
+      "07-纹理/math/math.h"
+    ],
+    "07-纹理/gpu/raster.h": [
+      "07-纹理/global/base.h"
+    ],
+    "07-纹理/main.cpp": [
+      "07-纹理/application/application.h",
+      "07-纹理/gpu/gpu.h"
+    ],
+    "07-纹理/math/math.h": [
+      "07-纹理/math/mathFunctions.h",
+      "07-纹理/math/vector.h"
+    ],
+    "07-纹理/math/mathFunctions.h": [
+      "07-纹理/math/vector.h"
+    ],
+    "07-纹理/math/vector.h": [],
+    "07-纹理/ui/main.slint": [],
+    "08-最临近插值-双线性插值/CMakeLists.txt": [],
+    "08-最临近插值-双线性插值/application/application.cpp": [
+      "08-最临近插值-双线性插值/application/application.h",
+      "08-最临近插值-双线性插值/application/image.h",
+      "08-最临近插值-双线性插值/gpu/gpu.h"
+    ],
+    "08-最临近插值-双线性插值/application/application.h": [],
+    "08-最临近插值-双线性插值/application/image.cpp": [
+      "08-最临近插值-双线性插值/application/image.h",
+      "08-最临近插值-双线性插值/application/stb_image.h"
+    ],
+    "08-最临近插值-双线性插值/application/image.h": [
+      "08-最临近插值-双线性插值/global/base.h"
+    ],
+    "08-最临近插值-双线性插值/application/stb_image.h": [],
+    "08-最临近插值-双线性插值/global/base.h": [
+      "08-最临近插值-双线性插值/math/math.h"
+    ],
+    "08-最临近插值-双线性插值/gpu/frameBuffer.cpp": [
+      "08-最临近插值-双线性插值/gpu/frameBuffer.h"
+    ],
+    "08-最临近插值-双线性插值/gpu/frameBuffer.h": [
+      "08-最临近插值-双线性插值/global/base.h"
+    ],
+    "08-最临近插值-双线性插值/gpu/gpu.cpp": [
+      "08-最临近插值-双线性插值/gpu/gpu.h",
+      "08-最临近插值-双线性插值/gpu/raster.h"
+    ],
+    "08-最临近插值-双线性插值/gpu/gpu.h": [
+      "08-最临近插值-双线性插值/application/image.h",
+      "08-最临近插值-双线性插值/global/base.h",
+      "08-最临近插值-双线性插值/gpu/frameBuffer.h",
+      "08-最临近插值-双线性插值/math/math.h"
+    ],
+    "08-最临近插值-双线性插值/gpu/raster.cpp": [
+      "08-最临近插值-双线性插值/gpu/raster.h",
+      "08-最临近插值-双线性插值/math/math.h"
+    ],
+    "08-最临近插值-双线性插值/gpu/raster.h": [
+      "08-最临近插值-双线性插值/global/base.h"
+    ],
+    "08-最临近插值-双线性插值/main.cpp": [
+      "08-最临近插值-双线性插值/application/application.h",
+      "08-最临近插值-双线性插值/gpu/gpu.h"
+    ],
+    "08-最临近插值-双线性插值/math/math.h": [
+      "08-最临近插值-双线性插值/math/mathFunctions.h",
+      "08-最临近插值-双线性插值/math/vector.h"
+    ],
+    "08-最临近插值-双线性插值/math/mathFunctions.h": [
+      "08-最临近插值-双线性插值/math/vector.h"
+    ],
+    "08-最临近插值-双线性插值/math/vector.h": [],
+    "08-最临近插值-双线性插值/ui/main.slint": [],
+    "09-纹理寻址/CMakeLists.txt": [],
+    "09-纹理寻址/application/application.cpp": [
+      "09-纹理寻址/application/application.h",
+      "09-纹理寻址/application/image.h",
+      "09-纹理寻址/gpu/gpu.h"
+    ],
+    "09-纹理寻址/application/application.h": [],
+    "09-纹理寻址/application/image.cpp": [
+      "09-纹理寻址/application/image.h",
+      "09-纹理寻址/application/stb_image.h"
+    ],
+    "09-纹理寻址/application/image.h": [
+      "09-纹理寻址/global/base.h"
+    ],
+    "09-纹理寻址/application/stb_image.h": [],
+    "09-纹理寻址/global/base.h": [
+      "09-纹理寻址/math/math.h"
+    ],
+    "09-纹理寻址/gpu/frameBuffer.cpp": [
+      "09-纹理寻址/gpu/frameBuffer.h"
+    ],
+    "09-纹理寻址/gpu/frameBuffer.h": [
+      "09-纹理寻址/global/base.h"
+    ],
+    "09-纹理寻址/gpu/gpu.cpp": [
+      "09-纹理寻址/gpu/gpu.h",
+      "09-纹理寻址/gpu/raster.h"
+    ],
+    "09-纹理寻址/gpu/gpu.h": [
+      "09-纹理寻址/application/image.h",
+      "09-纹理寻址/global/base.h",
+      "09-纹理寻址/gpu/frameBuffer.h",
+      "09-纹理寻址/math/math.h"
+    ],
+    "09-纹理寻址/gpu/raster.cpp": [
+      "09-纹理寻址/gpu/raster.h",
+      "09-纹理寻址/math/math.h"
+    ],
+    "09-纹理寻址/gpu/raster.h": [
+      "09-纹理寻址/global/base.h"
+    ],
+    "09-纹理寻址/main.cpp": [
+      "09-纹理寻址/application/application.h",
+      "09-纹理寻址/gpu/gpu.h"
+    ],
+    "09-纹理寻址/math/math.h": [
+      "09-纹理寻址/math/mathFunctions.h",
+      "09-纹理寻址/math/vector.h"
+    ],
+    "09-纹理寻址/math/mathFunctions.h": [
+      "09-纹理寻址/math/vector.h"
+    ],
+    "09-纹理寻址/math/vector.h": [],
+    "09-纹理寻址/ui/main.slint": [],
+    "10-矩阵/CMakeLists.txt": [],
+    "10-矩阵/application/application.cpp": [
+      "10-矩阵/application/application.h",
+      "10-矩阵/application/image.h",
+      "10-矩阵/gpu/gpu.h"
+    ],
+    "10-矩阵/application/application.h": [],
+    "10-矩阵/application/image.cpp": [
+      "10-矩阵/application/image.h",
+      "10-矩阵/application/stb_image.h"
+    ],
+    "10-矩阵/application/image.h": [
+      "10-矩阵/global/base.h"
+    ],
+    "10-矩阵/application/stb_image.h": [],
+    "10-矩阵/global/base.h": [
+      "10-矩阵/math/math.h"
+    ],
+    "10-矩阵/gpu/frameBuffer.cpp": [
+      "10-矩阵/gpu/frameBuffer.h"
+    ],
+    "10-矩阵/gpu/frameBuffer.h": [
+      "10-矩阵/global/base.h"
+    ],
+    "10-矩阵/gpu/gpu.cpp": [
+      "10-矩阵/gpu/gpu.h",
+      "10-矩阵/gpu/raster.h"
+    ],
+    "10-矩阵/gpu/gpu.h": [
+      "10-矩阵/application/image.h",
+      "10-矩阵/global/base.h",
+      "10-矩阵/gpu/frameBuffer.h",
+      "10-矩阵/math/math.h"
+    ],
+    "10-矩阵/gpu/raster.cpp": [
+      "10-矩阵/gpu/raster.h",
+      "10-矩阵/math/math.h"
+    ],
+    "10-矩阵/gpu/raster.h": [
+      "10-矩阵/global/base.h"
+    ],
+    "10-矩阵/main.cpp": [
+      "10-矩阵/application/application.h",
+      "10-矩阵/gpu/gpu.h"
+    ],
+    "10-矩阵/math/math.h": [
+      "10-矩阵/math/mathFunctions.h",
+      "10-矩阵/math/matrix.h",
+      "10-矩阵/math/vector.h"
+    ],
+    "10-矩阵/math/mathFunctions.h": [
+      "10-矩阵/math/matrix.h",
+      "10-矩阵/math/vector.h"
+    ],
+    "10-矩阵/math/matrix.h": [
+      "10-矩阵/math/vector.h"
+    ],
+    "10-矩阵/math/vector.h": [],
+    "10-矩阵/testMatrix.cpp": [
+      "10-矩阵/math/math.h"
+    ],
+    "10-矩阵/ui/main.slint": [],
+    "11-空间变换/.mimocode/.cron-lock": [],
+    "11-空间变换/.mimocode/package.json": [],
+    "11-空间变换/AGENTS.md": [],
+    "11-空间变换/CLAUDE.md": [],
+    "11-空间变换/CMakeLists.txt": [],
+    "11-空间变换/CMakePresets.json": [],
+    "11-空间变换/NEW/01透视投影矩阵.md": [],
+    "11-空间变换/NEW/02视锥体.md": [],
+    "11-空间变换/NEW/03裁剪空间.md": [],
+    "11-空间变换/NEW/04透视投影矩阵中的计算与原理.md": [],
+    "11-空间变换/application/CMakeLists.txt": [],
+    "11-空间变换/application/application.cpp": [
+      "11-空间变换/application/application.h"
+    ],
+    "11-空间变换/application/application.h": [],
+    "11-空间变换/application/image.cpp": [
+      "11-空间变换/application/image.h",
+      "11-空间变换/application/stb_image.h"
+    ],
+    "11-空间变换/application/image.h": [
+      "11-空间变换/global/base.h"
+    ],
+    "11-空间变换/application/stb_image.h": [],
+    "11-空间变换/global/base.h": [],
+    "11-空间变换/gpu/CMakeLists.txt": [],
+    "11-空间变换/gpu/dataStructures.h": [
+      "11-空间变换/global/base.h",
+      "11-空间变换/math/math.h"
+    ],
+    "11-空间变换/gpu/frameBuffer.cpp": [
+      "11-空间变换/gpu/frameBuffer.h"
+    ],
+    "11-空间变换/gpu/frameBuffer.h": [
+      "11-空间变换/global/base.h"
+    ],
+    "11-空间变换/gpu/gpu.cpp": [
+      "11-空间变换/gpu/gpu.h",
+      "11-空间变换/gpu/raster.h"
+    ],
+    "11-空间变换/gpu/gpu.h": [
+      "11-空间变换/application/image.h",
+      "11-空间变换/global/base.h",
+      "11-空间变换/gpu/dataStructures.h",
+      "11-空间变换/gpu/frameBuffer.h",
+      "11-空间变换/math/math.h"
+    ],
+    "11-空间变换/gpu/raster.cpp": [
+      "11-空间变换/gpu/dataStructures.h",
+      "11-空间变换/gpu/raster.h",
+      "11-空间变换/math/math.h"
+    ],
+    "11-空间变换/gpu/raster.h": [
+      "11-空间变换/global/base.h",
+      "11-空间变换/gpu/dataStructures.h"
+    ],
+    "11-空间变换/main.cpp": [
+      "11-空间变换/application/application.h",
+      "11-空间变换/gpu/gpu.h"
+    ],
+    "11-空间变换/math/math.h": [
+      "11-空间变换/math/mathFunctions.h",
+      "11-空间变换/math/matrix.h",
+      "11-空间变换/math/vector.h"
+    ],
+    "11-空间变换/math/mathFunctions.h": [
+      "11-空间变换/global/base.h",
+      "11-空间变换/math/matrix.h",
+      "11-空间变换/math/vector.h"
+    ],
+    "11-空间变换/math/matrix.h": [
+      "11-空间变换/math/vector.h"
+    ],
+    "11-空间变换/math/vector.h": [],
+    "11-空间变换/run.sh": [],
+    "11-空间变换/testMatrix.cpp": [
+      "11-空间变换/math/math.h"
+    ],
+    "11-空间变换/ui/main.slint": [],
+    "11-空间变换/矩阵变换.md": [],
+    "12-顶点对象/.mimocode/.cron-lock": [],
+    "12-顶点对象/.mimocode/package.json": [],
+    "12-顶点对象/AGENTS.md": [],
+    "12-顶点对象/CLAUDE.md": [],
+    "12-顶点对象/CMakeLists.txt": [],
+    "12-顶点对象/README.md": [],
+    "12-顶点对象/application/CMakeLists.txt": [],
+    "12-顶点对象/application/application.cpp": [
+      "12-顶点对象/application/application.h"
+    ],
+    "12-顶点对象/application/application.h": [
+      "12-顶点对象/global/base.h"
+    ],
+    "12-顶点对象/application/image.cpp": [
+      "12-顶点对象/application/image.h",
+      "12-顶点对象/application/stb_image.h"
+    ],
+    "12-顶点对象/application/image.h": [
+      "12-顶点对象/global/base.h"
+    ],
+    "12-顶点对象/application/stb_image.h": [],
+    "12-顶点对象/build.sh": [],
+    "12-顶点对象/global/base.h": [],
+    "12-顶点对象/gpu/CMakeLists.txt": [],
+    "12-顶点对象/gpu/bufferObject.cpp": [
+      "12-顶点对象/gpu/bufferObject.h"
+    ],
+    "12-顶点对象/gpu/bufferObject.h": [
+      "12-顶点对象/global/base.h"
+    ],
+    "12-顶点对象/gpu/dataStructures.h": [
+      "12-顶点对象/global/base.h",
+      "12-顶点对象/math/math.h"
+    ],
+    "12-顶点对象/gpu/frameBuffer.cpp": [
+      "12-顶点对象/gpu/frameBuffer.h"
+    ],
+    "12-顶点对象/gpu/frameBuffer.h": [
+      "12-顶点对象/global/base.h"
+    ],
+    "12-顶点对象/gpu/gpu.cpp": [
+      "12-顶点对象/gpu/gpu.h",
+      "12-顶点对象/gpu/raster.h"
+    ],
+    "12-顶点对象/gpu/gpu.h": [
+      "12-顶点对象/global/base.h",
+      "12-顶点对象/gpu/bufferObject.h",
+      "12-顶点对象/gpu/dataStructures.h",
+      "12-顶点对象/gpu/frameBuffer.h",
+      "12-顶点对象/gpu/vao.h",
+      "12-顶点对象/math/math.h"
+    ],
+    "12-顶点对象/gpu/raster.cpp": [
+      "12-顶点对象/gpu/dataStructures.h",
+      "12-顶点对象/gpu/raster.h",
+      "12-顶点对象/math/math.h"
+    ],
+    "12-顶点对象/gpu/raster.h": [
+      "12-顶点对象/global/base.h",
+      "12-顶点对象/gpu/dataStructures.h"
+    ],
+    "12-顶点对象/gpu/vao.cpp": [
+      "12-顶点对象/gpu/vao.h"
+    ],
+    "12-顶点对象/gpu/vao.h": [
+      "12-顶点对象/global/base.h",
+      "12-顶点对象/gpu/dataStructures.h"
+    ],
+    "12-顶点对象/main.cpp": [
+      "12-顶点对象/application/application.h",
+      "12-顶点对象/gpu/dataStructures.h",
+      "12-顶点对象/gpu/gpu.h"
+    ],
+    "12-顶点对象/math/math.h": [
+      "12-顶点对象/math/mathFunctions.h",
+      "12-顶点对象/math/matrix.h",
+      "12-顶点对象/math/vector.h"
+    ],
+    "12-顶点对象/math/mathFunctions.h": [
+      "12-顶点对象/global/base.h",
+      "12-顶点对象/math/matrix.h",
+      "12-顶点对象/math/vector.h"
+    ],
+    "12-顶点对象/math/matrix.h": [
+      "12-顶点对象/math/vector.h"
+    ],
+    "12-顶点对象/math/vector.h": [],
+    "12-顶点对象/ui/app.slint": [],
+    "13-数据重构/.claude/settings.local.json": [],
+    "13-数据重构/.mimocode/.cron-lock": [],
+    "13-数据重构/.mimocode/package.json": [],
+    "13-数据重构/AGENTS.md": [],
+    "13-数据重构/CLAUDE.md": [],
+    "13-数据重构/CMakeLists.txt": [],
+    "13-数据重构/README.md": [],
+    "13-数据重构/app.slint": [],
+    "13-数据重构/application/CMakeLists.txt": [],
+    "13-数据重构/application/application.cpp": [
+      "13-数据重构/application/application.h"
+    ],
+    "13-数据重构/application/application.h": [
+      "13-数据重构/global/base.h"
+    ],
+    "13-数据重构/application/image.cpp": [
+      "13-数据重构/application/image.h",
+      "13-数据重构/application/stb_image.h"
+    ],
+    "13-数据重构/application/image.h": [
+      "13-数据重构/global/base.h"
+    ],
+    "13-数据重构/application/stb_image.h": [],
+    "13-数据重构/build.sh": [],
+    "13-数据重构/global/base.h": [],
+    "13-数据重构/gpu/CMakeLists.txt": [],
+    "13-数据重构/gpu/bufferObject.cpp": [
+      "13-数据重构/gpu/bufferObject.h"
+    ],
+    "13-数据重构/gpu/bufferObject.h": [
+      "13-数据重构/global/base.h"
+    ],
+    "13-数据重构/gpu/dataStructures.h": [
+      "13-数据重构/global/base.h",
+      "13-数据重构/math/math.h"
+    ],
+    "13-数据重构/gpu/frameBuffer.cpp": [
+      "13-数据重构/gpu/frameBuffer.h"
+    ],
+    "13-数据重构/gpu/frameBuffer.h": [
+      "13-数据重构/global/base.h"
+    ],
+    "13-数据重构/gpu/gpu.cpp": [
+      "13-数据重构/gpu/gpu.h",
+      "13-数据重构/gpu/raster.h"
+    ],
+    "13-数据重构/gpu/gpu.h": [
+      "13-数据重构/global/base.h",
+      "13-数据重构/gpu/bufferObject.h",
+      "13-数据重构/gpu/dataStructures.h",
+      "13-数据重构/gpu/frameBuffer.h",
+      "13-数据重构/gpu/vao.h",
+      "13-数据重构/math/math.h"
+    ],
+    "13-数据重构/gpu/raster.cpp": [
+      "13-数据重构/gpu/dataStructures.h",
+      "13-数据重构/gpu/raster.h",
+      "13-数据重构/math/math.h"
+    ],
+    "13-数据重构/gpu/raster.h": [
+      "13-数据重构/global/base.h",
+      "13-数据重构/gpu/dataStructures.h"
+    ],
+    "13-数据重构/gpu/vao.cpp": [
+      "13-数据重构/gpu/vao.h"
+    ],
+    "13-数据重构/gpu/vao.h": [
+      "13-数据重构/global/base.h",
+      "13-数据重构/gpu/dataStructures.h"
+    ],
+    "13-数据重构/main.cpp": [
+      "13-数据重构/application/application.h",
+      "13-数据重构/gpu/dataStructures.h",
+      "13-数据重构/gpu/gpu.h"
+    ],
+    "13-数据重构/math/math.h": [
+      "13-数据重构/math/mathFunctions.h",
+      "13-数据重构/math/matrix.h",
+      "13-数据重构/math/vector.h"
+    ],
+    "13-数据重构/math/mathFunctions.h": [
+      "13-数据重构/global/base.h",
+      "13-数据重构/math/matrix.h",
+      "13-数据重构/math/vector.h"
+    ],
+    "13-数据重构/math/matrix.h": [
+      "13-数据重构/math/vector.h"
+    ],
+    "13-数据重构/math/vector.h": [],
+    "13-数据重构/run.sh": [],
+    "14-绘制管线/.claude/settings.local.json": [],
+    "14-绘制管线/.claude/skills/openspec-apply-change/SKILL.md": [],
+    "14-绘制管线/.claude/skills/openspec-archive-change/SKILL.md": [],
+    "14-绘制管线/.claude/skills/openspec-explore/SKILL.md": [],
+    "14-绘制管线/.claude/skills/openspec-propose/SKILL.md": [],
+    "14-绘制管线/.claude/skills/openspec-sync-specs/SKILL.md": [],
+    "14-绘制管线/.ignore": [],
+    "14-绘制管线/AGENTS.md": [],
+    "14-绘制管线/CLAUDE.md": [],
+    "14-绘制管线/CMakeLists.txt": [],
+    "14-绘制管线/README.md": [],
+    "14-绘制管线/application/CMakeLists.txt": [],
+    "14-绘制管线/application/application.cpp": [
+      "14-绘制管线/application/application.h"
+    ],
+    "14-绘制管线/application/application.h": [
+      "14-绘制管线/global/base.h"
+    ],
+    "14-绘制管线/application/image.cpp": [
+      "14-绘制管线/application/image.h",
+      "14-绘制管线/application/stb_image.h"
+    ],
+    "14-绘制管线/application/image.h": [
+      "14-绘制管线/global/base.h"
+    ],
+    "14-绘制管线/application/stb_image.h": [],
+    "14-绘制管线/build.sh": [],
+    "14-绘制管线/doc/渲染管线.md": [],
+    "14-绘制管线/global/base.h": [],
+    "14-绘制管线/gpu/CMakeLists.txt": [],
+    "14-绘制管线/gpu/bufferObject.cpp": [
+      "14-绘制管线/gpu/bufferObject.h"
+    ],
+    "14-绘制管线/gpu/bufferObject.h": [
+      "14-绘制管线/global/base.h"
+    ],
+    "14-绘制管线/gpu/dataStructures.h": [
+      "14-绘制管线/global/base.h",
+      "14-绘制管线/math/math.h"
+    ],
+    "14-绘制管线/gpu/frameBuffer.cpp": [
+      "14-绘制管线/gpu/frameBuffer.h"
+    ],
+    "14-绘制管线/gpu/frameBuffer.h": [
+      "14-绘制管线/global/base.h"
+    ],
+    "14-绘制管线/gpu/gpu.cpp": [
+      "14-绘制管线/gpu/gpu.h",
+      "14-绘制管线/gpu/raster.h"
+    ],
+    "14-绘制管线/gpu/gpu.h": [
+      "14-绘制管线/global/base.h",
+      "14-绘制管线/gpu/bufferObject.h",
+      "14-绘制管线/gpu/dataStructures.h",
+      "14-绘制管线/gpu/frameBuffer.h",
+      "14-绘制管线/gpu/shader.h",
+      "14-绘制管线/gpu/vao.h",
+      "14-绘制管线/math/math.h"
+    ],
+    "14-绘制管线/gpu/raster.cpp": [
+      "14-绘制管线/gpu/dataStructures.h",
+      "14-绘制管线/gpu/raster.h",
+      "14-绘制管线/math/math.h"
+    ],
+    "14-绘制管线/gpu/raster.h": [
+      "14-绘制管线/global/base.h",
+      "14-绘制管线/gpu/dataStructures.h"
+    ],
+    "14-绘制管线/gpu/shader.cpp": [
+      "14-绘制管线/gpu/shader.h"
+    ],
+    "14-绘制管线/gpu/shader.h": [
+      "14-绘制管线/global/base.h",
+      "14-绘制管线/gpu/bufferObject.h",
+      "14-绘制管线/gpu/dataStructures.h"
+    ],
+    "14-绘制管线/gpu/shader/defaultShader.cpp": [
+      "14-绘制管线/gpu/shader/defaultShader.h"
+    ],
+    "14-绘制管线/gpu/shader/defaultShader.h": [
+      "14-绘制管线/gpu/shader.h",
+      "14-绘制管线/math/math.h"
+    ],
+    "14-绘制管线/gpu/vao.cpp": [
+      "14-绘制管线/gpu/vao.h"
+    ],
+    "14-绘制管线/gpu/vao.h": [
+      "14-绘制管线/global/base.h",
+      "14-绘制管线/gpu/dataStructures.h"
+    ],
+    "14-绘制管线/main.cpp": [
+      "14-绘制管线/application/application.h",
+      "14-绘制管线/gpu/dataStructures.h",
+      "14-绘制管线/gpu/gpu.h",
+      "14-绘制管线/gpu/shader/defaultShader.h"
+    ],
+    "14-绘制管线/math/math.h": [
+      "14-绘制管线/math/mathFunctions.h",
+      "14-绘制管线/math/matrix.h",
+      "14-绘制管线/math/vector.h"
+    ],
+    "14-绘制管线/math/mathFunctions.h": [
+      "14-绘制管线/global/base.h",
+      "14-绘制管线/math/matrix.h",
+      "14-绘制管线/math/vector.h"
+    ],
+    "14-绘制管线/math/matrix.h": [
+      "14-绘制管线/math/vector.h"
+    ],
+    "14-绘制管线/math/vector.h": [],
+    "14-绘制管线/openspec/changes/archive/2026-07-26-document-data-structures/.openspec.yaml": [],
+    "14-绘制管线/openspec/changes/archive/2026-07-26-document-data-structures/design.md": [],
+    "14-绘制管线/openspec/changes/archive/2026-07-26-document-data-structures/proposal.md": [],
+    "14-绘制管线/openspec/changes/archive/2026-07-26-document-data-structures/specs/gpu-struct-documentation/spec.md": [],
+    "14-绘制管线/openspec/changes/archive/2026-07-26-document-data-structures/tasks.md": [],
+    "14-绘制管线/openspec/config.yaml": [],
+    "14-绘制管线/openspec/specs/gpu-struct-documentation/spec.md": [],
+    "14-绘制管线/ui/appwindow.slint": [],
+    "15-裁剪/.claude/settings.local.json": [],
+    "15-裁剪/.mimocode/.cron-lock": [],
+    "15-裁剪/.mimocode/package.json": [],
+    "15-裁剪/AGENTS.md": [],
+    "15-裁剪/CLAUDE.md": [],
+    "15-裁剪/CMakeLists.txt": [],
+    "15-裁剪/README.md": [],
+    "15-裁剪/application/CMakeLists.txt": [],
+    "15-裁剪/application/application.cpp": [
+      "15-裁剪/application/application.h"
+    ],
+    "15-裁剪/application/application.h": [
+      "15-裁剪/global/base.h"
+    ],
+    "15-裁剪/application/image.cpp": [
+      "15-裁剪/application/image.h",
+      "15-裁剪/application/stb_image.h"
+    ],
+    "15-裁剪/application/image.h": [
+      "15-裁剪/global/base.h"
+    ],
+    "15-裁剪/application/stb_image.h": [],
+    "15-裁剪/build_and_run.sh": [],
+    "15-裁剪/global/base.h": [],
+    "15-裁剪/gpu/CMakeLists.txt": [],
+    "15-裁剪/gpu/bufferObject.cpp": [
+      "15-裁剪/gpu/bufferObject.h"
+    ],
+    "15-裁剪/gpu/bufferObject.h": [
+      "15-裁剪/global/base.h"
+    ],
+    "15-裁剪/gpu/clipper.cpp": [
+      "15-裁剪/gpu/clipper.h",
+      "15-裁剪/math/math.h"
+    ],
+    "15-裁剪/gpu/clipper.h": [
+      "15-裁剪/gpu/dataStructures.h"
+    ],
+    "15-裁剪/gpu/dataStructures.h": [
+      "15-裁剪/global/base.h",
+      "15-裁剪/math/math.h"
+    ],
+    "15-裁剪/gpu/frameBuffer.cpp": [
+      "15-裁剪/gpu/frameBuffer.h"
+    ],
+    "15-裁剪/gpu/frameBuffer.h": [
+      "15-裁剪/global/base.h"
+    ],
+    "15-裁剪/gpu/gpu.cpp": [
+      "15-裁剪/gpu/clipper.h",
+      "15-裁剪/gpu/gpu.h",
+      "15-裁剪/gpu/raster.h"
+    ],
+    "15-裁剪/gpu/gpu.h": [
+      "15-裁剪/global/base.h",
+      "15-裁剪/gpu/bufferObject.h",
+      "15-裁剪/gpu/dataStructures.h",
+      "15-裁剪/gpu/frameBuffer.h",
+      "15-裁剪/gpu/shader.h",
+      "15-裁剪/gpu/vao.h",
+      "15-裁剪/math/math.h"
+    ],
+    "15-裁剪/gpu/raster.cpp": [
+      "15-裁剪/gpu/dataStructures.h",
+      "15-裁剪/gpu/raster.h",
+      "15-裁剪/math/math.h"
+    ],
+    "15-裁剪/gpu/raster.h": [
+      "15-裁剪/global/base.h",
+      "15-裁剪/gpu/dataStructures.h"
+    ],
+    "15-裁剪/gpu/shader.cpp": [
+      "15-裁剪/gpu/shader.h"
+    ],
+    "15-裁剪/gpu/shader.h": [
+      "15-裁剪/global/base.h",
+      "15-裁剪/gpu/bufferObject.h",
+      "15-裁剪/gpu/dataStructures.h"
+    ],
+    "15-裁剪/gpu/shader/defaultShader.cpp": [
+      "15-裁剪/gpu/shader/defaultShader.h"
+    ],
+    "15-裁剪/gpu/shader/defaultShader.h": [
+      "15-裁剪/gpu/shader.h",
+      "15-裁剪/math/math.h"
+    ],
+    "15-裁剪/gpu/vao.cpp": [
+      "15-裁剪/gpu/vao.h"
+    ],
+    "15-裁剪/gpu/vao.h": [
+      "15-裁剪/global/base.h",
+      "15-裁剪/gpu/dataStructures.h"
+    ],
+    "15-裁剪/main.cpp": [
+      "15-裁剪/application/application.h",
+      "15-裁剪/gpu/dataStructures.h",
+      "15-裁剪/gpu/gpu.h",
+      "15-裁剪/gpu/shader/defaultShader.h"
+    ],
+    "15-裁剪/math/math.h": [
+      "15-裁剪/math/mathFunctions.h",
+      "15-裁剪/math/matrix.h",
+      "15-裁剪/math/vector.h"
+    ],
+    "15-裁剪/math/mathFunctions.h": [
+      "15-裁剪/global/base.h",
+      "15-裁剪/math/matrix.h",
+      "15-裁剪/math/vector.h"
+    ],
+    "15-裁剪/math/matrix.h": [
+      "15-裁剪/math/vector.h"
+    ],
+    "15-裁剪/math/vector.h": [],
+    "15-裁剪/ui/appwindow.slint": [],
+    "16-透视校正/.claude/settings.local.json": [],
+    "16-透视校正/.mimocode/.cron-lock": [],
+    "16-透视校正/.mimocode/package.json": [],
+    "16-透视校正/.zed/keymap.json": [],
+    "16-透视校正/.zed/settings.json": [],
+    "16-透视校正/.zed/tasks.json": [],
+    "16-透视校正/AGENTS.md": [],
+    "16-透视校正/CLAUDE.md": [],
+    "16-透视校正/CMakeLists.txt": [],
+    "16-透视校正/README.md": [],
+    "16-透视校正/app.slint": [],
+    "16-透视校正/application/CMakeLists.txt": [],
+    "16-透视校正/application/application.cpp": [
+      "16-透视校正/application/application.h"
+    ],
+    "16-透视校正/application/application.h": [
+      "16-透视校正/global/base.h"
+    ],
+    "16-透视校正/application/image.cpp": [
+      "16-透视校正/application/image.h",
+      "16-透视校正/application/stb_image.h"
+    ],
+    "16-透视校正/application/image.h": [
+      "16-透视校正/global/base.h"
+    ],
+    "16-透视校正/application/stb_image.h": [],
+    "16-透视校正/build_and_run.sh": [],
+    "16-透视校正/global/base.h": [],
+    "16-透视校正/gpu/CMakeLists.txt": [],
+    "16-透视校正/gpu/bufferObject.cpp": [
+      "16-透视校正/gpu/bufferObject.h"
+    ],
+    "16-透视校正/gpu/bufferObject.h": [
+      "16-透视校正/global/base.h"
+    ],
+    "16-透视校正/gpu/clipper.cpp": [
+      "16-透视校正/gpu/clipper.h",
+      "16-透视校正/math/math.h"
+    ],
+    "16-透视校正/gpu/clipper.h": [
+      "16-透视校正/gpu/dataStructures.h"
+    ],
+    "16-透视校正/gpu/dataStructures.h": [
+      "16-透视校正/global/base.h",
+      "16-透视校正/math/math.h"
+    ],
+    "16-透视校正/gpu/frameBuffer.cpp": [
+      "16-透视校正/gpu/frameBuffer.h"
+    ],
+    "16-透视校正/gpu/frameBuffer.h": [
+      "16-透视校正/global/base.h"
+    ],
+    "16-透视校正/gpu/gpu.cpp": [
+      "16-透视校正/gpu/clipper.h",
+      "16-透视校正/gpu/gpu.h",
+      "16-透视校正/gpu/raster.h"
+    ],
+    "16-透视校正/gpu/gpu.h": [
+      "16-透视校正/application/application.h",
+      "16-透视校正/global/base.h",
+      "16-透视校正/gpu/bufferObject.h",
+      "16-透视校正/gpu/dataStructures.h",
+      "16-透视校正/gpu/frameBuffer.h",
+      "16-透视校正/gpu/shader.h",
+      "16-透视校正/gpu/vao.h",
+      "16-透视校正/math/math.h"
+    ],
+    "16-透视校正/gpu/raster.cpp": [
+      "16-透视校正/gpu/dataStructures.h",
+      "16-透视校正/gpu/raster.h",
+      "16-透视校正/math/math.h"
+    ],
+    "16-透视校正/gpu/raster.h": [
+      "16-透视校正/global/base.h",
+      "16-透视校正/gpu/dataStructures.h"
+    ],
+    "16-透视校正/gpu/shader.cpp": [
+      "16-透视校正/gpu/shader.h"
+    ],
+    "16-透视校正/gpu/shader.h": [
+      "16-透视校正/global/base.h",
+      "16-透视校正/gpu/bufferObject.h",
+      "16-透视校正/gpu/dataStructures.h"
+    ],
+    "16-透视校正/gpu/shader/defaultShader.cpp": [
+      "16-透视校正/gpu/shader/defaultShader.h"
+    ],
+    "16-透视校正/gpu/shader/defaultShader.h": [
+      "16-透视校正/gpu/shader.h",
+      "16-透视校正/math/math.h"
+    ],
+    "16-透视校正/gpu/vao.cpp": [
+      "16-透视校正/gpu/vao.h"
+    ],
+    "16-透视校正/gpu/vao.h": [
+      "16-透视校正/global/base.h",
+      "16-透视校正/gpu/dataStructures.h"
+    ],
+    "16-透视校正/main.cpp": [
+      "16-透视校正/application/application.h",
+      "16-透视校正/gpu/dataStructures.h",
+      "16-透视校正/gpu/gpu.h",
+      "16-透视校正/gpu/shader/defaultShader.h"
+    ],
+    "16-透视校正/math/math.h": [
+      "16-透视校正/math/mathFunctions.h",
+      "16-透视校正/math/matrix.h",
+      "16-透视校正/math/vector.h"
+    ],
+    "16-透视校正/math/mathFunctions.h": [
+      "16-透视校正/global/base.h",
+      "16-透视校正/math/matrix.h",
+      "16-透视校正/math/vector.h"
+    ],
+    "16-透视校正/math/matrix.h": [
+      "16-透视校正/math/vector.h"
+    ],
+    "16-透视校正/math/vector.h": [],
+    "17-面剔除/CLAUDE.md": [],
+    "17-面剔除/CMakeLists.txt": [],
+    "17-面剔除/README.md": [],
+    "17-面剔除/app.slint": [],
+    "17-面剔除/application/CMakeLists.txt": [],
+    "17-面剔除/application/image.cpp": [
+      "17-面剔除/application/image.h",
+      "17-面剔除/application/stb_image.h"
+    ],
+    "17-面剔除/application/image.h": [
+      "17-面剔除/global/base.h"
+    ],
+    "17-面剔除/application/stb_image.h": [],
+    "17-面剔除/build_and_run.sh": [],
+    "17-面剔除/global/base.h": [],
+    "17-面剔除/gpu/CMakeLists.txt": [],
+    "17-面剔除/gpu/bufferObject.cpp": [
+      "17-面剔除/gpu/bufferObject.h"
+    ],
+    "17-面剔除/gpu/bufferObject.h": [
+      "17-面剔除/global/base.h"
+    ],
+    "17-面剔除/gpu/clipper.cpp": [
+      "17-面剔除/gpu/clipper.h",
+      "17-面剔除/math/math.h"
+    ],
+    "17-面剔除/gpu/clipper.h": [
+      "17-面剔除/gpu/dataStructures.h"
+    ],
+    "17-面剔除/gpu/dataStructures.h": [
+      "17-面剔除/global/base.h",
+      "17-面剔除/math/math.h"
+    ],
+    "17-面剔除/gpu/frameBuffer.cpp": [
+      "17-面剔除/gpu/frameBuffer.h"
+    ],
+    "17-面剔除/gpu/frameBuffer.h": [
+      "17-面剔除/global/base.h"
+    ],
+    "17-面剔除/gpu/gpu.cpp": [
+      "17-面剔除/gpu/clipper.h",
+      "17-面剔除/gpu/gpu.h",
+      "17-面剔除/gpu/raster.h"
+    ],
+    "17-面剔除/gpu/gpu.h": [
+      "17-面剔除/global/base.h",
+      "17-面剔除/gpu/bufferObject.h",
+      "17-面剔除/gpu/dataStructures.h",
+      "17-面剔除/gpu/frameBuffer.h",
+      "17-面剔除/gpu/shader.h",
+      "17-面剔除/gpu/vao.h",
+      "17-面剔除/math/math.h"
+    ],
+    "17-面剔除/gpu/raster.cpp": [
+      "17-面剔除/gpu/dataStructures.h",
+      "17-面剔除/gpu/raster.h",
+      "17-面剔除/math/math.h"
+    ],
+    "17-面剔除/gpu/raster.h": [
+      "17-面剔除/global/base.h",
+      "17-面剔除/gpu/dataStructures.h"
+    ],
+    "17-面剔除/gpu/shader.cpp": [
+      "17-面剔除/gpu/shader.h"
+    ],
+    "17-面剔除/gpu/shader.h": [
+      "17-面剔除/global/base.h",
+      "17-面剔除/gpu/bufferObject.h",
+      "17-面剔除/gpu/dataStructures.h"
+    ],
+    "17-面剔除/gpu/shader/defaultShader.cpp": [
+      "17-面剔除/gpu/shader/defaultShader.h"
+    ],
+    "17-面剔除/gpu/shader/defaultShader.h": [
+      "17-面剔除/gpu/shader.h",
+      "17-面剔除/math/math.h"
+    ],
+    "17-面剔除/gpu/vao.cpp": [
+      "17-面剔除/gpu/vao.h"
+    ],
+    "17-面剔除/gpu/vao.h": [
+      "17-面剔除/global/base.h",
+      "17-面剔除/gpu/dataStructures.h"
+    ],
+    "17-面剔除/main.cpp": [
+      "17-面剔除/gpu/dataStructures.h",
+      "17-面剔除/gpu/gpu.h",
+      "17-面剔除/gpu/shader/defaultShader.h",
+      "17-面剔除/math/math.h"
+    ],
+    "17-面剔除/math/math.h": [
+      "17-面剔除/math/mathFunctions.h",
+      "17-面剔除/math/matrix.h",
+      "17-面剔除/math/vector.h"
+    ],
+    "17-面剔除/math/mathFunctions.h": [
+      "17-面剔除/global/base.h",
+      "17-面剔除/math/matrix.h",
+      "17-面剔除/math/vector.h"
+    ],
+    "17-面剔除/math/matrix.h": [
+      "17-面剔除/math/vector.h"
+    ],
+    "17-面剔除/math/vector.h": [],
+    "18-深度测试/.claude/settings.local.json": [],
+    "18-深度测试/CLAUDE.md": [],
+    "18-深度测试/CMakeLists.txt": [],
+    "18-深度测试/README.md": [],
+    "18-深度测试/application/CMakeLists.txt": [],
+    "18-深度测试/application/image.cpp": [
+      "18-深度测试/application/image.h",
+      "18-深度测试/application/stb_image.h"
+    ],
+    "18-深度测试/application/image.h": [
+      "18-深度测试/global/base.h"
+    ],
+    "18-深度测试/application/stb_image.h": [],
+    "18-深度测试/build.sh": [],
+    "18-深度测试/global/base.h": [],
+    "18-深度测试/gpu/CMakeLists.txt": [],
+    "18-深度测试/gpu/bufferObject.cpp": [
+      "18-深度测试/gpu/bufferObject.h"
+    ],
+    "18-深度测试/gpu/bufferObject.h": [
+      "18-深度测试/global/base.h"
+    ],
+    "18-深度测试/gpu/clipper.cpp": [
+      "18-深度测试/gpu/clipper.h",
+      "18-深度测试/math/math.h"
+    ],
+    "18-深度测试/gpu/clipper.h": [
+      "18-深度测试/gpu/dataStructures.h"
+    ],
+    "18-深度测试/gpu/dataStructures.h": [
+      "18-深度测试/global/base.h",
+      "18-深度测试/math/math.h"
+    ],
+    "18-深度测试/gpu/frameBuffer.cpp": [
+      "18-深度测试/gpu/frameBuffer.h"
+    ],
+    "18-深度测试/gpu/frameBuffer.h": [
+      "18-深度测试/global/base.h"
+    ],
+    "18-深度测试/gpu/gpu.cpp": [
+      "18-深度测试/gpu/clipper.h",
+      "18-深度测试/gpu/gpu.h",
+      "18-深度测试/gpu/raster.h"
+    ],
+    "18-深度测试/gpu/gpu.h": [
+      "18-深度测试/global/base.h",
+      "18-深度测试/gpu/bufferObject.h",
+      "18-深度测试/gpu/dataStructures.h",
+      "18-深度测试/gpu/frameBuffer.h",
+      "18-深度测试/gpu/shader.h",
+      "18-深度测试/gpu/vao.h",
+      "18-深度测试/math/math.h"
+    ],
+    "18-深度测试/gpu/raster.cpp": [
+      "18-深度测试/gpu/dataStructures.h",
+      "18-深度测试/gpu/raster.h",
+      "18-深度测试/math/math.h"
+    ],
+    "18-深度测试/gpu/raster.h": [
+      "18-深度测试/global/base.h",
+      "18-深度测试/gpu/dataStructures.h"
+    ],
+    "18-深度测试/gpu/shader.cpp": [
+      "18-深度测试/gpu/shader.h"
+    ],
+    "18-深度测试/gpu/shader.h": [
+      "18-深度测试/global/base.h",
+      "18-深度测试/gpu/bufferObject.h",
+      "18-深度测试/gpu/dataStructures.h"
+    ],
+    "18-深度测试/gpu/shader/defaultShader.cpp": [
+      "18-深度测试/gpu/shader/defaultShader.h"
+    ],
+    "18-深度测试/gpu/shader/defaultShader.h": [
+      "18-深度测试/gpu/shader.h",
+      "18-深度测试/math/math.h"
+    ],
+    "18-深度测试/gpu/vao.cpp": [
+      "18-深度测试/gpu/vao.h"
+    ],
+    "18-深度测试/gpu/vao.h": [
+      "18-深度测试/global/base.h",
+      "18-深度测试/gpu/dataStructures.h"
+    ],
+    "18-深度测试/main.cpp": [
+      "18-深度测试/gpu/dataStructures.h",
+      "18-深度测试/gpu/gpu.h",
+      "18-深度测试/gpu/shader/defaultShader.h"
+    ],
+    "18-深度测试/math/math.h": [
+      "18-深度测试/math/mathFunctions.h",
+      "18-深度测试/math/matrix.h",
+      "18-深度测试/math/vector.h"
+    ],
+    "18-深度测试/math/mathFunctions.h": [
+      "18-深度测试/global/base.h",
+      "18-深度测试/math/matrix.h",
+      "18-深度测试/math/vector.h"
+    ],
+    "18-深度测试/math/matrix.h": [
+      "18-深度测试/math/vector.h"
+    ],
+    "18-深度测试/math/vector.h": [],
+    "18-深度测试/ui/app.slint": [],
+    "19-混合/.claude/settings.local.json": [],
+    "19-混合/AGENTS.md": [],
+    "19-混合/CLAUDE.md": [],
+    "19-混合/CMakeLists.txt": [],
+    "19-混合/README.md": [],
+    "19-混合/application/CMakeLists.txt": [],
+    "19-混合/application/image.cpp": [
+      "19-混合/application/image.h",
+      "19-混合/application/stb_image.h"
+    ],
+    "19-混合/application/image.h": [
+      "19-混合/global/base.h"
+    ],
+    "19-混合/application/stb_image.h": [],
+    "19-混合/build.sh": [],
+    "19-混合/global/base.h": [],
+    "19-混合/gpu/CMakeLists.txt": [],
+    "19-混合/gpu/bufferObject.cpp": [
+      "19-混合/gpu/bufferObject.h"
+    ],
+    "19-混合/gpu/bufferObject.h": [
+      "19-混合/global/base.h"
+    ],
+    "19-混合/gpu/clipper.cpp": [
+      "19-混合/gpu/clipper.h",
+      "19-混合/math/math.h"
+    ],
+    "19-混合/gpu/clipper.h": [
+      "19-混合/gpu/dataStructures.h"
+    ],
+    "19-混合/gpu/dataStructures.h": [
+      "19-混合/global/base.h",
+      "19-混合/math/math.h"
+    ],
+    "19-混合/gpu/frameBuffer.cpp": [
+      "19-混合/gpu/frameBuffer.h"
+    ],
+    "19-混合/gpu/frameBuffer.h": [
+      "19-混合/global/base.h"
+    ],
+    "19-混合/gpu/gpu.cpp": [
+      "19-混合/gpu/clipper.h",
+      "19-混合/gpu/gpu.h",
+      "19-混合/gpu/raster.h"
+    ],
+    "19-混合/gpu/gpu.h": [
+      "19-混合/global/base.h",
+      "19-混合/gpu/bufferObject.h",
+      "19-混合/gpu/dataStructures.h",
+      "19-混合/gpu/frameBuffer.h",
+      "19-混合/gpu/shader.h",
+      "19-混合/gpu/vao.h",
+      "19-混合/math/math.h"
+    ],
+    "19-混合/gpu/raster.cpp": [
+      "19-混合/gpu/dataStructures.h",
+      "19-混合/gpu/raster.h",
+      "19-混合/math/math.h"
+    ],
+    "19-混合/gpu/raster.h": [
+      "19-混合/global/base.h",
+      "19-混合/gpu/dataStructures.h"
+    ],
+    "19-混合/gpu/shader.cpp": [
+      "19-混合/gpu/shader.h"
+    ],
+    "19-混合/gpu/shader.h": [
+      "19-混合/global/base.h",
+      "19-混合/gpu/bufferObject.h",
+      "19-混合/gpu/dataStructures.h"
+    ],
+    "19-混合/gpu/shader/defaultShader.cpp": [
+      "19-混合/gpu/shader/defaultShader.h"
+    ],
+    "19-混合/gpu/shader/defaultShader.h": [
+      "19-混合/gpu/shader.h",
+      "19-混合/math/math.h"
+    ],
+    "19-混合/gpu/vao.cpp": [
+      "19-混合/gpu/vao.h"
+    ],
+    "19-混合/gpu/vao.h": [
+      "19-混合/global/base.h",
+      "19-混合/gpu/dataStructures.h"
+    ],
+    "19-混合/main.cpp": [
+      "19-混合/gpu/dataStructures.h",
+      "19-混合/gpu/gpu.h",
+      "19-混合/gpu/shader/defaultShader.h"
+    ],
+    "19-混合/math/math.h": [
+      "19-混合/math/mathFunctions.h",
+      "19-混合/math/matrix.h",
+      "19-混合/math/vector.h"
+    ],
+    "19-混合/math/mathFunctions.h": [
+      "19-混合/global/base.h",
+      "19-混合/math/matrix.h",
+      "19-混合/math/vector.h"
+    ],
+    "19-混合/math/matrix.h": [
+      "19-混合/math/vector.h"
+    ],
+    "19-混合/math/vector.h": [],
+    "19-混合/ui.slint": [],
+    "20-高级纹理/AGENTS.md": [],
+    "20-高级纹理/CMakeLists.txt": [],
+    "20-高级纹理/README.md": [],
+    "20-高级纹理/application/CMakeLists.txt": [],
+    "20-高级纹理/application/application.cpp": [
+      "20-高级纹理/application/application.h"
+    ],
+    "20-高级纹理/application/application.h": [
+      "20-高级纹理/global/base.h"
+    ],
+    "20-高级纹理/application/image.cpp": [
+      "20-高级纹理/application/image.h",
+      "20-高级纹理/application/stb_image.h"
+    ],
+    "20-高级纹理/application/image.h": [
+      "20-高级纹理/global/base.h"
+    ],
+    "20-高级纹理/application/stb_image.h": [],
+    "20-高级纹理/build.sh": [],
+    "20-高级纹理/global/base.h": [],
+    "20-高级纹理/gpu/CMakeLists.txt": [],
+    "20-高级纹理/gpu/bufferObject.cpp": [
+      "20-高级纹理/gpu/bufferObject.h"
+    ],
+    "20-高级纹理/gpu/bufferObject.h": [
+      "20-高级纹理/global/base.h"
+    ],
+    "20-高级纹理/gpu/clipper.cpp": [
+      "20-高级纹理/gpu/clipper.h",
+      "20-高级纹理/math/math.h"
+    ],
+    "20-高级纹理/gpu/clipper.h": [
+      "20-高级纹理/gpu/dataStructures.h"
+    ],
+    "20-高级纹理/gpu/dataStructures.h": [
+      "20-高级纹理/global/base.h",
+      "20-高级纹理/math/math.h"
+    ],
+    "20-高级纹理/gpu/frameBuffer.cpp": [
+      "20-高级纹理/gpu/frameBuffer.h"
+    ],
+    "20-高级纹理/gpu/frameBuffer.h": [
+      "20-高级纹理/global/base.h"
+    ],
+    "20-高级纹理/gpu/gpu.cpp": [
+      "20-高级纹理/gpu/clipper.h",
+      "20-高级纹理/gpu/gpu.h",
+      "20-高级纹理/gpu/raster.h"
+    ],
+    "20-高级纹理/gpu/gpu.h": [
+      "20-高级纹理/global/base.h",
+      "20-高级纹理/gpu/bufferObject.h",
+      "20-高级纹理/gpu/dataStructures.h",
+      "20-高级纹理/gpu/frameBuffer.h",
+      "20-高级纹理/gpu/shader.h",
+      "20-高级纹理/gpu/texture.h",
+      "20-高级纹理/gpu/vao.h",
+      "20-高级纹理/math/math.h"
+    ],
+    "20-高级纹理/gpu/raster.cpp": [
+      "20-高级纹理/gpu/dataStructures.h",
+      "20-高级纹理/gpu/raster.h",
+      "20-高级纹理/math/math.h"
+    ],
+    "20-高级纹理/gpu/raster.h": [
+      "20-高级纹理/global/base.h",
+      "20-高级纹理/gpu/dataStructures.h"
+    ],
+    "20-高级纹理/gpu/shader.cpp": [
+      "20-高级纹理/gpu/shader.h"
+    ],
+    "20-高级纹理/gpu/shader.h": [
+      "20-高级纹理/global/base.h",
+      "20-高级纹理/gpu/bufferObject.h",
+      "20-高级纹理/gpu/dataStructures.h",
+      "20-高级纹理/gpu/texture.h"
+    ],
+    "20-高级纹理/gpu/shader/defaultShader.cpp": [
+      "20-高级纹理/gpu/shader/defaultShader.h"
+    ],
+    "20-高级纹理/gpu/shader/defaultShader.h": [
+      "20-高级纹理/gpu/shader.h",
+      "20-高级纹理/math/math.h"
+    ],
+    "20-高级纹理/gpu/shader/textureShader.cpp": [
+      "20-高级纹理/gpu/shader/textureShader.h"
+    ],
+    "20-高级纹理/gpu/shader/textureShader.h": [
+      "20-高级纹理/gpu/shader.h",
+      "20-高级纹理/math/math.h"
+    ],
+    "20-高级纹理/gpu/texture.cpp": [
+      "20-高级纹理/gpu/texture.h",
+      "20-高级纹理/math/math.h"
+    ],
+    "20-高级纹理/gpu/texture.h": [
+      "20-高级纹理/global/base.h",
+      "20-高级纹理/math/math.h"
+    ],
+    "20-高级纹理/gpu/vao.cpp": [
+      "20-高级纹理/gpu/vao.h"
+    ],
+    "20-高级纹理/gpu/vao.h": [
+      "20-高级纹理/global/base.h",
+      "20-高级纹理/gpu/dataStructures.h"
+    ],
+    "20-高级纹理/main.cpp": [
+      "20-高级纹理/application/application.h",
+      "20-高级纹理/application/image.h",
+      "20-高级纹理/gpu/dataStructures.h",
+      "20-高级纹理/gpu/gpu.h",
+      "20-高级纹理/gpu/shader/textureShader.h"
+    ],
+    "20-高级纹理/math/math.h": [
+      "20-高级纹理/math/mathFunctions.h",
+      "20-高级纹理/math/matrix.h",
+      "20-高级纹理/math/vector.h"
+    ],
+    "20-高级纹理/math/mathFunctions.h": [
+      "20-高级纹理/global/base.h",
+      "20-高级纹理/math/matrix.h",
+      "20-高级纹理/math/vector.h"
+    ],
+    "20-高级纹理/math/matrix.h": [
+      "20-高级纹理/math/vector.h"
+    ],
+    "20-高级纹理/math/vector.h": [],
+    "20-高级纹理/ui/app.slint": [],
+    "21-相机/AGENTS.md": [],
+    "21-相机/CMakeLists.txt": [],
+    "21-相机/application/CMakeLists.txt": [],
+    "21-相机/application/camera.cpp": [
+      "21-相机/application/camera.h"
+    ],
+    "21-相机/application/camera.h": [
+      "21-相机/global/base.h",
+      "21-相机/math/math.h"
+    ],
+    "21-相机/application/image.cpp": [
+      "21-相机/application/image.h",
+      "21-相机/application/stb_image.h"
+    ],
+    "21-相机/application/image.h": [
+      "21-相机/global/base.h"
+    ],
+    "21-相机/application/stb_image.h": [],
+    "21-相机/build.sh": [],
+    "21-相机/global/base.h": [],
+    "21-相机/gpu/CMakeLists.txt": [],
+    "21-相机/gpu/bufferObject.cpp": [
+      "21-相机/gpu/bufferObject.h"
+    ],
+    "21-相机/gpu/bufferObject.h": [
+      "21-相机/global/base.h"
+    ],
+    "21-相机/gpu/clipper.cpp": [
+      "21-相机/gpu/clipper.h",
+      "21-相机/math/math.h"
+    ],
+    "21-相机/gpu/clipper.h": [
+      "21-相机/gpu/dataStructures.h"
+    ],
+    "21-相机/gpu/dataStructures.h": [
+      "21-相机/global/base.h",
+      "21-相机/math/math.h"
+    ],
+    "21-相机/gpu/frameBuffer.cpp": [
+      "21-相机/gpu/frameBuffer.h"
+    ],
+    "21-相机/gpu/frameBuffer.h": [
+      "21-相机/global/base.h"
+    ],
+    "21-相机/gpu/gpu.cpp": [
+      "21-相机/gpu/clipper.h",
+      "21-相机/gpu/gpu.h",
+      "21-相机/gpu/raster.h"
+    ],
+    "21-相机/gpu/gpu.h": [
+      "21-相机/global/base.h",
+      "21-相机/gpu/bufferObject.h",
+      "21-相机/gpu/dataStructures.h",
+      "21-相机/gpu/frameBuffer.h",
+      "21-相机/gpu/shader.h",
+      "21-相机/gpu/texture.h",
+      "21-相机/gpu/vao.h",
+      "21-相机/math/math.h"
+    ],
+    "21-相机/gpu/raster.cpp": [
+      "21-相机/gpu/dataStructures.h",
+      "21-相机/gpu/raster.h",
+      "21-相机/math/math.h"
+    ],
+    "21-相机/gpu/raster.h": [
+      "21-相机/global/base.h",
+      "21-相机/gpu/dataStructures.h"
+    ],
+    "21-相机/gpu/shader.cpp": [
+      "21-相机/gpu/shader.h"
+    ],
+    "21-相机/gpu/shader.h": [
+      "21-相机/global/base.h",
+      "21-相机/gpu/bufferObject.h",
+      "21-相机/gpu/dataStructures.h",
+      "21-相机/gpu/texture.h"
+    ],
+    "21-相机/gpu/shader/defaultShader.cpp": [
+      "21-相机/gpu/shader/defaultShader.h"
+    ],
+    "21-相机/gpu/shader/defaultShader.h": [
+      "21-相机/gpu/shader.h",
+      "21-相机/math/math.h"
+    ],
+    "21-相机/gpu/shader/textureShader.cpp": [
+      "21-相机/gpu/shader/textureShader.h"
+    ],
+    "21-相机/gpu/shader/textureShader.h": [
+      "21-相机/gpu/shader.h",
+      "21-相机/math/math.h"
+    ],
+    "21-相机/gpu/texture.cpp": [
+      "21-相机/gpu/texture.h",
+      "21-相机/math/math.h"
+    ],
+    "21-相机/gpu/texture.h": [
+      "21-相机/global/base.h",
+      "21-相机/math/math.h"
+    ],
+    "21-相机/gpu/vao.cpp": [
+      "21-相机/gpu/vao.h"
+    ],
+    "21-相机/gpu/vao.h": [
+      "21-相机/global/base.h",
+      "21-相机/gpu/dataStructures.h"
+    ],
+    "21-相机/main.cpp": [
+      "21-相机/application/camera.h",
+      "21-相机/application/image.h",
+      "21-相机/gpu/dataStructures.h",
+      "21-相机/gpu/gpu.h",
+      "21-相机/gpu/shader/textureShader.h"
+    ],
+    "21-相机/math/math.h": [
+      "21-相机/math/mathFunctions.h",
+      "21-相机/math/matrix.h",
+      "21-相机/math/vector.h"
+    ],
+    "21-相机/math/mathFunctions.h": [
+      "21-相机/global/base.h",
+      "21-相机/math/matrix.h",
+      "21-相机/math/vector.h"
+    ],
+    "21-相机/math/matrix.h": [
+      "21-相机/math/vector.h"
+    ],
+    "21-相机/math/vector.h": [],
+    "21-相机/ui.slint": [],
+    "22-鼠标操作/.agents/skills/.openspec-target": [],
+    "22-鼠标操作/.agents/skills/openspec-apply-change/SKILL.md": [],
+    "22-鼠标操作/.agents/skills/openspec-archive-change/SKILL.md": [],
+    "22-鼠标操作/.agents/skills/openspec-explore/SKILL.md": [],
+    "22-鼠标操作/.agents/skills/openspec-propose/SKILL.md": [],
+    "22-鼠标操作/.agents/skills/openspec-sync-specs/SKILL.md": [],
+    "22-鼠标操作/AGENTS.md": [],
+    "22-鼠标操作/CMakeLists.txt": [],
+    "22-鼠标操作/README.md": [],
+    "22-鼠标操作/application/CMakeLists.txt": [],
+    "22-鼠标操作/application/camera.cpp": [
+      "22-鼠标操作/application/camera.h"
+    ],
+    "22-鼠标操作/application/camera.h": [
+      "22-鼠标操作/global/base.h",
+      "22-鼠标操作/math/math.h"
+    ],
+    "22-鼠标操作/application/image.cpp": [
+      "22-鼠标操作/application/image.h",
+      "22-鼠标操作/application/stb_image.h"
+    ],
+    "22-鼠标操作/application/image.h": [
+      "22-鼠标操作/global/base.h"
+    ],
+    "22-鼠标操作/application/stb_image.h": [],
+    "22-鼠标操作/build.sh": [],
+    "22-鼠标操作/global/base.h": [],
+    "22-鼠标操作/gpu/CMakeLists.txt": [],
+    "22-鼠标操作/gpu/bufferObject.cpp": [
+      "22-鼠标操作/gpu/bufferObject.h"
+    ],
+    "22-鼠标操作/gpu/bufferObject.h": [
+      "22-鼠标操作/global/base.h"
+    ],
+    "22-鼠标操作/gpu/clipper.cpp": [
+      "22-鼠标操作/gpu/clipper.h",
+      "22-鼠标操作/math/math.h"
+    ],
+    "22-鼠标操作/gpu/clipper.h": [
+      "22-鼠标操作/gpu/dataStructures.h"
+    ],
+    "22-鼠标操作/gpu/dataStructures.h": [
+      "22-鼠标操作/global/base.h",
+      "22-鼠标操作/math/math.h"
+    ],
+    "22-鼠标操作/gpu/frameBuffer.cpp": [
+      "22-鼠标操作/gpu/frameBuffer.h"
+    ],
+    "22-鼠标操作/gpu/frameBuffer.h": [
+      "22-鼠标操作/global/base.h"
+    ],
+    "22-鼠标操作/gpu/gpu.cpp": [
+      "22-鼠标操作/gpu/clipper.h",
+      "22-鼠标操作/gpu/gpu.h",
+      "22-鼠标操作/gpu/raster.h"
+    ],
+    "22-鼠标操作/gpu/gpu.h": [
+      "22-鼠标操作/global/base.h",
+      "22-鼠标操作/gpu/bufferObject.h",
+      "22-鼠标操作/gpu/dataStructures.h",
+      "22-鼠标操作/gpu/frameBuffer.h",
+      "22-鼠标操作/gpu/shader.h",
+      "22-鼠标操作/gpu/texture.h",
+      "22-鼠标操作/gpu/vao.h",
+      "22-鼠标操作/math/math.h"
+    ],
+    "22-鼠标操作/gpu/raster.cpp": [
+      "22-鼠标操作/gpu/dataStructures.h",
+      "22-鼠标操作/gpu/raster.h",
+      "22-鼠标操作/math/math.h"
+    ],
+    "22-鼠标操作/gpu/raster.h": [
+      "22-鼠标操作/global/base.h",
+      "22-鼠标操作/gpu/dataStructures.h"
+    ],
+    "22-鼠标操作/gpu/shader.cpp": [
+      "22-鼠标操作/gpu/shader.h"
+    ],
+    "22-鼠标操作/gpu/shader.h": [
+      "22-鼠标操作/global/base.h",
+      "22-鼠标操作/gpu/bufferObject.h",
+      "22-鼠标操作/gpu/dataStructures.h",
+      "22-鼠标操作/gpu/texture.h"
+    ],
+    "22-鼠标操作/gpu/shader/defaultShader.cpp": [
+      "22-鼠标操作/gpu/shader/defaultShader.h"
+    ],
+    "22-鼠标操作/gpu/shader/defaultShader.h": [
+      "22-鼠标操作/gpu/shader.h",
+      "22-鼠标操作/math/math.h"
+    ],
+    "22-鼠标操作/gpu/shader/textureShader.cpp": [
+      "22-鼠标操作/gpu/shader/textureShader.h"
+    ],
+    "22-鼠标操作/gpu/shader/textureShader.h": [
+      "22-鼠标操作/gpu/shader.h",
+      "22-鼠标操作/math/math.h"
+    ],
+    "22-鼠标操作/gpu/texture.cpp": [
+      "22-鼠标操作/gpu/texture.h",
+      "22-鼠标操作/math/math.h"
+    ],
+    "22-鼠标操作/gpu/texture.h": [
+      "22-鼠标操作/global/base.h",
+      "22-鼠标操作/math/math.h"
+    ],
+    "22-鼠标操作/gpu/vao.cpp": [
+      "22-鼠标操作/gpu/vao.h"
+    ],
+    "22-鼠标操作/gpu/vao.h": [
+      "22-鼠标操作/global/base.h",
+      "22-鼠标操作/gpu/dataStructures.h"
+    ],
+    "22-鼠标操作/main.cpp": [
+      "22-鼠标操作/application/camera.h",
+      "22-鼠标操作/application/image.h",
+      "22-鼠标操作/gpu/dataStructures.h",
+      "22-鼠标操作/gpu/gpu.h",
+      "22-鼠标操作/gpu/shader/textureShader.h",
+      "22-鼠标操作/ui/rendererbridge.h"
+    ],
+    "22-鼠标操作/math/math.h": [
+      "22-鼠标操作/math/mathFunctions.h",
+      "22-鼠标操作/math/matrix.h",
+      "22-鼠标操作/math/quaternion.h",
+      "22-鼠标操作/math/vector.h"
+    ],
+    "22-鼠标操作/math/mathFunctions.h": [
+      "22-鼠标操作/global/base.h",
+      "22-鼠标操作/math/matrix.h",
+      "22-鼠标操作/math/vector.h"
+    ],
+    "22-鼠标操作/math/matrix.h": [
+      "22-鼠标操作/math/vector.h"
+    ],
+    "22-鼠标操作/math/quaternion.h": [
+      "22-鼠标操作/math/matrix.h",
+      "22-鼠标操作/math/vector.h"
+    ],
+    "22-鼠标操作/math/vector.h": [],
+    "22-鼠标操作/openspec/changes/add-mouse-interaction/.openspec.yaml": [],
+    "22-鼠标操作/openspec/changes/add-mouse-interaction/design.md": [],
+    "22-鼠标操作/openspec/changes/add-mouse-interaction/proposal.md": [],
+    "22-鼠标操作/openspec/changes/add-mouse-interaction/specs/mouse-interaction/spec.md": [],
+    "22-鼠标操作/openspec/changes/add-mouse-interaction/tasks.md": [],
+    "22-鼠标操作/openspec/changes/convert-ui-to-qml/.openspec.yaml": [],
+    "22-鼠标操作/openspec/changes/convert-ui-to-qml/design.md": [],
+    "22-鼠标操作/openspec/changes/convert-ui-to-qml/proposal.md": [],
+    "22-鼠标操作/openspec/changes/convert-ui-to-qml/specs/qml-ui/spec.md": [],
+    "22-鼠标操作/openspec/changes/convert-ui-to-qml/tasks.md": [],
+    "22-鼠标操作/openspec/changes/move-interactions-to-camera/.openspec.yaml": [],
+    "22-鼠标操作/openspec/changes/move-interactions-to-camera/design.md": [],
+    "22-鼠标操作/openspec/changes/move-interactions-to-camera/proposal.md": [],
+    "22-鼠标操作/openspec/changes/move-interactions-to-camera/specs/mouse-interaction/spec.md": [],
+    "22-鼠标操作/openspec/changes/move-interactions-to-camera/tasks.md": [],
+    "22-鼠标操作/openspec/config.yaml": [],
+    "22-鼠标操作/ui/main.qml": [],
+    "22-鼠标操作/ui/qmldir": [],
+    "22-鼠标操作/ui/rendererbridge.cpp": [
+      "22-鼠标操作/application/camera.h",
+      "22-鼠标操作/global/base.h",
+      "22-鼠标操作/gpu/frameBuffer.h",
+      "22-鼠标操作/gpu/gpu.h",
+      "22-鼠标操作/ui/rendererbridge.h"
+    ],
+    "22-鼠标操作/ui/rendererbridge.h": [],
+    "23-光照/AGENTS.md": [],
+    "23-光照/CMakeLists.txt": [],
+    "23-光照/README.md": [],
+    "23-光照/build.sh": [],
+    "23-光照/src/CMakeLists.txt": [],
+    "23-光照/src/application/CMakeLists.txt": [],
+    "23-光照/src/application/application.cpp": [
+      "23-光照/src/application/application.h"
+    ],
+    "23-光照/src/application/application.h": [
+      "23-光照/src/application/camera.h",
+      "23-光照/src/global/base.h"
+    ],
+    "23-光照/src/application/camera.cpp": [
+      "23-光照/src/application/camera.h"
+    ],
+    "23-光照/src/application/camera.h": [
+      "23-光照/src/global/base.h",
+      "23-光照/src/math/math.h"
+    ],
+    "23-光照/src/application/image.cpp": [
+      "23-光照/src/application/image.h",
+      "23-光照/src/application/stb_image.h"
+    ],
+    "23-光照/src/application/image.h": [
+      "23-光照/src/global/base.h"
+    ],
+    "23-光照/src/application/stb_image.h": [],
+    "23-光照/src/global/base.h": [],
+    "23-光照/src/gpu/CMakeLists.txt": [],
+    "23-光照/src/gpu/bufferObject.cpp": [
+      "23-光照/src/gpu/bufferObject.h"
+    ],
+    "23-光照/src/gpu/bufferObject.h": [
+      "23-光照/src/global/base.h"
+    ],
+    "23-光照/src/gpu/clipper.cpp": [
+      "23-光照/src/gpu/clipper.h",
+      "23-光照/src/math/math.h"
+    ],
+    "23-光照/src/gpu/clipper.h": [
+      "23-光照/src/gpu/dataStructures.h"
+    ],
+    "23-光照/src/gpu/dataStructures.h": [
+      "23-光照/src/global/base.h",
+      "23-光照/src/math/math.h"
+    ],
+    "23-光照/src/gpu/frameBuffer.cpp": [
+      "23-光照/src/gpu/frameBuffer.h"
+    ],
+    "23-光照/src/gpu/frameBuffer.h": [
+      "23-光照/src/global/base.h"
+    ],
+    "23-光照/src/gpu/gpu.cpp": [
+      "23-光照/src/gpu/clipper.h",
+      "23-光照/src/gpu/gpu.h",
+      "23-光照/src/gpu/raster.h"
+    ],
+    "23-光照/src/gpu/gpu.h": [
+      "23-光照/src/global/base.h",
+      "23-光照/src/gpu/bufferObject.h",
+      "23-光照/src/gpu/dataStructures.h",
+      "23-光照/src/gpu/frameBuffer.h",
+      "23-光照/src/gpu/shader.h",
+      "23-光照/src/gpu/texture.h",
+      "23-光照/src/gpu/vao.h",
+      "23-光照/src/math/math.h"
+    ],
+    "23-光照/src/gpu/raster.cpp": [
+      "23-光照/src/gpu/dataStructures.h",
+      "23-光照/src/gpu/raster.h",
+      "23-光照/src/math/math.h"
+    ],
+    "23-光照/src/gpu/raster.h": [
+      "23-光照/src/global/base.h",
+      "23-光照/src/gpu/dataStructures.h"
+    ],
+    "23-光照/src/gpu/shader.cpp": [
+      "23-光照/src/gpu/shader.h"
+    ],
+    "23-光照/src/gpu/shader.h": [
+      "23-光照/src/global/base.h",
+      "23-光照/src/gpu/bufferObject.h",
+      "23-光照/src/gpu/dataStructures.h",
+      "23-光照/src/gpu/texture.h"
+    ],
+    "23-光照/src/gpu/shader/defaultShader.cpp": [
+      "23-光照/src/gpu/shader/defaultShader.h"
+    ],
+    "23-光照/src/gpu/shader/defaultShader.h": [
+      "23-光照/src/gpu/shader.h",
+      "23-光照/src/math/math.h"
+    ],
+    "23-光照/src/gpu/shader/lightShader.cpp": [
+      "23-光照/src/gpu/shader/lightShader.h"
+    ],
+    "23-光照/src/gpu/shader/lightShader.h": [
+      "23-光照/src/gpu/shader.h",
+      "23-光照/src/math/math.h"
+    ],
+    "23-光照/src/gpu/shader/textureShader.cpp": [
+      "23-光照/src/gpu/shader/textureShader.h"
+    ],
+    "23-光照/src/gpu/shader/textureShader.h": [
+      "23-光照/src/gpu/shader.h",
+      "23-光照/src/math/math.h"
+    ],
+    "23-光照/src/gpu/texture.cpp": [
+      "23-光照/src/gpu/texture.h",
+      "23-光照/src/math/math.h"
+    ],
+    "23-光照/src/gpu/texture.h": [
+      "23-光照/src/global/base.h",
+      "23-光照/src/math/math.h"
+    ],
+    "23-光照/src/gpu/vao.cpp": [
+      "23-光照/src/gpu/vao.h"
+    ],
+    "23-光照/src/gpu/vao.h": [
+      "23-光照/src/global/base.h",
+      "23-光照/src/gpu/dataStructures.h"
+    ],
+    "23-光照/src/main.cpp": [
+      "23-光照/src/application/application.h",
+      "23-光照/src/application/camera.h",
+      "23-光照/src/application/image.h",
+      "23-光照/src/gpu/dataStructures.h",
+      "23-光照/src/gpu/gpu.h",
+      "23-光照/src/gpu/shader/lightShader.h",
+      "23-光照/src/ui/rendererbridge.h"
+    ],
+    "23-光照/src/math/math.h": [
+      "23-光照/src/math/mathFunctions.h",
+      "23-光照/src/math/matrix.h",
+      "23-光照/src/math/vector.h"
+    ],
+    "23-光照/src/math/mathFunctions.h": [
+      "23-光照/src/global/base.h",
+      "23-光照/src/math/matrix.h",
+      "23-光照/src/math/vector.h"
+    ],
+    "23-光照/src/math/matrix.h": [
+      "23-光照/src/math/vector.h"
+    ],
+    "23-光照/src/math/vector.h": [],
+    "23-光照/src/ui/Main.qml": [],
+    "23-光照/src/ui/frameview.cpp": [
+      "23-光照/src/ui/frameview.h"
+    ],
+    "23-光照/src/ui/frameview.h": [],
+    "23-光照/src/ui/rendererbridge.cpp": [
+      "23-光照/src/application/application.h",
+      "23-光照/src/global/base.h",
+      "23-光照/src/gpu/frameBuffer.h",
+      "23-光照/src/gpu/gpu.h",
+      "23-光照/src/ui/frameview.h",
+      "23-光照/src/ui/rendererbridge.h"
+    ],
+    "23-光照/src/ui/rendererbridge.h": [],
+    "24-模型/.claude/settings.local.json": [],
+    "24-模型/AGENTS.md": [],
+    "24-模型/CLAUDE.md": [],
+    "24-模型/CMakeLists.txt": [],
+    "24-模型/CMakeSettings.json": [],
+    "24-模型/README.md": [],
+    "24-模型/application/CMakeLists.txt": [],
+    "24-模型/application/application.cpp": [
+      "24-模型/application/application.h"
+    ],
+    "24-模型/application/application.h": [
+      "24-模型/application/camera.h",
+      "24-模型/global/base.h"
+    ],
+    "24-模型/application/camera.cpp": [
+      "24-模型/application/camera.h"
+    ],
+    "24-模型/application/camera.h": [
+      "24-模型/global/base.h",
+      "24-模型/math/math.h"
+    ],
+    "24-模型/application/image.cpp": [
+      "24-模型/application/image.h",
+      "24-模型/application/stb_image.h"
+    ],
+    "24-模型/application/image.h": [
+      "24-模型/global/base.h"
+    ],
+    "24-模型/application/model.cpp": [
+      "24-模型/application/model.h",
+      "24-模型/gpu/gpu.h"
+    ],
+    "24-模型/application/model.h": [
+      "24-模型/application/image.h",
+      "24-模型/global/base.h",
+      "24-模型/gpu/shader/lightShader.h",
+      "24-模型/math/math.h"
+    ],
+    "24-模型/application/stb_image.h": [],
+    "24-模型/assets/model/Fist Fight B.fbx": [],
+    "24-模型/assets/model/bag/backpack.mtl": [],
+    "24-模型/assets/model/bag/backpack.obj": [],
+    "24-模型/assets/model/bag/source_attribution.txt": [],
+    "24-模型/assets/model/dinosaur/source/Rampaging T-Rex.glb": [],
+    "24-模型/build.sh": [],
+    "24-模型/global/base.h": [],
+    "24-模型/gpu/CMakeLists.txt": [],
+    "24-模型/gpu/bufferObject.cpp": [
+      "24-模型/gpu/bufferObject.h"
+    ],
+    "24-模型/gpu/bufferObject.h": [
+      "24-模型/global/base.h"
+    ],
+    "24-模型/gpu/clipper.cpp": [
+      "24-模型/gpu/clipper.h",
+      "24-模型/math/math.h"
+    ],
+    "24-模型/gpu/clipper.h": [
+      "24-模型/gpu/dataStructures.h"
+    ],
+    "24-模型/gpu/dataStructures.h": [
+      "24-模型/global/base.h",
+      "24-模型/math/math.h"
+    ],
+    "24-模型/gpu/frameBuffer.cpp": [
+      "24-模型/gpu/frameBuffer.h"
+    ],
+    "24-模型/gpu/frameBuffer.h": [
+      "24-模型/global/base.h"
+    ],
+    "24-模型/gpu/gpu.cpp": [
+      "24-模型/gpu/clipper.h",
+      "24-模型/gpu/gpu.h",
+      "24-模型/gpu/raster.h"
+    ],
+    "24-模型/gpu/gpu.h": [
+      "24-模型/global/base.h",
+      "24-模型/gpu/bufferObject.h",
+      "24-模型/gpu/dataStructures.h",
+      "24-模型/gpu/frameBuffer.h",
+      "24-模型/gpu/shader.h",
+      "24-模型/gpu/texture.h",
+      "24-模型/gpu/vao.h",
+      "24-模型/math/math.h"
+    ],
+    "24-模型/gpu/raster.cpp": [
+      "24-模型/gpu/dataStructures.h",
+      "24-模型/gpu/raster.h",
+      "24-模型/math/math.h"
+    ],
+    "24-模型/gpu/raster.h": [
+      "24-模型/global/base.h",
+      "24-模型/gpu/dataStructures.h"
+    ],
+    "24-模型/gpu/shader.cpp": [
+      "24-模型/gpu/shader.h"
+    ],
+    "24-模型/gpu/shader.h": [
+      "24-模型/global/base.h",
+      "24-模型/gpu/bufferObject.h",
+      "24-模型/gpu/dataStructures.h",
+      "24-模型/gpu/texture.h"
+    ],
+    "24-模型/gpu/shader/defaultShader.cpp": [
+      "24-模型/gpu/shader/defaultShader.h"
+    ],
+    "24-模型/gpu/shader/defaultShader.h": [
+      "24-模型/gpu/shader.h",
+      "24-模型/math/math.h"
+    ],
+    "24-模型/gpu/shader/lightShader.cpp": [
+      "24-模型/gpu/shader/lightShader.h"
+    ],
+    "24-模型/gpu/shader/lightShader.h": [
+      "24-模型/gpu/shader.h",
+      "24-模型/math/math.h"
+    ],
+    "24-模型/gpu/shader/textureShader.cpp": [
+      "24-模型/gpu/shader/textureShader.h"
+    ],
+    "24-模型/gpu/shader/textureShader.h": [
+      "24-模型/gpu/shader.h",
+      "24-模型/math/math.h"
+    ],
+    "24-模型/gpu/texture.cpp": [
+      "24-模型/gpu/texture.h",
+      "24-模型/math/math.h"
+    ],
+    "24-模型/gpu/texture.h": [
+      "24-模型/global/base.h",
+      "24-模型/math/math.h"
+    ],
+    "24-模型/gpu/vao.cpp": [
+      "24-模型/gpu/vao.h"
+    ],
+    "24-模型/gpu/vao.h": [
+      "24-模型/global/base.h",
+      "24-模型/gpu/dataStructures.h"
+    ],
+    "24-模型/main.cpp": [
+      "24-模型/application/application.h",
+      "24-模型/application/camera.h",
+      "24-模型/application/image.h",
+      "24-模型/application/model.h",
+      "24-模型/gpu/dataStructures.h",
+      "24-模型/gpu/gpu.h",
+      "24-模型/gpu/shader/lightShader.h",
+      "24-模型/ui/rendererbridge.h"
+    ],
+    "24-模型/math/math.h": [
+      "24-模型/math/mathFunctions.h",
+      "24-模型/math/matrix.h",
+      "24-模型/math/vector.h"
+    ],
+    "24-模型/math/mathFunctions.h": [
+      "24-模型/global/base.h",
+      "24-模型/math/matrix.h",
+      "24-模型/math/vector.h"
+    ],
+    "24-模型/math/matrix.h": [
+      "24-模型/math/vector.h"
+    ],
+    "24-模型/math/vector.h": [],
+    "24-模型/thirdParty/bin/assimp/assimp-vc143-mtd.dll": [],
+    "24-模型/thirdParty/include/assimp/Base64.hpp": [],
+    "24-模型/thirdParty/include/assimp/BaseImporter.h": [],
+    "24-模型/thirdParty/include/assimp/Bitmap.h": [],
+    "24-模型/thirdParty/include/assimp/BlobIOSystem.h": [],
+    "24-模型/thirdParty/include/assimp/ByteSwapper.h": [],
+    "24-模型/thirdParty/include/assimp/ColladaMetaData.h": [],
+    "24-模型/thirdParty/include/assimp/Compiler/poppack1.h": [],
+    "24-模型/thirdParty/include/assimp/Compiler/pstdint.h": [],
+    "24-模型/thirdParty/include/assimp/Compiler/pushpack1.h": [],
+    "24-模型/thirdParty/include/assimp/CreateAnimMesh.h": [],
+    "24-模型/thirdParty/include/assimp/DefaultIOStream.h": [],
+    "24-模型/thirdParty/include/assimp/DefaultIOSystem.h": [],
+    "24-模型/thirdParty/include/assimp/DefaultLogger.hpp": [],
+    "24-模型/thirdParty/include/assimp/Exceptional.h": [],
+    "24-模型/thirdParty/include/assimp/Exporter.hpp": [],
+    "24-模型/thirdParty/include/assimp/GenericProperty.h": [],
+    "24-模型/thirdParty/include/assimp/GltfMaterial.h": [],
+    "24-模型/thirdParty/include/assimp/Hash.h": [],
+    "24-模型/thirdParty/include/assimp/IOStream.hpp": [],
+    "24-模型/thirdParty/include/assimp/IOStreamBuffer.h": [],
+    "24-模型/thirdParty/include/assimp/IOSystem.hpp": [],
+    "24-模型/thirdParty/include/assimp/Importer.hpp": [],
+    "24-模型/thirdParty/include/assimp/LineSplitter.h": [],
+    "24-模型/thirdParty/include/assimp/LogAux.h": [],
+    "24-模型/thirdParty/include/assimp/LogStream.hpp": [],
+    "24-模型/thirdParty/include/assimp/Logger.hpp": [],
+    "24-模型/thirdParty/include/assimp/MathFunctions.h": [],
+    "24-模型/thirdParty/include/assimp/MemoryIOWrapper.h": [],
+    "24-模型/thirdParty/include/assimp/NullLogger.hpp": [],
+    "24-模型/thirdParty/include/assimp/ObjMaterial.h": [],
+    "24-模型/thirdParty/include/assimp/ParsingUtils.h": [],
+    "24-模型/thirdParty/include/assimp/Profiler.h": [],
+    "24-模型/thirdParty/include/assimp/ProgressHandler.hpp": [],
+    "24-模型/thirdParty/include/assimp/RemoveComments.h": [],
+    "24-模型/thirdParty/include/assimp/SGSpatialSort.h": [],
+    "24-模型/thirdParty/include/assimp/SceneCombiner.h": [],
+    "24-模型/thirdParty/include/assimp/SkeletonMeshBuilder.h": [],
+    "24-模型/thirdParty/include/assimp/SmallVector.h": [],
+    "24-模型/thirdParty/include/assimp/SmoothingGroups.h": [],
+    "24-模型/thirdParty/include/assimp/SmoothingGroups.inl": [],
+    "24-模型/thirdParty/include/assimp/SpatialSort.h": [],
+    "24-模型/thirdParty/include/assimp/StandardShapes.h": [],
+    "24-模型/thirdParty/include/assimp/StreamReader.h": [],
+    "24-模型/thirdParty/include/assimp/StreamWriter.h": [],
+    "24-模型/thirdParty/include/assimp/StringComparison.h": [],
+    "24-模型/thirdParty/include/assimp/StringUtils.h": [],
+    "24-模型/thirdParty/include/assimp/Subdivision.h": [],
+    "24-模型/thirdParty/include/assimp/TinyFormatter.h": [],
+    "24-模型/thirdParty/include/assimp/Vertex.h": [],
+    "24-模型/thirdParty/include/assimp/XMLTools.h": [],
+    "24-模型/thirdParty/include/assimp/XmlParser.h": [],
+    "24-模型/thirdParty/include/assimp/ZipArchiveIOSystem.h": [],
+    "24-模型/thirdParty/include/assimp/aabb.h": [],
+    "24-模型/thirdParty/include/assimp/ai_assert.h": [],
+    "24-模型/thirdParty/include/assimp/anim.h": [],
+    "24-模型/thirdParty/include/assimp/camera.h": [],
+    "24-模型/thirdParty/include/assimp/cexport.h": [],
+    "24-模型/thirdParty/include/assimp/cfileio.h": [],
+    "24-模型/thirdParty/include/assimp/cimport.h": [],
+    "24-模型/thirdParty/include/assimp/color4.h": [],
+    "24-模型/thirdParty/include/assimp/color4.inl": [],
+    "24-模型/thirdParty/include/assimp/commonMetaData.h": [],
+    "24-模型/thirdParty/include/assimp/config.h": [],
+    "24-模型/thirdParty/include/assimp/defs.h": [],
+    "24-模型/thirdParty/include/assimp/fast_atof.h": [],
+    "24-模型/thirdParty/include/assimp/importerdesc.h": [],
+    "24-模型/thirdParty/include/assimp/light.h": [],
+    "24-模型/thirdParty/include/assimp/material.h": [],
+    "24-模型/thirdParty/include/assimp/material.inl": [],
+    "24-模型/thirdParty/include/assimp/matrix3x3.h": [],
+    "24-模型/thirdParty/include/assimp/matrix3x3.inl": [],
+    "24-模型/thirdParty/include/assimp/matrix4x4.h": [],
+    "24-模型/thirdParty/include/assimp/matrix4x4.inl": [],
+    "24-模型/thirdParty/include/assimp/mesh.h": [],
+    "24-模型/thirdParty/include/assimp/metadata.h": [],
+    "24-模型/thirdParty/include/assimp/pbrmaterial.h": [],
+    "24-模型/thirdParty/include/assimp/postprocess.h": [],
+    "24-模型/thirdParty/include/assimp/qnan.h": [],
+    "24-模型/thirdParty/include/assimp/quaternion.h": [],
+    "24-模型/thirdParty/include/assimp/quaternion.inl": [],
+    "24-模型/thirdParty/include/assimp/scene.h": [],
+    "24-模型/thirdParty/include/assimp/texture.h": [],
+    "24-模型/thirdParty/include/assimp/types.h": [],
+    "24-模型/thirdParty/include/assimp/vector2.h": [],
+    "24-模型/thirdParty/include/assimp/vector2.inl": [],
+    "24-模型/thirdParty/include/assimp/vector3.h": [],
+    "24-模型/thirdParty/include/assimp/vector3.inl": [],
+    "24-模型/thirdParty/include/assimp/version.h": [],
+    "24-模型/thirdParty/lib/assimp/assimp-vc143-mtd.lib": [],
+    "24-模型/thirdParty/lib/assimp/zlibstaticd.lib": [],
+    "24-模型/ui/Main.qml": [],
+    "24-模型/ui/frameview.cpp": [
+      "24-模型/ui/frameview.h"
+    ],
+    "24-模型/ui/frameview.h": [],
+    "24-模型/ui/rendererbridge.cpp": [
+      "24-模型/application/application.h",
+      "24-模型/global/base.h",
+      "24-模型/gpu/frameBuffer.h",
+      "24-模型/gpu/gpu.h",
+      "24-模型/ui/frameview.h",
+      "24-模型/ui/rendererbridge.h"
+    ],
+    "24-模型/ui/rendererbridge.h": [],
+    "AGENTS.md": [],
+    "README.md": [],
+    "openspec/config.yaml": [],
+    "slint/bin/slint-compiler": [],
+    "slint/include/slint/private/slint_brush.h": [],
+    "slint/include/slint/private/slint_brush_internal.h": [],
+    "slint/include/slint/private/slint_builtin_structs.h": [],
+    "slint/include/slint/private/slint_builtin_structs_internal.h": [],
+    "slint/include/slint/private/slint_callbacks.h": [],
+    "slint/include/slint/private/slint_color.h": [],
+    "slint/include/slint/private/slint_color_internal.h": [],
+    "slint/include/slint/private/slint_config.h": [],
+    "slint/include/slint/private/slint_enums.h": [],
+    "slint/include/slint/private/slint_enums_internal.h": [],
+    "slint/include/slint/private/slint_events_internal.h": [],
+    "slint/include/slint/private/slint_generated_public.h": [],
+    "slint/include/slint/private/slint_image.h": [],
+    "slint/include/slint/private/slint_image_internal.h": [],
+    "slint/include/slint/private/slint_internal.h": [],
+    "slint/include/slint/private/slint_interpreter_generated_public.h": [],
+    "slint/include/slint/private/slint_interpreter_internal.h": [],
+    "slint/include/slint/private/slint_item_tree.h": [],
+    "slint/include/slint/private/slint_keys.h": [],
+    "slint/include/slint/private/slint_keys_internal.h": [],
+    "slint/include/slint/private/slint_live_preview.h": [],
+    "slint/include/slint/private/slint_models.h": [],
+    "slint/include/slint/private/slint_pathdata.h": [],
+    "slint/include/slint/private/slint_pathdata_internal.h": [],
+    "slint/include/slint/private/slint_platform_internal.h": [],
+    "slint/include/slint/private/slint_point.h": [],
+    "slint/include/slint/private/slint_properties.h": [],
+    "slint/include/slint/private/slint_properties_internal.h": [],
+    "slint/include/slint/private/slint_qt_internal.h": [],
+    "slint/include/slint/private/slint_sharedvector.h": [],
+    "slint/include/slint/private/slint_sharedvector_internal.h": [],
+    "slint/include/slint/private/slint_size.h": [],
+    "slint/include/slint/private/slint_string.h": [],
+    "slint/include/slint/private/slint_string_internal.h": [],
+    "slint/include/slint/private/slint_testing_internal.h": [],
+    "slint/include/slint/private/slint_tests_helpers.h": [],
+    "slint/include/slint/private/slint_timer.h": [],
+    "slint/include/slint/private/slint_timer_internal.h": [],
+    "slint/include/slint/private/slint_window.h": [],
+    "slint/include/slint/private/vtable.h": [],
+    "slint/include/slint/slint-interpreter.h": [
+      "slint/include/slint/slint.h"
+    ],
+    "slint/include/slint/slint-platform.h": [
+      "slint/include/slint/slint.h"
+    ],
+    "slint/include/slint/slint-stm32.h": [
+      "slint/include/slint/slint-platform.h"
+    ],
+    "slint/include/slint/slint-testing.h": [
+      "slint/include/slint/private/slint_testing_internal.h",
+      "slint/include/slint/slint.h"
+    ],
+    "slint/include/slint/slint.h": [
+      "slint/include/slint/private/slint_internal.h",
+      "slint/include/slint/private/slint_item_tree.h",
+      "slint/include/slint/private/slint_keys.h",
+      "slint/include/slint/private/slint_models.h",
+      "slint/include/slint/private/slint_platform_internal.h",
+      "slint/include/slint/private/slint_qt_internal.h",
+      "slint/include/slint/private/slint_window.h"
+    ],
+    "slint/include/slint/slint_interpreter.h": [
+      "slint/include/slint/slint-interpreter.h"
+    ],
+    "slint/lib/cmake/Slint/SlintConfig.cmake": [],
+    "slint/lib/cmake/Slint/SlintConfigVersion.cmake": [],
+    "slint/lib/cmake/Slint/SlintMacro.cmake": [],
+    "slint/lib/cmake/Slint/SlintTargets.cmake": [],
+    "slint/lib/libslint_cpp.a": [],
+    "依赖安装.md": []
+  }
+}

@@ -1,0 +1,892 @@
+{
+  "nodes": [
+    {
+      "id": "file:12-顶点对象/application/application.cpp",
+      "type": "file",
+      "name": "application.cpp",
+      "filePath": "12-顶点对象/application/application.cpp",
+      "summary": "Application类的实现文件，封装Slint UI应用的生命周期管理，包括初始化、运行、渲染图像更新和关闭。",
+      "tags": ["application", "slint-ui", "singleton", "entry-point"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:12-顶点对象/application/application.h",
+      "type": "file",
+      "name": "application.h",
+      "filePath": "12-顶点对象/application/application.h",
+      "summary": "Application类的头文件，采用单例模式封装Slint UI应用，提供窗口创建、事件循环和渲染图像更新接口。",
+      "tags": ["application", "slint-ui", "singleton", "header"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:12-顶点对象/application/image.cpp",
+      "type": "file",
+      "name": "image.cpp",
+      "filePath": "12-顶点对象/application/image.cpp",
+      "summary": "Image类的实现文件，管理图像数据的内存分配和释放，使用memcpy复制像素数据。",
+      "tags": ["image", "memory-management", "data-container"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:12-顶点对象/application/image.h",
+      "type": "file",
+      "name": "image.h",
+      "filePath": "12-顶点对象/application/image.h",
+      "summary": "Image类的头文件，定义图像数据容器，存储宽度、高度和像素数据指针。",
+      "tags": ["image", "data-container", "header"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:12-顶点对象/application/stb_image.h",
+      "type": "file",
+      "name": "stb_image.h",
+      "filePath": "12-顶点对象/application/stb_image.h",
+      "summary": "第三方图像加载库stb_image的单头文件实现，支持JPEG、PNG、BPS、PSD等多种图像格式的解码。",
+      "tags": ["third-party", "image-loading", "header-only", "library"],
+      "complexity": "complex",
+      "languageNotes": "单头文件库设计，通过宏定义控制实现的包含，是C/C++中常见的库分发方式。"
+    },
+    {
+      "id": "file:12-顶点对象/global/base.h",
+      "type": "file",
+      "name": "base.h",
+      "filePath": "12-顶点对象/global/base.h",
+      "summary": "全局基础类型定义头文件，包含RGBA颜色结构体、数学常量宏（PI、DEG2RAD）和基础类型别名。",
+      "tags": ["global", "type-definition", "constants", "header"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:12-顶点对象/gpu/bufferObject.cpp",
+      "type": "file",
+      "name": "bufferObject.cpp",
+      "filePath": "12-顶点对象/gpu/bufferObject.cpp",
+      "summary": "BufferObject类的实现文件，管理顶点缓冲对象(VBO)的内存分配和数据上传。",
+      "tags": ["gpu", "vbo", "buffer", "memory-management"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:12-顶点对象/gpu/bufferObject.h",
+      "type": "file",
+      "name": "bufferObject.h",
+      "filePath": "12-顶点对象/gpu/bufferObject.h",
+      "summary": "BufferObject类的头文件，定义顶点缓冲对象(VBO)，存储顶点数据供GPU读取。",
+      "tags": ["gpu", "vbo", "buffer", "header"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:12-顶点对象/gpu/dataStructures.h",
+      "type": "file",
+      "name": "dataStructures.h",
+      "filePath": "12-顶点对象/gpu/dataStructures.h",
+      "summary": "GPU数据结构定义头文件，包含BindingDescription（顶点属性绑定描述）、VsOutput（顶点着色器输出）和FsOutput（片段着色器输出）。",
+      "tags": ["gpu", "data-structure", "shader", "vertex", "header"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:12-顶点对象/gpu/frameBuffer.cpp",
+      "type": "file",
+      "name": "frameBuffer.cpp",
+      "filePath": "12-顶点对象/gpu/frameBuffer.cpp",
+      "summary": "FrameBuffer类的实现文件，管理帧缓冲的内存分配，包含颜色缓冲和深度缓冲。",
+      "tags": ["gpu", "framebuffer", "rendering", "memory-management"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:12-顶点对象/gpu/frameBuffer.h",
+      "type": "file",
+      "name": "frameBuffer.h",
+      "filePath": "12-顶点对象/gpu/frameBuffer.h",
+      "summary": "FrameBuffer类的头文件，定义帧缓冲结构，包含颜色缓冲、深度缓冲和尺寸信息。",
+      "tags": ["gpu", "framebuffer", "rendering", "header"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:12-顶点对象/gpu/gpu.cpp",
+      "type": "file",
+      "name": "gpu.cpp",
+      "filePath": "12-顶点对象/gpu/gpu.cpp",
+      "summary": "GPU类的实现文件，实现GPU抽象层的核心功能，包括表面初始化、清屏、VBO/VAO的创建和删除。",
+      "tags": ["gpu", "singleton", "resource-management", "core"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:12-顶点对象/gpu/gpu.h",
+      "type": "file",
+      "name": "gpu.h",
+      "filePath": "12-顶点对象/gpu/gpu.h",
+      "summary": "GPU类的头文件，采用单例模式定义GPU抽象层，管理帧缓冲、VBO和VAO资源，通过宏sgl提供全局访问。",
+      "tags": ["gpu", "singleton", "resource-management", "header"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:12-顶点对象/gpu/raster.cpp",
+      "type": "file",
+      "name": "raster.cpp",
+      "filePath": "12-顶点对象/gpu/raster.cpp",
+      "summary": "Raster类的实现文件，包含线段和三角形的光栅化算法，将连续的几何图元离散化为像素点。",
+      "tags": ["gpu", "rasterization", "algorithm", "line", "triangle"],
+      "complexity": "complex",
+      "languageNotes": "实现了Bresenham线段光栅化算法和扫描线三角形光栅化算法，是软件渲染器的核心组件。"
+    },
+    {
+      "id": "file:12-顶点对象/gpu/raster.h",
+      "type": "file",
+      "name": "raster.h",
+      "filePath": "12-顶点对象/gpu/raster.h",
+      "summary": "Raster类的头文件，定义光栅化接口，提供线段和三角形的光栅化及插值方法。",
+      "tags": ["gpu", "rasterization", "algorithm", "header"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:12-顶点对象/gpu/vao.cpp",
+      "type": "file",
+      "name": "vao.cpp",
+      "filePath": "12-顶点对象/gpu/vao.cpp",
+      "summary": "VertexArrayObject类的实现文件，管理顶点数组对象(VAO)的属性绑定配置。",
+      "tags": ["gpu", "vao", "vertex-attributes", "binding"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:12-顶点对象/gpu/vao.h",
+      "type": "file",
+      "name": "vao.h",
+      "filePath": "12-顶点对象/gpu/vao.h",
+      "summary": "VertexArrayObject类的头文件，定义顶点数组对象(VAO)，存储顶点属性的绑定描述映射。",
+      "tags": ["gpu", "vao", "vertex-attributes", "header"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:12-顶点对象/main.cpp",
+      "type": "file",
+      "name": "main.cpp",
+      "filePath": "12-顶点对象/main.cpp",
+      "summary": "程序入口点，初始化Application和GPU单例，演示VBO/VAO的创建和删除，启动60fps的渲染循环。",
+      "tags": ["entry-point", "main", "rendering-loop", "demo"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:12-顶点对象/math/math.h",
+      "type": "file",
+      "name": "math.h",
+      "filePath": "12-顶点对象/math/math.h",
+      "summary": "数学库聚合头文件，包含向量、矩阵和数学函数库的统一入口。",
+      "tags": ["math", "aggregation", "header"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:12-顶点对象/math/mathFunctions.h",
+      "type": "file",
+      "name": "mathFunctions.h",
+      "filePath": "12-顶点对象/math/mathFunctions.h",
+      "summary": "数学函数库头文件，提供多种类型的lerp线性插值函数重载。",
+      "tags": ["math", "interpolation", "lerp", "utility"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:12-顶点对象/math/matrix.h",
+      "type": "file",
+      "name": "matrix.h",
+      "filePath": "12-顶点对象/math/matrix.h",
+      "summary": "矩阵运算库头文件，定义4x4矩阵结构及矩阵乘法、转置、逆矩阵等运算。",
+      "tags": ["math", "matrix", "linear-algebra", "header"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:12-顶点对象/math/vector.h",
+      "type": "file",
+      "name": "vector.h",
+      "filePath": "12-顶点对象/math/vector.h",
+      "summary": "向量运算库头文件，定义2D/3D/4D向量模板结构及向量加减乘除、点积、叉积、归一化等运算。",
+      "tags": ["math", "vector", "linear-algebra", "header"],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:12-顶点对象/application/application.h:Application",
+      "type": "class",
+      "name": "Application",
+      "filePath": "12-顶点对象/application/application.h",
+      "lineRange": [9, 32],
+      "summary": "Slint UI应用封装类，采用单例模式管理窗口生命周期，提供初始化、运行、关闭和渲染图像更新接口。",
+      "tags": ["singleton", "application", "slint-ui", "lifecycle"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:12-顶点对象/gpu/bufferObject.h:BufferObject",
+      "type": "class",
+      "name": "BufferObject",
+      "filePath": "12-顶点对象/gpu/bufferObject.h",
+      "lineRange": [4, 17],
+      "summary": "顶点缓冲对象(VBO)类，管理顶点数据的内存存储，支持数据上传和缓冲区大小查询。",
+      "tags": ["gpu", "vbo", "buffer", "vertex-data"],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:12-顶点对象/gpu/gpu.h:GPU",
+      "type": "class",
+      "name": "GPU",
+      "filePath": "12-顶点对象/gpu/gpu.h",
+      "lineRange": [12, 41],
+      "summary": "GPU抽象层核心类，采用单例模式管理帧缓冲、VBO和VAO资源，模拟OpenGL ES的GPU功能。",
+      "tags": ["singleton", "gpu", "resource-management", "core"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:12-顶点对象/gpu/raster.h:Raster",
+      "type": "class",
+      "name": "Raster",
+      "filePath": "12-顶点对象/gpu/raster.h",
+      "lineRange": [9, 31],
+      "summary": "光栅化算法类，提供静态接口将线段和三角形图元离散化为像素点，是渲染管线的核心组件。",
+      "tags": ["gpu", "rasterization", "algorithm", "static"],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:12-顶点对象/gpu/vao.h:VertexArrayObject",
+      "type": "class",
+      "name": "VertexArrayObject",
+      "filePath": "12-顶点对象/gpu/vao.h",
+      "lineRange": [13, 25],
+      "summary": "顶点数组对象(VAO)类，管理顶点属性的绑定描述，定义如何从VBO中读取顶点数据。",
+      "tags": ["gpu", "vao", "vertex-attributes", "binding"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:12-顶点对象/global/base.h:RGBA",
+      "type": "function",
+      "name": "RGBA",
+      "filePath": "12-顶点对象/global/base.h",
+      "lineRange": [22, 32],
+      "summary": "RGBA颜色结构体的构造函数，支持RGBA四个分量的初始化，默认值为白色(255,255,255,255)。",
+      "tags": ["constructor", "color", "rgba"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:12-顶点对象/gpu/bufferObject.cpp:setBufferData",
+      "type": "function",
+      "name": "setBufferData",
+      "filePath": "12-顶点对象/gpu/bufferObject.cpp",
+      "lineRange": [12, 24],
+      "summary": "设置VBO的缓冲数据，将外部数据复制到BufferObject内部存储，更新缓冲区大小。",
+      "tags": ["gpu", "vbo", "data-upload", "buffer"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:12-顶点对象/gpu/frameBuffer.cpp:FrameBuffer",
+      "type": "function",
+      "name": "FrameBuffer",
+      "filePath": "12-顶点对象/gpu/frameBuffer.cpp",
+      "lineRange": [3, 17],
+      "summary": "FrameBuffer构造函数，分配颜色缓冲和深度缓冲的内存，初始化帧缓冲的所有像素。",
+      "tags": ["constructor", "framebuffer", "memory-allocation"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:12-顶点对象/gpu/gpu.cpp:~GPU",
+      "type": "function",
+      "name": "~GPU",
+      "filePath": "12-顶点对象/gpu/gpu.cpp",
+      "lineRange": [15, 29],
+      "summary": "GPU析构函数，释放所有VBO、VAO资源和帧缓冲内存，确保无内存泄漏。",
+      "tags": ["destructor", "gpu", "resource-cleanup", "memory-management"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:12-顶点对象/gpu/gpu.cpp:deleteBuffer",
+      "type": "function",
+      "name": "deleteBuffer",
+      "filePath": "12-顶点对象/gpu/gpu.cpp",
+      "lineRange": [47, 56],
+      "summary": "删除指定ID的VBO，释放其内存并从缓冲映射中移除。",
+      "tags": ["gpu", "vbo", "resource-cleanup"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:12-顶点对象/gpu/gpu.cpp:deleteVertexArray",
+      "type": "function",
+      "name": "deleteVertexArray",
+      "filePath": "12-顶点对象/gpu/gpu.cpp",
+      "lineRange": [65, 75],
+      "summary": "删除指定ID的VAO，释放其内存并从VAO映射中移除。",
+      "tags": ["gpu", "vao", "resource-cleanup"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:12-顶点对象/gpu/raster.cpp:rasterizeLine",
+      "type": "function",
+      "name": "rasterizeLine",
+      "filePath": "12-顶点对象/gpu/raster.cpp",
+      "lineRange": [9, 86],
+      "summary": "线段光栅化算法实现，使用Bresenham算法将连续线段离散化为像素点，支持属性插值。",
+      "tags": ["rasterization", "bresenham", "line", "algorithm"],
+      "complexity": "complex",
+      "languageNotes": "实现了经典的Bresenham线段光栅化算法，通过整数运算避免浮点除法，提高光栅化效率。"
+    },
+    {
+      "id": "function:12-顶点对象/gpu/raster.cpp:interpolantLine",
+      "type": "function",
+      "name": "interpolantLine",
+      "filePath": "12-顶点对象/gpu/raster.cpp",
+      "lineRange": [88, 100],
+      "summary": "线段属性插值函数，根据参数t在线段两端点之间插值计算中间点的颜色、UV等属性。",
+      "tags": ["interpolation", "line", "attribute"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:12-顶点对象/gpu/raster.cpp:rasterizeTriangle",
+      "type": "function",
+      "name": "rasterizeTriangle",
+      "filePath": "12-顶点对象/gpu/raster.cpp",
+      "lineRange": [102, 136],
+      "summary": "三角形光栅化算法实现，使用扫描线方法将三角形图元离散化为像素点。",
+      "tags": ["rasterization", "triangle", "scanline", "algorithm"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:12-顶点对象/gpu/raster.cpp:interpolantTriangle",
+      "type": "function",
+      "name": "interpolantTriangle",
+      "filePath": "12-顶点对象/gpu/raster.cpp",
+      "lineRange": [138, 161],
+      "summary": "三角形属性插值函数，使用重心坐标在三角形三个顶点之间插值计算内部点的属性。",
+      "tags": ["interpolation", "triangle", "barycentric"],
+      "complexity": "moderate",
+      "languageNotes": "使用重心坐标(Barycentric Coordinates)进行三角形内部点的属性插值，是图形学中的经典技术。"
+    },
+    {
+      "id": "function:12-顶点对象/gpu/vao.cpp:set",
+      "type": "function",
+      "name": "set",
+      "filePath": "12-顶点对象/gpu/vao.cpp",
+      "lineRange": [6, 17],
+      "summary": "设置VAO的顶点属性绑定，将BindingDescription添加到绑定映射中。",
+      "tags": ["gpu", "vao", "vertex-attributes", "binding"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:12-顶点对象/main.cpp:frameUpdate",
+      "type": "function",
+      "name": "frameUpdate",
+      "filePath": "12-顶点对象/main.cpp",
+      "lineRange": [33, 52],
+      "summary": "帧更新回调函数，执行渲染并将帧缓冲转换为Slint图像格式更新到UI窗口。",
+      "tags": ["rendering-loop", "frame-update", "slint-ui"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:12-顶点对象/main.cpp:main",
+      "type": "function",
+      "name": "main",
+      "filePath": "12-顶点对象/main.cpp",
+      "lineRange": [54, 72],
+      "summary": "程序主函数，初始化Application和GPU单例，演示VBO/VAO操作，启动60fps渲染循环。",
+      "tags": ["entry-point", "main", "initialization"],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:12-顶点对象/application/application.cpp",
+      "target": "file:12-顶点对象/application/application.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:12-顶点对象/application/application.h",
+      "target": "file:12-顶点对象/global/base.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:12-顶点对象/application/image.cpp",
+      "target": "file:12-顶点对象/application/image.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:12-顶点对象/application/image.cpp",
+      "target": "file:12-顶点对象/application/stb_image.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:12-顶点对象/application/image.h",
+      "target": "file:12-顶点对象/global/base.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:12-顶点对象/gpu/bufferObject.cpp",
+      "target": "file:12-顶点对象/gpu/bufferObject.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:12-顶点对象/gpu/bufferObject.h",
+      "target": "file:12-顶点对象/global/base.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:12-顶点对象/gpu/dataStructures.h",
+      "target": "file:12-顶点对象/global/base.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:12-顶点对象/gpu/dataStructures.h",
+      "target": "file:12-顶点对象/math/math.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:12-顶点对象/gpu/frameBuffer.cpp",
+      "target": "file:12-顶点对象/gpu/frameBuffer.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:12-顶点对象/gpu/frameBuffer.h",
+      "target": "file:12-顶点对象/global/base.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:12-顶点对象/gpu/gpu.cpp",
+      "target": "file:12-顶点对象/gpu/gpu.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:12-顶点对象/gpu/gpu.cpp",
+      "target": "file:12-顶点对象/gpu/raster.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:12-顶点对象/gpu/gpu.h",
+      "target": "file:12-顶点对象/global/base.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:12-顶点对象/gpu/gpu.h",
+      "target": "file:12-顶点对象/gpu/bufferObject.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:12-顶点对象/gpu/gpu.h",
+      "target": "file:12-顶点对象/gpu/dataStructures.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:12-顶点对象/gpu/gpu.h",
+      "target": "file:12-顶点对象/gpu/frameBuffer.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:12-顶点对象/gpu/gpu.h",
+      "target": "file:12-顶点对象/gpu/vao.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:12-顶点对象/gpu/gpu.h",
+      "target": "file:12-顶点对象/math/math.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:12-顶点对象/gpu/raster.cpp",
+      "target": "file:12-顶点对象/gpu/dataStructures.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:12-顶点对象/gpu/raster.cpp",
+      "target": "file:12-顶点对象/gpu/raster.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:12-顶点对象/gpu/raster.cpp",
+      "target": "file:12-顶点对象/math/math.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:12-顶点对象/gpu/raster.h",
+      "target": "file:12-顶点对象/global/base.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:12-顶点对象/gpu/raster.h",
+      "target": "file:12-顶点对象/gpu/dataStructures.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:12-顶点对象/gpu/vao.cpp",
+      "target": "file:12-顶点对象/gpu/vao.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:12-顶点对象/gpu/vao.h",
+      "target": "file:12-顶点对象/global/base.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:12-顶点对象/gpu/vao.h",
+      "target": "file:12-顶点对象/gpu/dataStructures.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:12-顶点对象/main.cpp",
+      "target": "file:12-顶点对象/application/application.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:12-顶点对象/main.cpp",
+      "target": "file:12-顶点对象/gpu/dataStructures.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:12-顶点对象/main.cpp",
+      "target": "file:12-顶点对象/gpu/gpu.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:12-顶点对象/math/math.h",
+      "target": "file:12-顶点对象/math/mathFunctions.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:12-顶点对象/math/math.h",
+      "target": "file:12-顶点对象/math/matrix.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:12-顶点对象/math/math.h",
+      "target": "file:12-顶点对象/math/vector.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:12-顶点对象/math/mathFunctions.h",
+      "target": "file:12-顶点对象/global/base.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:12-顶点对象/math/mathFunctions.h",
+      "target": "file:12-顶点对象/math/matrix.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:12-顶点对象/math/mathFunctions.h",
+      "target": "file:12-顶点对象/math/vector.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:12-顶点对象/application/application.h",
+      "target": "class:12-顶点对象/application/application.h:Application",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:12-顶点对象/gpu/bufferObject.h",
+      "target": "class:12-顶点对象/gpu/bufferObject.h:BufferObject",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:12-顶点对象/gpu/gpu.h",
+      "target": "class:12-顶点对象/gpu/gpu.h:GPU",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:12-顶点对象/gpu/raster.h",
+      "target": "class:12-顶点对象/gpu/raster.h:Raster",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:12-顶点对象/gpu/vao.h",
+      "target": "class:12-顶点对象/gpu/vao.h:VertexArrayObject",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:12-顶点对象/global/base.h",
+      "target": "function:12-顶点对象/global/base.h:RGBA",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:12-顶点对象/gpu/bufferObject.cpp",
+      "target": "function:12-顶点对象/gpu/bufferObject.cpp:setBufferData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:12-顶点对象/gpu/frameBuffer.cpp",
+      "target": "function:12-顶点对象/gpu/frameBuffer.cpp:FrameBuffer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:12-顶点对象/gpu/gpu.cpp",
+      "target": "function:12-顶点对象/gpu/gpu.cpp:~GPU",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:12-顶点对象/gpu/gpu.cpp",
+      "target": "function:12-顶点对象/gpu/gpu.cpp:deleteBuffer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:12-顶点对象/gpu/gpu.cpp",
+      "target": "function:12-顶点对象/gpu/gpu.cpp:deleteVertexArray",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:12-顶点对象/gpu/raster.cpp",
+      "target": "function:12-顶点对象/gpu/raster.cpp:rasterizeLine",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:12-顶点对象/gpu/raster.cpp",
+      "target": "function:12-顶点对象/gpu/raster.cpp:interpolantLine",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:12-顶点对象/gpu/raster.cpp",
+      "target": "function:12-顶点对象/gpu/raster.cpp:rasterizeTriangle",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:12-顶点对象/gpu/raster.cpp",
+      "target": "function:12-顶点对象/gpu/raster.cpp:interpolantTriangle",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:12-顶点对象/gpu/vao.cpp",
+      "target": "function:12-顶点对象/gpu/vao.cpp:set",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:12-顶点对象/main.cpp",
+      "target": "function:12-顶点对象/main.cpp:frameUpdate",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:12-顶点对象/main.cpp",
+      "target": "function:12-顶点对象/main.cpp:main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:12-顶点对象/application/application.h",
+      "target": "class:12-顶点对象/application/application.h:Application",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:12-顶点对象/gpu/bufferObject.h",
+      "target": "class:12-顶点对象/gpu/bufferObject.h:BufferObject",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:12-顶点对象/gpu/gpu.h",
+      "target": "class:12-顶点对象/gpu/gpu.h:GPU",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:12-顶点对象/gpu/raster.h",
+      "target": "class:12-顶点对象/gpu/raster.h:Raster",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:12-顶点对象/gpu/vao.h",
+      "target": "class:12-顶点对象/gpu/vao.h:VertexArrayObject",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:12-顶点对象/global/base.h",
+      "target": "function:12-顶点对象/global/base.h:RGBA",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:12-顶点对象/gpu/bufferObject.cpp",
+      "target": "function:12-顶点对象/gpu/bufferObject.cpp:setBufferData",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:12-顶点对象/gpu/frameBuffer.cpp",
+      "target": "function:12-顶点对象/gpu/frameBuffer.cpp:FrameBuffer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:12-顶点对象/gpu/gpu.cpp",
+      "target": "function:12-顶点对象/gpu/gpu.cpp:~GPU",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:12-顶点对象/gpu/gpu.cpp",
+      "target": "function:12-顶点对象/gpu/gpu.cpp:deleteBuffer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:12-顶点对象/gpu/gpu.cpp",
+      "target": "function:12-顶点对象/gpu/gpu.cpp:deleteVertexArray",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:12-顶点对象/gpu/raster.cpp",
+      "target": "function:12-顶点对象/gpu/raster.cpp:rasterizeLine",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:12-顶点对象/gpu/raster.cpp",
+      "target": "function:12-顶点对象/gpu/raster.cpp:interpolantLine",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:12-顶点对象/gpu/raster.cpp",
+      "target": "function:12-顶点对象/gpu/raster.cpp:rasterizeTriangle",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:12-顶点对象/gpu/raster.cpp",
+      "target": "function:12-顶点对象/gpu/raster.cpp:interpolantTriangle",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:12-顶点对象/gpu/vao.cpp",
+      "target": "function:12-顶点对象/gpu/vao.cpp:set",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:12-顶点对象/main.cpp",
+      "target": "function:12-顶点对象/main.cpp:frameUpdate",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:12-顶点对象/main.cpp",
+      "target": "function:12-顶点对象/main.cpp:main",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

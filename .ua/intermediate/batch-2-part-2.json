@@ -1,0 +1,325 @@
+{
+  "nodes": [
+    {
+      "id": "file:20-高级纹理/gpu/shader.cpp",
+      "type": "file",
+      "name": "shader.cpp",
+      "filePath": "20-高级纹理/gpu/shader.cpp",
+      "summary": "Shader 基类的实现文件，提供了从缓冲区读取顶点属性向量的工具函数 getVector。",
+      "tags": ["gpu", "shader", "utility"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:20-高级纹理/gpu/shader.h",
+      "type": "file",
+      "name": "shader.h",
+      "filePath": "20-高级纹理/gpu/shader.h",
+      "summary": "Shader 抽象基类的头文件，定义了顶点着色器和片元着色器的纯虚接口，以及属性读取和颜色转换的工具方法。",
+      "tags": ["gpu", "shader", "type-definition", "abstract-class"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:20-高级纹理/gpu/shader.h:Shader",
+      "type": "class",
+      "name": "Shader",
+      "filePath": "20-高级纹理/gpu/shader.h",
+      "lineRange": [7, 42],
+      "summary": "着色器抽象基类，定义了 vertexShader 和 fragmentShader 纯虚接口，提供 getVector 属性读取和 vectorToRGBA 颜色转换工具方法。",
+      "tags": ["gpu", "shader", "abstract-class", "polymorphism"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:20-高级纹理/gpu/shader/defaultShader.cpp",
+      "type": "file",
+      "name": "defaultShader.cpp",
+      "filePath": "20-高级纹理/gpu/shader/defaultShader.cpp",
+      "summary": "DefaultShader 的实现文件，实现了默认着色器的顶点变换和简单颜色输出功能。",
+      "tags": ["gpu", "shader", "default"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:20-高级纹理/gpu/shader/defaultShader.h",
+      "type": "file",
+      "name": "defaultShader.h",
+      "filePath": "20-高级纹理/gpu/shader/defaultShader.h",
+      "summary": "DefaultShader 的头文件，定义了继承自 Shader 的默认着色器类，使用 MVP 矩阵进行顶点变换。",
+      "tags": ["gpu", "shader", "type-definition"],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:20-高级纹理/gpu/shader/defaultShader.h:DefaultShader",
+      "type": "class",
+      "name": "DefaultShader",
+      "filePath": "20-高级纹理/gpu/shader/defaultShader.h",
+      "lineRange": [5, 23],
+      "summary": "默认着色器类，继承自 Shader，使用模型-视图-投影矩阵进行顶点变换，输出顶点颜色作为片元颜色。",
+      "tags": ["gpu", "shader", "inheritance"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:20-高级纹理/gpu/shader/defaultShader.cpp:vertexShader",
+      "type": "function",
+      "name": "vertexShader",
+      "filePath": "20-高级纹理/gpu/shader/defaultShader.cpp",
+      "lineRange": [8, 22],
+      "summary": "DefaultShader 的顶点着色器实现，读取顶点位置和颜色属性，应用 MVP 变换输出裁剪空间坐标。",
+      "tags": ["gpu", "vertex-shader", "mvp-transform"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:20-高级纹理/gpu/shader/defaultShader.cpp:fragmentShader",
+      "type": "function",
+      "name": "fragmentShader",
+      "filePath": "20-高级纹理/gpu/shader/defaultShader.cpp",
+      "lineRange": [24, 35],
+      "summary": "DefaultShader 的片元着色器实现，将插值后的颜色向量转换为 RGBA 输出。",
+      "tags": ["gpu", "fragment-shader", "color-output"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:20-高级纹理/gpu/shader/textureShader.cpp",
+      "type": "file",
+      "name": "textureShader.cpp",
+      "filePath": "20-高级纹理/gpu/shader/textureShader.cpp",
+      "summary": "TextureShader 的实现文件，实现了带纹理采样的着色器，支持 UV 坐标映射和纹理颜色输出。",
+      "tags": ["gpu", "shader", "texture"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:20-高级纹理/gpu/shader/textureShader.h",
+      "type": "file",
+      "name": "textureShader.h",
+      "filePath": "20-高级纹理/gpu/shader/textureShader.h",
+      "summary": "TextureShader 的头文件，定义了继承自 Shader 的纹理着色器类，增加了纹理 ID 的 uniform 变量。",
+      "tags": ["gpu", "shader", "texture", "type-definition"],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:20-高级纹理/gpu/shader/textureShader.h:TextureShader",
+      "type": "class",
+      "name": "TextureShader",
+      "filePath": "20-高级纹理/gpu/shader/textureShader.h",
+      "lineRange": [5, 25],
+      "summary": "纹理着色器类，继承自 Shader，在顶点变换基础上增加了纹理采样功能，通过 UV 坐标从纹理中获取颜色。",
+      "tags": ["gpu", "shader", "texture", "inheritance"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:20-高级纹理/gpu/shader/textureShader.cpp:vertexShader",
+      "type": "function",
+      "name": "vertexShader",
+      "filePath": "20-高级纹理/gpu/shader/textureShader.cpp",
+      "lineRange": [8, 24],
+      "summary": "TextureShader 的顶点着色器实现，读取顶点位置和 UV 属性，应用 MVP 变换并传递 UV 坐标到片元阶段。",
+      "tags": ["gpu", "vertex-shader", "texture", "uv-mapping"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:20-高级纹理/gpu/shader/textureShader.cpp:fragmentShader",
+      "type": "function",
+      "name": "fragmentShader",
+      "filePath": "20-高级纹理/gpu/shader/textureShader.cpp",
+      "lineRange": [26, 41],
+      "summary": "TextureShader 的片元着色器实现，使用插值后的 UV 坐标从纹理中采样颜色，实现纹理映射效果。",
+      "tags": ["gpu", "fragment-shader", "texture-sampling"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:20-高级纹理/gpu/texture.cpp",
+      "type": "file",
+      "name": "texture.cpp",
+      "filePath": "20-高级纹理/gpu/texture.cpp",
+      "summary": "Texture 类的实现文件（132行），实现了纹理数据存储、UV 坐标环绕处理和双线性/最近邻滤波采样功能。",
+      "tags": ["gpu", "texture", "sampling"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:20-高级纹理/gpu/texture.h",
+      "type": "file",
+      "name": "texture.h",
+      "filePath": "20-高级纹理/gpu/texture.h",
+      "summary": "Texture 类的头文件，定义了 CPU 端模拟的 GPU 纹理对象，支持滤波方式和 UV 环绕模式的配置。",
+      "tags": ["gpu", "texture", "type-definition"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:20-高级纹理/gpu/texture.h:Texture",
+      "type": "class",
+      "name": "Texture",
+      "filePath": "20-高级纹理/gpu/texture.h",
+      "lineRange": [14, 46],
+      "summary": "纹理对象类，CPU 端模拟 GPU 纹理，存储 RGBA 像素缓冲，支持最近邻和双线性滤波，以及重复和镜像环绕模式。",
+      "tags": ["gpu", "texture", "data-model", "sampling"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:20-高级纹理/gpu/texture.cpp:getColor",
+      "type": "function",
+      "name": "getColor",
+      "filePath": "20-高级纹理/gpu/texture.cpp",
+      "lineRange": [40, 90],
+      "summary": "纹理采样核心函数，根据 UV 坐标进行环绕处理和滤波（最近邻或双线性），返回归一化的 RGBA 颜色。",
+      "tags": ["gpu", "texture", "sampling", "filtering"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:20-高级纹理/gpu/texture.cpp:setParameter",
+      "type": "function",
+      "name": "setParameter",
+      "filePath": "20-高级纹理/gpu/texture.cpp",
+      "lineRange": [95, 115],
+      "summary": "设置纹理参数函数，配置纹理的滤波方式（最近邻/双线性）和 U/V 方向的环绕模式（重复/镜像）。",
+      "tags": ["gpu", "texture", "configuration"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:20-高级纹理/gpu/vao.cpp",
+      "type": "file",
+      "name": "vao.cpp",
+      "filePath": "20-高级纹理/gpu/vao.cpp",
+      "summary": "VertexArrayObject 类的实现文件，管理顶点属性绑定映射表的设置和查询。",
+      "tags": ["gpu", "vao", "vertex-attribute"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:20-高级纹理/gpu/vao.h",
+      "type": "file",
+      "name": "vao.h",
+      "filePath": "20-高级纹理/gpu/vao.h",
+      "summary": "VertexArrayObject 类的头文件，定义了顶点数组对象类，管理顶点属性的绑定描述信息。",
+      "tags": ["gpu", "vao", "type-definition"],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:20-高级纹理/gpu/vao.h:VertexArrayObject",
+      "type": "class",
+      "name": "VertexArrayObject",
+      "filePath": "20-高级纹理/gpu/vao.h",
+      "lineRange": [5, 20],
+      "summary": "顶点数组对象类，模拟 OpenGL 的 VAO，管理 binding ID 到 BindingDescription 的映射表。",
+      "tags": ["gpu", "vao", "data-model"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:20-高级纹理/main.cpp",
+      "type": "file",
+      "name": "main.cpp",
+      "filePath": "20-高级纹理/main.cpp",
+      "summary": "程序主入口文件（225行），演示了纹理映射的完整流程：初始化 Slint UI、加载纹理图片、配置 GPU 状态、设置 MVP 矩阵并执行渲染循环。",
+      "tags": ["entry-point", "demo", "texture-mapping"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:20-高级纹理/main.cpp:main",
+      "type": "function",
+      "name": "main",
+      "filePath": "20-高级纹理/main.cpp",
+      "lineRange": [176, 225],
+      "summary": "程序主函数，初始化应用程序和 GPU，创建 Slint UI 窗口，启动定时渲染循环将帧缓冲显示到界面。",
+      "tags": ["entry-point", "main-loop", "slint-ui"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:20-高级纹理/main.cpp:prepare",
+      "type": "function",
+      "name": "prepare",
+      "filePath": "20-高级纹理/main.cpp",
+      "lineRange": [91, 174],
+      "summary": "资源准备函数，创建纹理着色器、加载纹理图片、配置 GPU 纹理参数、设置 MVP 矩阵和顶点数据。",
+      "tags": ["initialization", "resource-setup", "texture-loading"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:20-高级纹理/main.cpp:render",
+      "type": "function",
+      "name": "render",
+      "filePath": "20-高级纹理/main.cpp",
+      "lineRange": [75, 89],
+      "summary": "渲染函数，更新变换矩阵、设置着色器 uniform、清除帧缓冲并执行三角形绘制。",
+      "tags": ["rendering", "frame-update"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:20-高级纹理/math/math.h",
+      "type": "file",
+      "name": "math.h",
+      "filePath": "20-高级纹理/math/math.h",
+      "summary": "数学库聚合头文件，统一引入向量、矩阵和数学函数模块，作为数学库的唯一入口。",
+      "tags": ["math", "barrel", "entry-point"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:20-高级纹理/math/mathFunctions.h",
+      "type": "file",
+      "name": "mathFunctions.h",
+      "filePath": "20-高级纹理/math/mathFunctions.h",
+      "summary": "数学函数库头文件（526行），提供了向量插值（lerp）、矩阵变换（平移/旋转/缩放）、投影矩阵（正交/透视）和矩阵求逆等核心数学运算。",
+      "tags": ["math", "utility", "transforms"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:20-高级纹理/math/matrix.h",
+      "type": "file",
+      "name": "matrix.h",
+      "filePath": "20-高级纹理/math/matrix.h",
+      "summary": "矩阵模板类头文件（209行），定义了 Matrix33 和 Matrix44 模板类，支持矩阵乘法、转置、行列式和求逆等运算。",
+      "tags": ["math", "type-definition", "matrix"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:20-高级纹理/math/vector.h",
+      "type": "file",
+      "name": "vector.h",
+      "filePath": "20-高级纹理/math/vector.h",
+      "summary": "向量模板类头文件（322行），定义了 Vector2、Vector3、Vector4 模板类，支持向量运算（加减乘除、点积、叉积、归一化）。",
+      "tags": ["math", "type-definition", "vector"],
+      "complexity": "complex"
+    }
+  ],
+  "edges": [
+    {"source": "file:20-高级纹理/gpu/shader.cpp", "target": "file:20-高级纹理/gpu/shader.h", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:20-高级纹理/gpu/shader.h", "target": "file:20-高级纹理/global/base.h", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:20-高级纹理/gpu/shader.h", "target": "file:20-高级纹理/gpu/bufferObject.h", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:20-高级纹理/gpu/shader.h", "target": "file:20-高级纹理/gpu/dataStructures.h", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:20-高级纹理/gpu/shader.h", "target": "file:20-高级纹理/gpu/texture.h", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:20-高级纹理/gpu/shader/defaultShader.cpp", "target": "file:20-高级纹理/gpu/shader/defaultShader.h", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:20-高级纹理/gpu/shader/defaultShader.h", "target": "file:20-高级纹理/gpu/shader.h", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:20-高级纹理/gpu/shader/defaultShader.h", "target": "file:20-高级纹理/math/math.h", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:20-高级纹理/gpu/shader/textureShader.cpp", "target": "file:20-高级纹理/gpu/shader/textureShader.h", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:20-高级纹理/gpu/shader/textureShader.h", "target": "file:20-高级纹理/gpu/shader.h", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:20-高级纹理/gpu/shader/textureShader.h", "target": "file:20-高级纹理/math/math.h", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:20-高级纹理/gpu/texture.cpp", "target": "file:20-高级纹理/gpu/texture.h", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:20-高级纹理/gpu/texture.cpp", "target": "file:20-高级纹理/math/math.h", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:20-高级纹理/gpu/texture.h", "target": "file:20-高级纹理/global/base.h", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:20-高级纹理/gpu/texture.h", "target": "file:20-高级纹理/math/math.h", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:20-高级纹理/gpu/vao.cpp", "target": "file:20-高级纹理/gpu/vao.h", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:20-高级纹理/gpu/vao.h", "target": "file:20-高级纹理/global/base.h", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:20-高级纹理/gpu/vao.h", "target": "file:20-高级纹理/gpu/dataStructures.h", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:20-高级纹理/main.cpp", "target": "file:20-高级纹理/application/application.h", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:20-高级纹理/main.cpp", "target": "file:20-高级纹理/application/image.h", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:20-高级纹理/main.cpp", "target": "file:20-高级纹理/gpu/dataStructures.h", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:20-高级纹理/main.cpp", "target": "file:20-高级纹理/gpu/gpu.h", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:20-高级纹理/main.cpp", "target": "file:20-高级纹理/gpu/shader/textureShader.h", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:20-高级纹理/math/math.h", "target": "file:20-高级纹理/math/mathFunctions.h", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:20-高级纹理/math/math.h", "target": "file:20-高级纹理/math/matrix.h", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:20-高级纹理/math/math.h", "target": "file:20-高级纹理/math/vector.h", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:20-高级纹理/math/mathFunctions.h", "target": "file:20-高级纹理/global/base.h", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:20-高级纹理/math/mathFunctions.h", "target": "file:20-高级纹理/math/matrix.h", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:20-高级纹理/math/mathFunctions.h", "target": "file:20-高级纹理/math/vector.h", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:20-高级纹理/math/matrix.h", "target": "file:20-高级纹理/math/vector.h", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:20-高级纹理/gpu/shader.h", "target": "class:20-高级纹理/gpu/shader.h:Shader", "type": "contains", "direction": "forward", "weight": 1.0},
+    {"source": "file:20-高级纹理/gpu/shader/defaultShader.h", "target": "class:20-高级纹理/gpu/shader/defaultShader.h:DefaultShader", "type": "contains", "direction": "forward", "weight": 1.0},
+    {"source": "file:20-高级纹理/gpu/shader/textureShader.h", "target": "class:20-高级纹理/gpu/shader/textureShader.h:TextureShader", "type": "contains", "direction": "forward", "weight": 1.0},
+    {"source": "file:20-高级纹理/gpu/texture.h", "target": "class:20-高级纹理/gpu/texture.h:Texture", "type": "contains", "direction": "forward", "weight": 1.0},
+    {"source": "file:20-高级纹理/gpu/vao.h", "target": "class:20-高级纹理/gpu/vao.h:VertexArrayObject", "type": "contains", "direction": "forward", "weight": 1.0},
+    {"source": "file:20-高级纹理/gpu/shader/defaultShader.cpp", "target": "function:20-高级纹理/gpu/shader/defaultShader.cpp:vertexShader", "type": "contains", "direction": "forward", "weight": 1.0},
+    {"source": "file:20-高级纹理/gpu/shader/defaultShader.cpp", "target": "function:20-高级纹理/gpu/shader/defaultShader.cpp:fragmentShader", "type": "contains", "direction": "forward", "weight": 1.0},
+    {"source": "file:20-高级纹理/gpu/shader/textureShader.cpp", "target": "function:20-高级纹理/gpu/shader/textureShader.cpp:vertexShader", "type": "contains", "direction": "forward", "weight": 1.0},
+    {"source": "file:20-高级纹理/gpu/shader/textureShader.cpp", "target": "function:20-高级纹理/gpu/shader/textureShader.cpp:fragmentShader", "type": "contains", "direction": "forward", "weight": 1.0},
+    {"source": "file:20-高级纹理/gpu/texture.cpp", "target": "function:20-高级纹理/gpu/texture.cpp:getColor", "type": "contains", "direction": "forward", "weight": 1.0},
+    {"source": "file:20-高级纹理/gpu/texture.cpp", "target": "function:20-高级纹理/gpu/texture.cpp:setParameter", "type": "contains", "direction": "forward", "weight": 1.0},
+    {"source": "file:20-高级纹理/main.cpp", "target": "function:20-高级纹理/main.cpp:main", "type": "contains", "direction": "forward", "weight": 1.0},
+    {"source": "file:20-高级纹理/main.cpp", "target": "function:20-高级纹理/main.cpp:prepare", "type": "contains", "direction": "forward", "weight": 1.0},
+    {"source": "file:20-高级纹理/main.cpp", "target": "function:20-高级纹理/main.cpp:render", "type": "contains", "direction": "forward", "weight": 1.0}
+  ]
+}

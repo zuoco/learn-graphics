@@ -1,0 +1,502 @@
+{
+  "batchIndex": 12,
+  "files": [
+    {
+      "path": "24-模型/application/application.cpp",
+      "language": "cpp",
+      "sizeLines": 48,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/application/application.h",
+      "language": "c",
+      "sizeLines": 26,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/application/camera.cpp",
+      "language": "cpp",
+      "sizeLines": 118,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/application/camera.h",
+      "language": "c",
+      "sizeLines": 61,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/application/image.cpp",
+      "language": "cpp",
+      "sizeLines": 97,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/application/image.h",
+      "language": "c",
+      "sizeLines": 22,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/application/model.cpp",
+      "language": "cpp",
+      "sizeLines": 384,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/application/model.h",
+      "language": "c",
+      "sizeLines": 152,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/application/stb_image.h",
+      "language": "c",
+      "sizeLines": 7762,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/global/base.h",
+      "language": "c",
+      "sizeLines": 67,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/gpu/bufferObject.cpp",
+      "language": "cpp",
+      "sizeLines": 32,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/gpu/bufferObject.h",
+      "language": "c",
+      "sizeLines": 17,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/gpu/clipper.cpp",
+      "language": "cpp",
+      "sizeLines": 187,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/gpu/clipper.h",
+      "language": "c",
+      "sizeLines": 21,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/gpu/dataStructures.h",
+      "language": "c",
+      "sizeLines": 26,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/gpu/frameBuffer.cpp",
+      "language": "cpp",
+      "sizeLines": 29,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/gpu/frameBuffer.h",
+      "language": "c",
+      "sizeLines": 19,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/gpu/gpu.cpp",
+      "language": "cpp",
+      "sizeLines": 490,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/gpu/gpu.h",
+      "language": "c",
+      "sizeLines": 124,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/gpu/raster.cpp",
+      "language": "cpp",
+      "sizeLines": 192,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/gpu/raster.h",
+      "language": "c",
+      "sizeLines": 37,
+      "fileCategory": "code"
+    }
+  ],
+  "batchImportData": {
+    "24-模型/application/application.cpp": [
+      "24-模型/application/application.h"
+    ],
+    "24-模型/application/application.h": [
+      "24-模型/application/camera.h",
+      "24-模型/global/base.h"
+    ],
+    "24-模型/application/camera.cpp": [
+      "24-模型/application/camera.h"
+    ],
+    "24-模型/application/camera.h": [
+      "24-模型/global/base.h",
+      "24-模型/math/math.h"
+    ],
+    "24-模型/application/image.cpp": [
+      "24-模型/application/image.h",
+      "24-模型/application/stb_image.h"
+    ],
+    "24-模型/application/image.h": [
+      "24-模型/global/base.h"
+    ],
+    "24-模型/application/model.cpp": [
+      "24-模型/application/model.h",
+      "24-模型/gpu/gpu.h"
+    ],
+    "24-模型/application/model.h": [
+      "24-模型/application/image.h",
+      "24-模型/global/base.h",
+      "24-模型/gpu/shader/lightShader.h",
+      "24-模型/math/math.h"
+    ],
+    "24-模型/application/stb_image.h": [],
+    "24-模型/global/base.h": [],
+    "24-模型/gpu/bufferObject.cpp": [
+      "24-模型/gpu/bufferObject.h"
+    ],
+    "24-模型/gpu/bufferObject.h": [
+      "24-模型/global/base.h"
+    ],
+    "24-模型/gpu/clipper.cpp": [
+      "24-模型/gpu/clipper.h",
+      "24-模型/math/math.h"
+    ],
+    "24-模型/gpu/clipper.h": [
+      "24-模型/gpu/dataStructures.h"
+    ],
+    "24-模型/gpu/dataStructures.h": [
+      "24-模型/global/base.h",
+      "24-模型/math/math.h"
+    ],
+    "24-模型/gpu/frameBuffer.cpp": [
+      "24-模型/gpu/frameBuffer.h"
+    ],
+    "24-模型/gpu/frameBuffer.h": [
+      "24-模型/global/base.h"
+    ],
+    "24-模型/gpu/gpu.cpp": [
+      "24-模型/gpu/clipper.h",
+      "24-模型/gpu/gpu.h",
+      "24-模型/gpu/raster.h"
+    ],
+    "24-模型/gpu/gpu.h": [
+      "24-模型/global/base.h",
+      "24-模型/gpu/bufferObject.h",
+      "24-模型/gpu/dataStructures.h",
+      "24-模型/gpu/frameBuffer.h",
+      "24-模型/gpu/shader.h",
+      "24-模型/gpu/texture.h",
+      "24-模型/gpu/vao.h",
+      "24-模型/math/math.h"
+    ],
+    "24-模型/gpu/raster.cpp": [
+      "24-模型/gpu/dataStructures.h",
+      "24-模型/gpu/raster.h",
+      "24-模型/math/math.h"
+    ],
+    "24-模型/gpu/raster.h": [
+      "24-模型/global/base.h",
+      "24-模型/gpu/dataStructures.h"
+    ]
+  },
+  "neighborMap": {
+    "24-模型/application/application.h": [
+      {
+        "path": "24-模型/main.cpp",
+        "batchIndex": 13,
+        "symbols": [
+          "getExecutableDir",
+          "transform",
+          "render",
+          "prepare",
+          "main"
+        ]
+      },
+      {
+        "path": "24-模型/ui/rendererbridge.cpp",
+        "batchIndex": 13,
+        "symbols": [
+          "RendererBridge",
+          "~RendererBridge",
+          "setViewport",
+          "mousePressed",
+          "mouseReleased",
+          "mouseMoved",
+          "keyPressed",
+          "keyReleased",
+          "tick"
+        ]
+      }
+    ],
+    "24-模型/application/camera.h": [
+      {
+        "path": "24-模型/math/math.h",
+        "batchIndex": 13,
+        "symbols": []
+      },
+      {
+        "path": "24-模型/main.cpp",
+        "batchIndex": 13,
+        "symbols": [
+          "getExecutableDir",
+          "transform",
+          "render",
+          "prepare",
+          "main"
+        ]
+      }
+    ],
+    "24-模型/application/image.h": [
+      {
+        "path": "24-模型/main.cpp",
+        "batchIndex": 13,
+        "symbols": [
+          "getExecutableDir",
+          "transform",
+          "render",
+          "prepare",
+          "main"
+        ]
+      }
+    ],
+    "24-模型/application/model.h": [
+      {
+        "path": "24-模型/gpu/shader/lightShader.h",
+        "batchIndex": 13,
+        "symbols": [
+          "DirectionalLight",
+          "vertexShader",
+          "fragmentShader",
+          "LightShader"
+        ]
+      },
+      {
+        "path": "24-模型/math/math.h",
+        "batchIndex": 13,
+        "symbols": []
+      },
+      {
+        "path": "24-模型/main.cpp",
+        "batchIndex": 13,
+        "symbols": [
+          "getExecutableDir",
+          "transform",
+          "render",
+          "prepare",
+          "main"
+        ]
+      }
+    ],
+    "24-模型/global/base.h": [
+      {
+        "path": "24-模型/gpu/shader.h",
+        "batchIndex": 13,
+        "symbols": [
+          "Shader",
+          "~Shader",
+          "vertexShader",
+          "fragmentShader",
+          "Shader"
+        ]
+      },
+      {
+        "path": "24-模型/gpu/texture.h",
+        "batchIndex": 13,
+        "symbols": [
+          "setBufferData",
+          "getColor",
+          "setParameter",
+          "Texture"
+        ]
+      },
+      {
+        "path": "24-模型/gpu/vao.h",
+        "batchIndex": 13,
+        "symbols": [
+          "set",
+          "getBindingMap",
+          "print",
+          "VertexArrayObject"
+        ]
+      },
+      {
+        "path": "24-模型/math/mathFunctions.h",
+        "batchIndex": 13,
+        "symbols": []
+      },
+      {
+        "path": "24-模型/ui/rendererbridge.cpp",
+        "batchIndex": 13,
+        "symbols": [
+          "RendererBridge",
+          "~RendererBridge",
+          "setViewport",
+          "mousePressed",
+          "mouseReleased",
+          "mouseMoved",
+          "keyPressed",
+          "keyReleased",
+          "tick"
+        ]
+      }
+    ],
+    "24-模型/gpu/bufferObject.h": [
+      {
+        "path": "24-模型/gpu/shader.h",
+        "batchIndex": 13,
+        "symbols": [
+          "Shader",
+          "~Shader",
+          "vertexShader",
+          "fragmentShader",
+          "Shader"
+        ]
+      }
+    ],
+    "24-模型/gpu/clipper.cpp": [
+      {
+        "path": "24-模型/math/math.h",
+        "batchIndex": 13,
+        "symbols": []
+      }
+    ],
+    "24-模型/gpu/dataStructures.h": [
+      {
+        "path": "24-模型/math/math.h",
+        "batchIndex": 13,
+        "symbols": []
+      },
+      {
+        "path": "24-模型/gpu/shader.h",
+        "batchIndex": 13,
+        "symbols": [
+          "Shader",
+          "~Shader",
+          "vertexShader",
+          "fragmentShader",
+          "Shader"
+        ]
+      },
+      {
+        "path": "24-模型/gpu/vao.h",
+        "batchIndex": 13,
+        "symbols": [
+          "set",
+          "getBindingMap",
+          "print",
+          "VertexArrayObject"
+        ]
+      },
+      {
+        "path": "24-模型/main.cpp",
+        "batchIndex": 13,
+        "symbols": [
+          "getExecutableDir",
+          "transform",
+          "render",
+          "prepare",
+          "main"
+        ]
+      }
+    ],
+    "24-模型/gpu/frameBuffer.h": [
+      {
+        "path": "24-模型/ui/rendererbridge.cpp",
+        "batchIndex": 13,
+        "symbols": [
+          "RendererBridge",
+          "~RendererBridge",
+          "setViewport",
+          "mousePressed",
+          "mouseReleased",
+          "mouseMoved",
+          "keyPressed",
+          "keyReleased",
+          "tick"
+        ]
+      }
+    ],
+    "24-模型/gpu/gpu.h": [
+      {
+        "path": "24-模型/gpu/shader.h",
+        "batchIndex": 13,
+        "symbols": [
+          "Shader",
+          "~Shader",
+          "vertexShader",
+          "fragmentShader",
+          "Shader"
+        ]
+      },
+      {
+        "path": "24-模型/gpu/texture.h",
+        "batchIndex": 13,
+        "symbols": [
+          "setBufferData",
+          "getColor",
+          "setParameter",
+          "Texture"
+        ]
+      },
+      {
+        "path": "24-模型/gpu/vao.h",
+        "batchIndex": 13,
+        "symbols": [
+          "set",
+          "getBindingMap",
+          "print",
+          "VertexArrayObject"
+        ]
+      },
+      {
+        "path": "24-模型/math/math.h",
+        "batchIndex": 13,
+        "symbols": []
+      },
+      {
+        "path": "24-模型/main.cpp",
+        "batchIndex": 13,
+        "symbols": [
+          "getExecutableDir",
+          "transform",
+          "render",
+          "prepare",
+          "main"
+        ]
+      },
+      {
+        "path": "24-模型/ui/rendererbridge.cpp",
+        "batchIndex": 13,
+        "symbols": [
+          "RendererBridge",
+          "~RendererBridge",
+          "setViewport",
+          "mousePressed",
+          "mouseReleased",
+          "mouseMoved",
+          "keyPressed",
+          "keyReleased",
+          "tick"
+        ]
+      }
+    ],
+    "24-模型/gpu/raster.cpp": [
+      {
+        "path": "24-模型/math/math.h",
+        "batchIndex": 13,
+        "symbols": []
+      }
+    ]
+  }
+}

@@ -1,0 +1,7673 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 22,
+  "filesSkipped": [],
+  "analysisOutcomes": {
+    "structure": {
+      "succeeded": 22,
+      "failed": 0
+    },
+    "callGraph": {
+      "succeeded": 22,
+      "failed": 0,
+      "skipped": 0
+    }
+  },
+  "results": [
+    {
+      "path": "13-数据重构/application/application.cpp",
+      "language": "cpp",
+      "fileCategory": "code",
+      "totalLines": 29,
+      "nonEmptyLines": 23,
+      "functions": [
+        {
+          "name": "Application",
+          "startLine": 12,
+          "endLine": 12,
+          "params": []
+        },
+        {
+          "name": "~Application",
+          "startLine": 14,
+          "endLine": 19,
+          "params": []
+        },
+        {
+          "name": "init",
+          "startLine": 21,
+          "endLine": 29,
+          "params": [
+            "width",
+            "height"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "Application",
+          "line": 12,
+          "isDefault": false
+        },
+        {
+          "name": "~Application",
+          "line": 14,
+          "isDefault": false
+        },
+        {
+          "name": "init",
+          "line": 21,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "~Application",
+          "callee": "static_cast<RGBA*>",
+          "lineNumber": 16
+        },
+        {
+          "caller": "init",
+          "callee": "std::memset",
+          "lineNumber": 26
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 3,
+        "functionCount": 3,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "13-数据重构/application/application.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 25,
+      "nonEmptyLines": 18,
+      "functions": [
+        {
+          "name": "getWidth",
+          "startLine": 14,
+          "endLine": 14,
+          "params": []
+        },
+        {
+          "name": "getHeight",
+          "startLine": 15,
+          "endLine": 15,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "Application",
+          "startLine": 6,
+          "endLine": 25,
+          "methods": [
+            "init",
+            "getWidth",
+            "getHeight"
+          ],
+          "properties": [
+            "getInstance",
+            "mInstance",
+            "mWidth",
+            "mHeight",
+            "mCanvasBuffer"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "init",
+          "line": 12,
+          "isDefault": false
+        },
+        {
+          "name": "getWidth",
+          "line": 14,
+          "isDefault": false
+        },
+        {
+          "name": "getHeight",
+          "line": 15,
+          "isDefault": false
+        },
+        {
+          "name": "Application",
+          "line": 6,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 4,
+        "functionCount": 2,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "13-数据重构/application/image.cpp",
+      "language": "cpp",
+      "fileCategory": "code",
+      "totalLines": 40,
+      "nonEmptyLines": 30,
+      "functions": [
+        {
+          "name": "Image",
+          "startLine": 5,
+          "endLine": 12,
+          "params": [
+            "width",
+            "height",
+            "data"
+          ]
+        },
+        {
+          "name": "~Image",
+          "startLine": 14,
+          "endLine": 18,
+          "params": []
+        },
+        {
+          "name": "destroyImage",
+          "startLine": 36,
+          "endLine": 40,
+          "params": [
+            "image"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "Image",
+          "line": 5,
+          "isDefault": false
+        },
+        {
+          "name": "~Image",
+          "line": 14,
+          "isDefault": false
+        },
+        {
+          "name": "destroyImage",
+          "line": 36,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "Image",
+          "callee": "memcpy",
+          "lineNumber": 10
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 3,
+        "functionCount": 3,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "13-数据重构/application/image.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 16,
+      "nonEmptyLines": 13,
+      "classes": [
+        {
+          "name": "Image",
+          "startLine": 4,
+          "endLine": 16,
+          "methods": [
+            "destroyImage"
+          ],
+          "properties": [
+            "createImage",
+            "mWidth",
+            "mHeight",
+            "mData"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "destroyImage",
+          "line": 10,
+          "isDefault": false
+        },
+        {
+          "name": "Image",
+          "line": 4,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 2,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "13-数据重构/application/stb_image.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 7762,
+      "nonEmptyLines": 6895,
+      "callGraph": [
+        {
+          "caller": "stbi__cpuid3",
+          "callee": "__cpuid",
+          "lineNumber": 702
+        },
+        {
+          "caller": "stbi__sse2_available",
+          "callee": "stbi__cpuid3",
+          "lineNumber": 723
+        },
+        {
+          "caller": "stbi__start_callbacks",
+          "callee": "stbi__refill_buffer",
+          "lineNumber": 808
+        },
+        {
+          "caller": "stbi__stdio_read",
+          "callee": "fread",
+          "lineNumber": 816
+        },
+        {
+          "caller": "stbi__stdio_skip",
+          "callee": "fseek",
+          "lineNumber": 822
+        },
+        {
+          "caller": "stbi__stdio_skip",
+          "callee": "fgetc",
+          "lineNumber": 823
+        },
+        {
+          "caller": "stbi__stdio_skip",
+          "callee": "ungetc",
+          "lineNumber": 825
+        },
+        {
+          "caller": "stbi__stdio_eof",
+          "callee": "feof",
+          "lineNumber": 831
+        },
+        {
+          "caller": "stbi__stdio_eof",
+          "callee": "ferror",
+          "lineNumber": 831
+        },
+        {
+          "caller": "stbi__start_file",
+          "callee": "stbi__start_callbacks",
+          "lineNumber": 843
+        },
+        {
+          "caller": "stbi__mad2sizes_valid",
+          "callee": "stbi__mul2sizes_valid",
+          "lineNumber": 989
+        },
+        {
+          "caller": "stbi__mad2sizes_valid",
+          "callee": "stbi__addsizes_valid",
+          "lineNumber": 989
+        },
+        {
+          "caller": "stbi__mad3sizes_valid",
+          "callee": "stbi__mul2sizes_valid",
+          "lineNumber": 996
+        },
+        {
+          "caller": "stbi__mad3sizes_valid",
+          "callee": "stbi__mul2sizes_valid",
+          "lineNumber": 996
+        },
+        {
+          "caller": "stbi__mad3sizes_valid",
+          "callee": "stbi__addsizes_valid",
+          "lineNumber": 997
+        },
+        {
+          "caller": "stbi__mad4sizes_valid",
+          "callee": "stbi__mul2sizes_valid",
+          "lineNumber": 1004
+        },
+        {
+          "caller": "stbi__mad4sizes_valid",
+          "callee": "stbi__mul2sizes_valid",
+          "lineNumber": 1004
+        },
+        {
+          "caller": "stbi__mad4sizes_valid",
+          "callee": "stbi__mul2sizes_valid",
+          "lineNumber": 1005
+        },
+        {
+          "caller": "stbi__mad4sizes_valid",
+          "callee": "stbi__addsizes_valid",
+          "lineNumber": 1005
+        },
+        {
+          "caller": "stbi_image_free",
+          "callee": "STBI_FREE",
+          "lineNumber": 1049
+        },
+        {
+          "caller": "stbi__vertical_flip",
+          "callee": "memcpy",
+          "lineNumber": 1176
+        },
+        {
+          "caller": "stbi__vertical_flip",
+          "callee": "memcpy",
+          "lineNumber": 1177
+        },
+        {
+          "caller": "stbi__vertical_flip",
+          "callee": "memcpy",
+          "lineNumber": 1178
+        },
+        {
+          "caller": "stbi__vertical_flip_slices",
+          "callee": "stbi__vertical_flip",
+          "lineNumber": 1194
+        },
+        {
+          "caller": "stbi__float_postprocess",
+          "callee": "stbi__vertical_flip",
+          "lineNumber": 1258
+        },
+        {
+          "caller": "stbi_convert_wchar_to_utf8",
+          "callee": "WideCharToMultiByte",
+          "lineNumber": 1273
+        },
+        {
+          "caller": "stbi_is_hdr_from_memory",
+          "callee": "stbi__start_mem",
+          "lineNumber": 1461
+        },
+        {
+          "caller": "stbi_is_hdr_from_memory",
+          "callee": "stbi__hdr_test",
+          "lineNumber": 1462
+        },
+        {
+          "caller": "stbi_is_hdr_from_memory",
+          "callee": "STBI_NOTUSED",
+          "lineNumber": 1464
+        },
+        {
+          "caller": "stbi_is_hdr_from_memory",
+          "callee": "STBI_NOTUSED",
+          "lineNumber": 1465
+        },
+        {
+          "caller": "stbi_is_hdr",
+          "callee": "stbi__fopen",
+          "lineNumber": 1473
+        },
+        {
+          "caller": "stbi_is_hdr",
+          "callee": "stbi_is_hdr_from_file",
+          "lineNumber": 1476
+        },
+        {
+          "caller": "stbi_is_hdr",
+          "callee": "fclose",
+          "lineNumber": 1477
+        },
+        {
+          "caller": "stbi_is_hdr_from_file",
+          "callee": "ftell",
+          "lineNumber": 1485
+        },
+        {
+          "caller": "stbi_is_hdr_from_file",
+          "callee": "stbi__start_file",
+          "lineNumber": 1488
+        },
+        {
+          "caller": "stbi_is_hdr_from_file",
+          "callee": "stbi__hdr_test",
+          "lineNumber": 1489
+        },
+        {
+          "caller": "stbi_is_hdr_from_file",
+          "callee": "fseek",
+          "lineNumber": 1490
+        },
+        {
+          "caller": "stbi_is_hdr_from_file",
+          "callee": "STBI_NOTUSED",
+          "lineNumber": 1493
+        },
+        {
+          "caller": "stbi_is_hdr_from_callbacks",
+          "callee": "stbi__start_callbacks",
+          "lineNumber": 1503
+        },
+        {
+          "caller": "stbi_is_hdr_from_callbacks",
+          "callee": "stbi__hdr_test",
+          "lineNumber": 1504
+        },
+        {
+          "caller": "stbi_is_hdr_from_callbacks",
+          "callee": "STBI_NOTUSED",
+          "lineNumber": 1506
+        },
+        {
+          "caller": "stbi_is_hdr_from_callbacks",
+          "callee": "STBI_NOTUSED",
+          "lineNumber": 1507
+        },
+        {
+          "caller": "stbi__refill_buffer",
+          "callee": "(s->io.read)",
+          "lineNumber": 1539
+        },
+        {
+          "caller": "stbi__get8",
+          "callee": "stbi__refill_buffer",
+          "lineNumber": 1559
+        },
+        {
+          "caller": "stbi__at_eof",
+          "callee": "(s->io.eof)",
+          "lineNumber": 1571
+        },
+        {
+          "caller": "stbi__skip",
+          "callee": "(s->io.skip)",
+          "lineNumber": 1595
+        },
+        {
+          "caller": "stbi__getn",
+          "callee": "memcpy",
+          "lineNumber": 1613
+        },
+        {
+          "caller": "stbi__getn",
+          "callee": "(s->io.read)",
+          "lineNumber": 1615
+        },
+        {
+          "caller": "stbi__getn",
+          "callee": "memcpy",
+          "lineNumber": 1623
+        },
+        {
+          "caller": "stbi__get16be",
+          "callee": "stbi__get8",
+          "lineNumber": 1636
+        },
+        {
+          "caller": "stbi__get16be",
+          "callee": "stbi__get8",
+          "lineNumber": 1637
+        },
+        {
+          "caller": "stbi__get32be",
+          "callee": "stbi__get16be",
+          "lineNumber": 1646
+        },
+        {
+          "caller": "stbi__get32be",
+          "callee": "stbi__get16be",
+          "lineNumber": 1647
+        },
+        {
+          "caller": "stbi__get16le",
+          "callee": "stbi__get8",
+          "lineNumber": 1656
+        },
+        {
+          "caller": "stbi__get16le",
+          "callee": "stbi__get8",
+          "lineNumber": 1657
+        },
+        {
+          "caller": "stbi__get32le",
+          "callee": "stbi__get16le",
+          "lineNumber": 1664
+        },
+        {
+          "caller": "stbi__get32le",
+          "callee": "stbi__get16le",
+          "lineNumber": 1665
+        },
+        {
+          "caller": "stbi__compute_y",
+          "callee": "(stbi_uc)",
+          "lineNumber": 1687
+        },
+        {
+          "caller": "stbi__compute_y_16",
+          "callee": "(stbi__uint16)",
+          "lineNumber": 1744
+        },
+        {
+          "caller": "stbi__build_huffman",
+          "callee": "(stbi_uc)",
+          "lineNumber": 1949
+        },
+        {
+          "caller": "stbi__build_huffman",
+          "callee": "(stbi__uint16)",
+          "lineNumber": 1960
+        },
+        {
+          "caller": "stbi__build_huffman",
+          "callee": "stbi__err",
+          "lineNumber": 1961
+        },
+        {
+          "caller": "stbi__build_huffman",
+          "callee": "memset",
+          "lineNumber": 1970
+        },
+        {
+          "caller": "stbi__build_fast_ac",
+          "callee": "(stbi__int16)",
+          "lineNumber": 2005
+        },
+        {
+          "caller": "stbi__grow_buffer_unsafe",
+          "callee": "stbi__get8",
+          "lineNumber": 2014
+        },
+        {
+          "caller": "stbi__grow_buffer_unsafe",
+          "callee": "stbi__get8",
+          "lineNumber": 2016
+        },
+        {
+          "caller": "stbi__grow_buffer_unsafe",
+          "callee": "stbi__get8",
+          "lineNumber": 2017
+        },
+        {
+          "caller": "stbi__jpeg_huff_decode",
+          "callee": "stbi__grow_buffer_unsafe",
+          "lineNumber": 2038
+        },
+        {
+          "caller": "stbi__jpeg_huff_decode",
+          "callee": "STBI_ASSERT",
+          "lineNumber": 2074
+        },
+        {
+          "caller": "stbi__extend_receive",
+          "callee": "stbi__grow_buffer_unsafe",
+          "lineNumber": 2091
+        },
+        {
+          "caller": "stbi__extend_receive",
+          "callee": "stbi_lrot",
+          "lineNumber": 2094
+        },
+        {
+          "caller": "stbi__jpeg_get_bits",
+          "callee": "stbi__grow_buffer_unsafe",
+          "lineNumber": 2106
+        },
+        {
+          "caller": "stbi__jpeg_get_bits",
+          "callee": "stbi_lrot",
+          "lineNumber": 2107
+        },
+        {
+          "caller": "stbi__jpeg_get_bit",
+          "callee": "stbi__grow_buffer_unsafe",
+          "lineNumber": 2117
+        },
+        {
+          "caller": "stbi__jpeg_decode_block",
+          "callee": "stbi__grow_buffer_unsafe",
+          "lineNumber": 2147
+        },
+        {
+          "caller": "stbi__jpeg_decode_block",
+          "callee": "stbi__jpeg_huff_decode",
+          "lineNumber": 2148
+        },
+        {
+          "caller": "stbi__jpeg_decode_block",
+          "callee": "stbi__err",
+          "lineNumber": 2149
+        },
+        {
+          "caller": "stbi__jpeg_decode_block",
+          "callee": "memset",
+          "lineNumber": 2152
+        },
+        {
+          "caller": "stbi__jpeg_decode_block",
+          "callee": "stbi__extend_receive",
+          "lineNumber": 2154
+        },
+        {
+          "caller": "stbi__jpeg_decode_block",
+          "callee": "stbi__grow_buffer_unsafe",
+          "lineNumber": 2164
+        },
+        {
+          "caller": "stbi__jpeg_decode_block",
+          "callee": "stbi__jpeg_huff_decode",
+          "lineNumber": 2176
+        },
+        {
+          "caller": "stbi__jpeg_decode_block",
+          "callee": "stbi__err",
+          "lineNumber": 2177
+        },
+        {
+          "caller": "stbi__jpeg_decode_block",
+          "callee": "stbi__extend_receive",
+          "lineNumber": 2187
+        },
+        {
+          "caller": "stbi__jpeg_decode_block_prog_dc",
+          "callee": "stbi__err",
+          "lineNumber": 2198
+        },
+        {
+          "caller": "stbi__jpeg_decode_block_prog_dc",
+          "callee": "stbi__grow_buffer_unsafe",
+          "lineNumber": 2200
+        },
+        {
+          "caller": "stbi__jpeg_decode_block_prog_dc",
+          "callee": "memset",
+          "lineNumber": 2204
+        },
+        {
+          "caller": "stbi__jpeg_decode_block_prog_dc",
+          "callee": "stbi__jpeg_huff_decode",
+          "lineNumber": 2205
+        },
+        {
+          "caller": "stbi__jpeg_decode_block_prog_dc",
+          "callee": "stbi__err",
+          "lineNumber": 2206
+        },
+        {
+          "caller": "stbi__jpeg_decode_block_prog_dc",
+          "callee": "stbi__extend_receive",
+          "lineNumber": 2207
+        },
+        {
+          "caller": "stbi__jpeg_decode_block_prog_dc",
+          "callee": "stbi__jpeg_get_bit",
+          "lineNumber": 2214
+        },
+        {
+          "caller": "stbi__jpeg_decode_block_prog_ac",
+          "callee": "stbi__err",
+          "lineNumber": 2225
+        },
+        {
+          "caller": "stbi__jpeg_decode_block_prog_ac",
+          "callee": "stbi__grow_buffer_unsafe",
+          "lineNumber": 2239
+        },
+        {
+          "caller": "stbi__jpeg_decode_block_prog_ac",
+          "callee": "stbi__jpeg_huff_decode",
+          "lineNumber": 2250
+        },
+        {
+          "caller": "stbi__jpeg_decode_block_prog_ac",
+          "callee": "stbi__err",
+          "lineNumber": 2251
+        },
+        {
+          "caller": "stbi__jpeg_decode_block_prog_ac",
+          "callee": "stbi__jpeg_get_bits",
+          "lineNumber": 2258
+        },
+        {
+          "caller": "stbi__jpeg_decode_block_prog_ac",
+          "callee": "stbi__extend_receive",
+          "lineNumber": 2266
+        },
+        {
+          "caller": "stbi__jpeg_decode_block_prog_ac",
+          "callee": "stbi__jpeg_get_bit",
+          "lineNumber": 2280
+        },
+        {
+          "caller": "stbi__jpeg_decode_block_prog_ac",
+          "callee": "stbi__jpeg_huff_decode",
+          "lineNumber": 2292
+        },
+        {
+          "caller": "stbi__jpeg_decode_block_prog_ac",
+          "callee": "stbi__err",
+          "lineNumber": 2293
+        },
+        {
+          "caller": "stbi__jpeg_decode_block_prog_ac",
+          "callee": "stbi__jpeg_get_bits",
+          "lineNumber": 2300
+        },
+        {
+          "caller": "stbi__jpeg_decode_block_prog_ac",
+          "callee": "stbi__err",
+          "lineNumber": 2308
+        },
+        {
+          "caller": "stbi__jpeg_decode_block_prog_ac",
+          "callee": "stbi__jpeg_get_bit",
+          "lineNumber": 2310
+        },
+        {
+          "caller": "stbi__jpeg_decode_block_prog_ac",
+          "callee": "stbi__jpeg_get_bit",
+          "lineNumber": 2320
+        },
+        {
+          "caller": "stbi__idct_block",
+          "callee": "STBI__IDCT_1D",
+          "lineNumber": 2411
+        },
+        {
+          "caller": "stbi__idct_block",
+          "callee": "STBI__IDCT_1D",
+          "lineNumber": 2428
+        },
+        {
+          "caller": "stbi__idct_block",
+          "callee": "stbi__clamp",
+          "lineNumber": 2441
+        },
+        {
+          "caller": "stbi__idct_block",
+          "callee": "stbi__clamp",
+          "lineNumber": 2442
+        },
+        {
+          "caller": "stbi__idct_block",
+          "callee": "stbi__clamp",
+          "lineNumber": 2443
+        },
+        {
+          "caller": "stbi__idct_block",
+          "callee": "stbi__clamp",
+          "lineNumber": 2444
+        },
+        {
+          "caller": "stbi__idct_block",
+          "callee": "stbi__clamp",
+          "lineNumber": 2445
+        },
+        {
+          "caller": "stbi__idct_block",
+          "callee": "stbi__clamp",
+          "lineNumber": 2446
+        },
+        {
+          "caller": "stbi__idct_block",
+          "callee": "stbi__clamp",
+          "lineNumber": 2447
+        },
+        {
+          "caller": "stbi__idct_block",
+          "callee": "stbi__clamp",
+          "lineNumber": 2448
+        },
+        {
+          "caller": "stbi__idct_simd",
+          "callee": "dct_rot",
+          "lineNumber": 2516
+        },
+        {
+          "caller": "stbi__idct_simd",
+          "callee": "_mm_add_epi16",
+          "lineNumber": 2517
+        },
+        {
+          "caller": "stbi__idct_simd",
+          "callee": "_mm_sub_epi16",
+          "lineNumber": 2518
+        },
+        {
+          "caller": "stbi__idct_simd",
+          "callee": "dct_widen",
+          "lineNumber": 2519
+        },
+        {
+          "caller": "stbi__idct_simd",
+          "callee": "dct_widen",
+          "lineNumber": 2520
+        },
+        {
+          "caller": "stbi__idct_simd",
+          "callee": "dct_wadd",
+          "lineNumber": 2521
+        },
+        {
+          "caller": "stbi__idct_simd",
+          "callee": "dct_wsub",
+          "lineNumber": 2522
+        },
+        {
+          "caller": "stbi__idct_simd",
+          "callee": "dct_wadd",
+          "lineNumber": 2523
+        },
+        {
+          "caller": "stbi__idct_simd",
+          "callee": "dct_wsub",
+          "lineNumber": 2524
+        },
+        {
+          "caller": "stbi__idct_simd",
+          "callee": "dct_rot",
+          "lineNumber": 2526
+        },
+        {
+          "caller": "stbi__idct_simd",
+          "callee": "dct_rot",
+          "lineNumber": 2527
+        },
+        {
+          "caller": "stbi__idct_simd",
+          "callee": "_mm_add_epi16",
+          "lineNumber": 2528
+        },
+        {
+          "caller": "stbi__idct_simd",
+          "callee": "_mm_add_epi16",
+          "lineNumber": 2529
+        },
+        {
+          "caller": "stbi__idct_simd",
+          "callee": "dct_rot",
+          "lineNumber": 2530
+        },
+        {
+          "caller": "stbi__idct_simd",
+          "callee": "dct_wadd",
+          "lineNumber": 2531
+        },
+        {
+          "caller": "stbi__idct_simd",
+          "callee": "dct_wadd",
+          "lineNumber": 2532
+        },
+        {
+          "caller": "stbi__idct_simd",
+          "callee": "dct_wadd",
+          "lineNumber": 2533
+        },
+        {
+          "caller": "stbi__idct_simd",
+          "callee": "dct_wadd",
+          "lineNumber": 2534
+        },
+        {
+          "caller": "stbi__idct_simd",
+          "callee": "dct_bfly32o",
+          "lineNumber": 2535
+        },
+        {
+          "caller": "stbi__idct_simd",
+          "callee": "dct_bfly32o",
+          "lineNumber": 2536
+        },
+        {
+          "caller": "stbi__idct_simd",
+          "callee": "dct_bfly32o",
+          "lineNumber": 2537
+        },
+        {
+          "caller": "stbi__idct_simd",
+          "callee": "dct_bfly32o",
+          "lineNumber": 2538
+        },
+        {
+          "caller": "stbi__idct_simd",
+          "callee": "vdup_n_s16",
+          "lineNumber": 2641
+        },
+        {
+          "caller": "stbi__idct_simd",
+          "callee": "stbi__f2f",
+          "lineNumber": 2641
+        },
+        {
+          "caller": "stbi__idct_simd",
+          "callee": "vdup_n_s16",
+          "lineNumber": 2642
+        },
+        {
+          "caller": "stbi__idct_simd",
+          "callee": "stbi__f2f",
+          "lineNumber": 2642
+        },
+        {
+          "caller": "stbi__idct_simd",
+          "callee": "vdup_n_s16",
+          "lineNumber": 2643
+        },
+        {
+          "caller": "stbi__idct_simd",
+          "callee": "stbi__f2f",
+          "lineNumber": 2643
+        },
+        {
+          "caller": "stbi__idct_simd",
+          "callee": "vdup_n_s16",
+          "lineNumber": 2644
+        },
+        {
+          "caller": "stbi__idct_simd",
+          "callee": "stbi__f2f",
+          "lineNumber": 2644
+        },
+        {
+          "caller": "stbi__idct_simd",
+          "callee": "vdup_n_s16",
+          "lineNumber": 2645
+        },
+        {
+          "caller": "stbi__idct_simd",
+          "callee": "stbi__f2f",
+          "lineNumber": 2645
+        },
+        {
+          "caller": "stbi__idct_simd",
+          "callee": "vdup_n_s16",
+          "lineNumber": 2646
+        },
+        {
+          "caller": "stbi__idct_simd",
+          "callee": "stbi__f2f",
+          "lineNumber": 2646
+        },
+        {
+          "caller": "stbi__idct_simd",
+          "callee": "vdup_n_s16",
+          "lineNumber": 2647
+        },
+        {
+          "caller": "stbi__idct_simd",
+          "callee": "stbi__f2f",
+          "lineNumber": 2647
+        },
+        {
+          "caller": "stbi__idct_simd",
+          "callee": "vdup_n_s16",
+          "lineNumber": 2648
+        },
+        {
+          "caller": "stbi__idct_simd",
+          "callee": "stbi__f2f",
+          "lineNumber": 2648
+        },
+        {
+          "caller": "stbi__idct_simd",
+          "callee": "vdup_n_s16",
+          "lineNumber": 2649
+        },
+        {
+          "caller": "stbi__idct_simd",
+          "callee": "stbi__f2f",
+          "lineNumber": 2649
+        },
+        {
+          "caller": "stbi__idct_simd",
+          "callee": "vdup_n_s16",
+          "lineNumber": 2650
+        },
+        {
+          "caller": "stbi__idct_simd",
+          "callee": "stbi__f2f",
+          "lineNumber": 2650
+        },
+        {
+          "caller": "stbi__idct_simd",
+          "callee": "vdup_n_s16",
+          "lineNumber": 2651
+        },
+        {
+          "caller": "stbi__idct_simd",
+          "callee": "stbi__f2f",
+          "lineNumber": 2651
+        },
+        {
+          "caller": "stbi__idct_simd",
+          "callee": "vdup_n_s16",
+          "lineNumber": 2652
+        },
+        {
+          "caller": "stbi__idct_simd",
+          "callee": "stbi__f2f",
+          "lineNumber": 2652
+        },
+        {
+          "caller": "stbi__idct_simd",
+          "callee": "vaddq_s16",
+          "lineNumber": 2701
+        },
+        {
+          "caller": "stbi__idct_simd",
+          "callee": "vaddq_s16",
+          "lineNumber": 2702
+        },
+        {
+          "caller": "stbi__idct_simd",
+          "callee": "vaddq_s16",
+          "lineNumber": 2703
+        },
+        {
+          "caller": "stbi__idct_simd",
+          "callee": "vaddq_s16",
+          "lineNumber": 2704
+        },
+        {
+          "caller": "stbi__idct_simd",
+          "callee": "vaddq_s16",
+          "lineNumber": 2705
+        },
+        {
+          "caller": "stbi__idct_simd",
+          "callee": "dct_long_mul",
+          "lineNumber": 2706
+        },
+        {
+          "caller": "stbi__idct_simd",
+          "callee": "dct_long_mac",
+          "lineNumber": 2707
+        },
+        {
+          "caller": "stbi__idct_simd",
+          "callee": "dct_long_mac",
+          "lineNumber": 2708
+        },
+        {
+          "caller": "stbi__idct_simd",
+          "callee": "dct_long_mul",
+          "lineNumber": 2709
+        },
+        {
+          "caller": "stbi__idct_simd",
+          "callee": "dct_long_mul",
+          "lineNumber": 2710
+        },
+        {
+          "caller": "stbi__idct_simd",
+          "callee": "dct_wadd",
+          "lineNumber": 2711
+        },
+        {
+          "caller": "stbi__idct_simd",
+          "callee": "dct_wadd",
+          "lineNumber": 2712
+        },
+        {
+          "caller": "stbi__idct_simd",
+          "callee": "dct_wadd",
+          "lineNumber": 2713
+        },
+        {
+          "caller": "stbi__idct_simd",
+          "callee": "dct_wadd",
+          "lineNumber": 2714
+        },
+        {
+          "caller": "stbi__idct_simd",
+          "callee": "dct_long_mac",
+          "lineNumber": 2715
+        },
+        {
+          "caller": "stbi__idct_simd",
+          "callee": "dct_long_mac",
+          "lineNumber": 2716
+        },
+        {
+          "caller": "stbi__idct_simd",
+          "callee": "dct_long_mac",
+          "lineNumber": 2717
+        },
+        {
+          "caller": "stbi__idct_simd",
+          "callee": "dct_long_mac",
+          "lineNumber": 2718
+        },
+        {
+          "caller": "stbi__idct_simd",
+          "callee": "dct_bfly32o",
+          "lineNumber": 2719
+        },
+        {
+          "caller": "stbi__idct_simd",
+          "callee": "dct_bfly32o",
+          "lineNumber": 2720
+        },
+        {
+          "caller": "stbi__idct_simd",
+          "callee": "dct_bfly32o",
+          "lineNumber": 2721
+        },
+        {
+          "caller": "stbi__idct_simd",
+          "callee": "dct_bfly32o",
+          "lineNumber": 2722
+        },
+        {
+          "caller": "stbi__get_marker",
+          "callee": "stbi__get8",
+          "lineNumber": 2849
+        },
+        {
+          "caller": "stbi__get_marker",
+          "callee": "stbi__get8",
+          "lineNumber": 2852
+        },
+        {
+          "caller": "stbi__parse_entropy_coded_data",
+          "callee": "stbi__jpeg_reset",
+          "lineNumber": 2877
+        },
+        {
+          "caller": "stbi__parse_entropy_coded_data",
+          "callee": "STBI_SIMD_ALIGN",
+          "lineNumber": 2881
+        },
+        {
+          "caller": "stbi__parse_entropy_coded_data",
+          "callee": "stbi__jpeg_decode_block",
+          "lineNumber": 2892
+        },
+        {
+          "caller": "stbi__parse_entropy_coded_data",
+          "callee": "idct_block_kernel",
+          "lineNumber": 2893
+        },
+        {
+          "caller": "stbi__parse_entropy_coded_data",
+          "callee": "stbi__grow_buffer_unsafe",
+          "lineNumber": 2896
+        },
+        {
+          "caller": "stbi__parse_entropy_coded_data",
+          "callee": "STBI__RESTART",
+          "lineNumber": 2899
+        },
+        {
+          "caller": "stbi__parse_entropy_coded_data",
+          "callee": "stbi__jpeg_reset",
+          "lineNumber": 2900
+        },
+        {
+          "caller": "stbi__parse_entropy_coded_data",
+          "callee": "STBI_SIMD_ALIGN",
+          "lineNumber": 2907
+        },
+        {
+          "caller": "stbi__parse_entropy_coded_data",
+          "callee": "stbi__jpeg_decode_block",
+          "lineNumber": 2920
+        },
+        {
+          "caller": "stbi__parse_entropy_coded_data",
+          "callee": "idct_block_kernel",
+          "lineNumber": 2921
+        },
+        {
+          "caller": "stbi__parse_entropy_coded_data",
+          "callee": "stbi__grow_buffer_unsafe",
+          "lineNumber": 2928
+        },
+        {
+          "caller": "stbi__parse_entropy_coded_data",
+          "callee": "STBI__RESTART",
+          "lineNumber": 2929
+        },
+        {
+          "caller": "stbi__parse_entropy_coded_data",
+          "callee": "stbi__jpeg_reset",
+          "lineNumber": 2930
+        },
+        {
+          "caller": "stbi__parse_entropy_coded_data",
+          "callee": "stbi__jpeg_decode_block_prog_dc",
+          "lineNumber": 2950
+        },
+        {
+          "caller": "stbi__parse_entropy_coded_data",
+          "callee": "stbi__jpeg_decode_block_prog_ac",
+          "lineNumber": 2954
+        },
+        {
+          "caller": "stbi__parse_entropy_coded_data",
+          "callee": "stbi__grow_buffer_unsafe",
+          "lineNumber": 2959
+        },
+        {
+          "caller": "stbi__parse_entropy_coded_data",
+          "callee": "STBI__RESTART",
+          "lineNumber": 2960
+        },
+        {
+          "caller": "stbi__parse_entropy_coded_data",
+          "callee": "stbi__jpeg_reset",
+          "lineNumber": 2961
+        },
+        {
+          "caller": "stbi__parse_entropy_coded_data",
+          "callee": "stbi__jpeg_decode_block_prog_dc",
+          "lineNumber": 2980
+        },
+        {
+          "caller": "stbi__parse_entropy_coded_data",
+          "callee": "stbi__grow_buffer_unsafe",
+          "lineNumber": 2988
+        },
+        {
+          "caller": "stbi__parse_entropy_coded_data",
+          "callee": "STBI__RESTART",
+          "lineNumber": 2989
+        },
+        {
+          "caller": "stbi__parse_entropy_coded_data",
+          "callee": "stbi__jpeg_reset",
+          "lineNumber": 2990
+        },
+        {
+          "caller": "stbi__jpeg_finish",
+          "callee": "stbi__jpeg_dequantize",
+          "lineNumber": 3017
+        },
+        {
+          "caller": "stbi__jpeg_finish",
+          "callee": "idct_block_kernel",
+          "lineNumber": 3018
+        },
+        {
+          "caller": "stbi__process_marker",
+          "callee": "stbi__err",
+          "lineNumber": 3030
+        },
+        {
+          "caller": "stbi__process_marker",
+          "callee": "stbi__get16be",
+          "lineNumber": 3033
+        },
+        {
+          "caller": "stbi__process_marker",
+          "callee": "stbi__err",
+          "lineNumber": 3033
+        },
+        {
+          "caller": "stbi__process_marker",
+          "callee": "stbi__get16be",
+          "lineNumber": 3034
+        },
+        {
+          "caller": "stbi__process_marker",
+          "callee": "stbi__get16be",
+          "lineNumber": 3038
+        },
+        {
+          "caller": "stbi__process_marker",
+          "callee": "stbi__get8",
+          "lineNumber": 3040
+        },
+        {
+          "caller": "stbi__process_marker",
+          "callee": "stbi__err",
+          "lineNumber": 3043
+        },
+        {
+          "caller": "stbi__process_marker",
+          "callee": "stbi__err",
+          "lineNumber": 3044
+        },
+        {
+          "caller": "stbi__process_marker",
+          "callee": "(stbi__uint16)",
+          "lineNumber": 3047
+        },
+        {
+          "caller": "stbi__process_marker",
+          "callee": "stbi__get16be",
+          "lineNumber": 3047
+        },
+        {
+          "caller": "stbi__process_marker",
+          "callee": "stbi__get8",
+          "lineNumber": 3047
+        },
+        {
+          "caller": "stbi__process_marker",
+          "callee": "stbi__get16be",
+          "lineNumber": 3053
+        },
+        {
+          "caller": "stbi__process_marker",
+          "callee": "stbi__get8",
+          "lineNumber": 3057
+        },
+        {
+          "caller": "stbi__process_marker",
+          "callee": "stbi__err",
+          "lineNumber": 3060
+        },
+        {
+          "caller": "stbi__process_marker",
+          "callee": "stbi__get8",
+          "lineNumber": 3062
+        },
+        {
+          "caller": "stbi__process_marker",
+          "callee": "stbi__build_huffman",
+          "lineNumber": 3067
+        },
+        {
+          "caller": "stbi__process_marker",
+          "callee": "stbi__build_huffman",
+          "lineNumber": 3070
+        },
+        {
+          "caller": "stbi__process_marker",
+          "callee": "stbi__get8",
+          "lineNumber": 3074
+        },
+        {
+          "caller": "stbi__process_marker",
+          "callee": "stbi__build_fast_ac",
+          "lineNumber": 3076
+        },
+        {
+          "caller": "stbi__process_marker",
+          "callee": "stbi__get16be",
+          "lineNumber": 3084
+        },
+        {
+          "caller": "stbi__process_marker",
+          "callee": "stbi__err",
+          "lineNumber": 3087
+        },
+        {
+          "caller": "stbi__process_marker",
+          "callee": "stbi__err",
+          "lineNumber": 3089
+        },
+        {
+          "caller": "stbi__process_marker",
+          "callee": "stbi__get8",
+          "lineNumber": 3098
+        },
+        {
+          "caller": "stbi__process_marker",
+          "callee": "stbi__get8",
+          "lineNumber": 3108
+        },
+        {
+          "caller": "stbi__process_marker",
+          "callee": "stbi__get8",
+          "lineNumber": 3112
+        },
+        {
+          "caller": "stbi__process_marker",
+          "callee": "stbi__get16be",
+          "lineNumber": 3113
+        },
+        {
+          "caller": "stbi__process_marker",
+          "callee": "stbi__get16be",
+          "lineNumber": 3114
+        },
+        {
+          "caller": "stbi__process_marker",
+          "callee": "stbi__get8",
+          "lineNumber": 3115
+        },
+        {
+          "caller": "stbi__process_marker",
+          "callee": "stbi__skip",
+          "lineNumber": 3120
+        },
+        {
+          "caller": "stbi__process_marker",
+          "callee": "stbi__err",
+          "lineNumber": 3124
+        },
+        {
+          "caller": "stbi__process_scan_header",
+          "callee": "stbi__get16be",
+          "lineNumber": 3131
+        },
+        {
+          "caller": "stbi__process_scan_header",
+          "callee": "stbi__get8",
+          "lineNumber": 3132
+        },
+        {
+          "caller": "stbi__process_scan_header",
+          "callee": "stbi__err",
+          "lineNumber": 3133
+        },
+        {
+          "caller": "stbi__process_scan_header",
+          "callee": "stbi__err",
+          "lineNumber": 3134
+        },
+        {
+          "caller": "stbi__process_scan_header",
+          "callee": "stbi__get8",
+          "lineNumber": 3136
+        },
+        {
+          "caller": "stbi__process_scan_header",
+          "callee": "stbi__get8",
+          "lineNumber": 3137
+        },
+        {
+          "caller": "stbi__process_scan_header",
+          "callee": "stbi__err",
+          "lineNumber": 3142
+        },
+        {
+          "caller": "stbi__process_scan_header",
+          "callee": "stbi__err",
+          "lineNumber": 3143
+        },
+        {
+          "caller": "stbi__process_scan_header",
+          "callee": "stbi__get8",
+          "lineNumber": 3149
+        },
+        {
+          "caller": "stbi__process_scan_header",
+          "callee": "stbi__get8",
+          "lineNumber": 3150
+        },
+        {
+          "caller": "stbi__process_scan_header",
+          "callee": "stbi__get8",
+          "lineNumber": 3151
+        },
+        {
+          "caller": "stbi__process_scan_header",
+          "callee": "stbi__err",
+          "lineNumber": 3156
+        },
+        {
+          "caller": "stbi__process_scan_header",
+          "callee": "stbi__err",
+          "lineNumber": 3158
+        },
+        {
+          "caller": "stbi__process_scan_header",
+          "callee": "stbi__err",
+          "lineNumber": 3159
+        },
+        {
+          "caller": "stbi__free_jpeg_components",
+          "callee": "STBI_FREE",
+          "lineNumber": 3172
+        },
+        {
+          "caller": "stbi__free_jpeg_components",
+          "callee": "STBI_FREE",
+          "lineNumber": 3177
+        },
+        {
+          "caller": "stbi__free_jpeg_components",
+          "callee": "STBI_FREE",
+          "lineNumber": 3182
+        },
+        {
+          "caller": "stbi__process_frame_header",
+          "callee": "stbi__get16be",
+          "lineNumber": 3193
+        },
+        {
+          "caller": "stbi__process_frame_header",
+          "callee": "stbi__err",
+          "lineNumber": 3193
+        },
+        {
+          "caller": "stbi__process_frame_header",
+          "callee": "stbi__get8",
+          "lineNumber": 3194
+        },
+        {
+          "caller": "stbi__process_frame_header",
+          "callee": "stbi__err",
+          "lineNumber": 3194
+        },
+        {
+          "caller": "stbi__process_frame_header",
+          "callee": "stbi__get16be",
+          "lineNumber": 3195
+        },
+        {
+          "caller": "stbi__process_frame_header",
+          "callee": "stbi__err",
+          "lineNumber": 3195
+        },
+        {
+          "caller": "stbi__process_frame_header",
+          "callee": "stbi__get16be",
+          "lineNumber": 3196
+        },
+        {
+          "caller": "stbi__process_frame_header",
+          "callee": "stbi__err",
+          "lineNumber": 3196
+        },
+        {
+          "caller": "stbi__process_frame_header",
+          "callee": "stbi__err",
+          "lineNumber": 3197
+        },
+        {
+          "caller": "stbi__process_frame_header",
+          "callee": "stbi__err",
+          "lineNumber": 3198
+        },
+        {
+          "caller": "stbi__process_frame_header",
+          "callee": "stbi__get8",
+          "lineNumber": 3199
+        },
+        {
+          "caller": "stbi__process_frame_header",
+          "callee": "stbi__err",
+          "lineNumber": 3200
+        },
+        {
+          "caller": "stbi__process_frame_header",
+          "callee": "stbi__err",
+          "lineNumber": 3207
+        },
+        {
+          "caller": "stbi__process_frame_header",
+          "callee": "stbi__get8",
+          "lineNumber": 3212
+        },
+        {
+          "caller": "stbi__process_frame_header",
+          "callee": "stbi__get8",
+          "lineNumber": 3215
+        },
+        {
+          "caller": "stbi__process_frame_header",
+          "callee": "stbi__err",
+          "lineNumber": 3216
+        },
+        {
+          "caller": "stbi__process_frame_header",
+          "callee": "stbi__err",
+          "lineNumber": 3217
+        },
+        {
+          "caller": "stbi__process_frame_header",
+          "callee": "stbi__get8",
+          "lineNumber": 3218
+        },
+        {
+          "caller": "stbi__process_frame_header",
+          "callee": "stbi__err",
+          "lineNumber": 3218
+        },
+        {
+          "caller": "stbi__process_frame_header",
+          "callee": "stbi__mad3sizes_valid",
+          "lineNumber": 3223
+        },
+        {
+          "caller": "stbi__process_frame_header",
+          "callee": "stbi__err",
+          "lineNumber": 3223
+        },
+        {
+          "caller": "stbi__process_frame_header",
+          "callee": "stbi__malloc_mad2",
+          "lineNumber": 3255
+        },
+        {
+          "caller": "stbi__process_frame_header",
+          "callee": "stbi__free_jpeg_components",
+          "lineNumber": 3257
+        },
+        {
+          "caller": "stbi__process_frame_header",
+          "callee": "stbi__err",
+          "lineNumber": 3257
+        },
+        {
+          "caller": "stbi__process_frame_header",
+          "callee": "stbi__malloc_mad3",
+          "lineNumber": 3264
+        },
+        {
+          "caller": "stbi__process_frame_header",
+          "callee": "stbi__free_jpeg_components",
+          "lineNumber": 3266
+        },
+        {
+          "caller": "stbi__process_frame_header",
+          "callee": "stbi__err",
+          "lineNumber": 3266
+        },
+        {
+          "caller": "stbi__decode_jpeg_header",
+          "callee": "stbi__get_marker",
+          "lineNumber": 3289
+        },
+        {
+          "caller": "stbi__decode_jpeg_header",
+          "callee": "stbi__SOI",
+          "lineNumber": 3290
+        },
+        {
+          "caller": "stbi__decode_jpeg_header",
+          "callee": "stbi__err",
+          "lineNumber": 3290
+        },
+        {
+          "caller": "stbi__decode_jpeg_header",
+          "callee": "stbi__get_marker",
+          "lineNumber": 3292
+        },
+        {
+          "caller": "stbi__decode_jpeg_header",
+          "callee": "stbi__SOF",
+          "lineNumber": 3293
+        },
+        {
+          "caller": "stbi__decode_jpeg_header",
+          "callee": "stbi__process_marker",
+          "lineNumber": 3294
+        },
+        {
+          "caller": "stbi__decode_jpeg_header",
+          "callee": "stbi__get_marker",
+          "lineNumber": 3295
+        },
+        {
+          "caller": "stbi__decode_jpeg_header",
+          "callee": "stbi__at_eof",
+          "lineNumber": 3298
+        },
+        {
+          "caller": "stbi__decode_jpeg_header",
+          "callee": "stbi__err",
+          "lineNumber": 3298
+        },
+        {
+          "caller": "stbi__decode_jpeg_header",
+          "callee": "stbi__get_marker",
+          "lineNumber": 3299
+        },
+        {
+          "caller": "stbi__decode_jpeg_header",
+          "callee": "stbi__SOF_progressive",
+          "lineNumber": 3302
+        },
+        {
+          "caller": "stbi__decode_jpeg_header",
+          "callee": "stbi__process_frame_header",
+          "lineNumber": 3303
+        },
+        {
+          "caller": "stbi__decode_jpeg_image",
+          "callee": "stbi__decode_jpeg_header",
+          "lineNumber": 3316
+        },
+        {
+          "caller": "stbi__decode_jpeg_image",
+          "callee": "stbi__get_marker",
+          "lineNumber": 3317
+        },
+        {
+          "caller": "stbi__decode_jpeg_image",
+          "callee": "stbi__EOI",
+          "lineNumber": 3318
+        },
+        {
+          "caller": "stbi__decode_jpeg_image",
+          "callee": "stbi__SOS",
+          "lineNumber": 3319
+        },
+        {
+          "caller": "stbi__decode_jpeg_image",
+          "callee": "stbi__process_scan_header",
+          "lineNumber": 3320
+        },
+        {
+          "caller": "stbi__decode_jpeg_image",
+          "callee": "stbi__parse_entropy_coded_data",
+          "lineNumber": 3321
+        },
+        {
+          "caller": "stbi__decode_jpeg_image",
+          "callee": "stbi__at_eof",
+          "lineNumber": 3324
+        },
+        {
+          "caller": "stbi__decode_jpeg_image",
+          "callee": "stbi__get8",
+          "lineNumber": 3325
+        },
+        {
+          "caller": "stbi__decode_jpeg_image",
+          "callee": "stbi__get8",
+          "lineNumber": 3327
+        },
+        {
+          "caller": "stbi__decode_jpeg_image",
+          "callee": "stbi__DNL",
+          "lineNumber": 3333
+        },
+        {
+          "caller": "stbi__decode_jpeg_image",
+          "callee": "stbi__get16be",
+          "lineNumber": 3334
+        },
+        {
+          "caller": "stbi__decode_jpeg_image",
+          "callee": "stbi__get16be",
+          "lineNumber": 3335
+        },
+        {
+          "caller": "stbi__decode_jpeg_image",
+          "callee": "stbi__err",
+          "lineNumber": 3336
+        },
+        {
+          "caller": "stbi__decode_jpeg_image",
+          "callee": "stbi__err",
+          "lineNumber": 3337
+        },
+        {
+          "caller": "stbi__decode_jpeg_image",
+          "callee": "stbi__process_marker",
+          "lineNumber": 3339
+        },
+        {
+          "caller": "stbi__decode_jpeg_image",
+          "callee": "stbi__get_marker",
+          "lineNumber": 3341
+        },
+        {
+          "caller": "stbi__decode_jpeg_image",
+          "callee": "stbi__jpeg_finish",
+          "lineNumber": 3344
+        },
+        {
+          "caller": "stbi__YCbCr_to_RGB_row",
+          "callee": "stbi__float2fixed",
+          "lineNumber": 3567
+        },
+        {
+          "caller": "stbi__YCbCr_to_RGB_row",
+          "callee": "stbi__float2fixed",
+          "lineNumber": 3568
+        },
+        {
+          "caller": "stbi__YCbCr_to_RGB_row",
+          "callee": "stbi__float2fixed",
+          "lineNumber": 3568
+        },
+        {
+          "caller": "stbi__YCbCr_to_RGB_row",
+          "callee": "stbi__float2fixed",
+          "lineNumber": 3569
+        },
+        {
+          "caller": "stbi__YCbCr_to_RGB_simd",
+          "callee": "_mm_set1_epi8",
+          "lineNumber": 3595
+        },
+        {
+          "caller": "stbi__YCbCr_to_RGB_simd",
+          "callee": "_mm_set1_epi16",
+          "lineNumber": 3596
+        },
+        {
+          "caller": "stbi__YCbCr_to_RGB_simd",
+          "callee": "_mm_set1_epi16",
+          "lineNumber": 3597
+        },
+        {
+          "caller": "stbi__YCbCr_to_RGB_simd",
+          "callee": "_mm_set1_epi16",
+          "lineNumber": 3598
+        },
+        {
+          "caller": "stbi__YCbCr_to_RGB_simd",
+          "callee": "_mm_set1_epi16",
+          "lineNumber": 3599
+        },
+        {
+          "caller": "stbi__YCbCr_to_RGB_simd",
+          "callee": "_mm_set1_epi8",
+          "lineNumber": 3600
+        },
+        {
+          "caller": "stbi__YCbCr_to_RGB_simd",
+          "callee": "_mm_set1_epi16",
+          "lineNumber": 3601
+        },
+        {
+          "caller": "stbi__YCbCr_to_RGB_simd",
+          "callee": "_mm_loadl_epi64",
+          "lineNumber": 3605
+        },
+        {
+          "caller": "stbi__YCbCr_to_RGB_simd",
+          "callee": "_mm_loadl_epi64",
+          "lineNumber": 3606
+        },
+        {
+          "caller": "stbi__YCbCr_to_RGB_simd",
+          "callee": "_mm_loadl_epi64",
+          "lineNumber": 3607
+        },
+        {
+          "caller": "stbi__YCbCr_to_RGB_simd",
+          "callee": "_mm_xor_si128",
+          "lineNumber": 3608
+        },
+        {
+          "caller": "stbi__YCbCr_to_RGB_simd",
+          "callee": "_mm_xor_si128",
+          "lineNumber": 3609
+        },
+        {
+          "caller": "stbi__YCbCr_to_RGB_simd",
+          "callee": "_mm_unpacklo_epi8",
+          "lineNumber": 3612
+        },
+        {
+          "caller": "stbi__YCbCr_to_RGB_simd",
+          "callee": "_mm_unpacklo_epi8",
+          "lineNumber": 3613
+        },
+        {
+          "caller": "stbi__YCbCr_to_RGB_simd",
+          "callee": "_mm_setzero_si128",
+          "lineNumber": 3613
+        },
+        {
+          "caller": "stbi__YCbCr_to_RGB_simd",
+          "callee": "_mm_unpacklo_epi8",
+          "lineNumber": 3614
+        },
+        {
+          "caller": "stbi__YCbCr_to_RGB_simd",
+          "callee": "_mm_setzero_si128",
+          "lineNumber": 3614
+        },
+        {
+          "caller": "stbi__YCbCr_to_RGB_simd",
+          "callee": "_mm_srli_epi16",
+          "lineNumber": 3617
+        },
+        {
+          "caller": "stbi__YCbCr_to_RGB_simd",
+          "callee": "_mm_mulhi_epi16",
+          "lineNumber": 3618
+        },
+        {
+          "caller": "stbi__YCbCr_to_RGB_simd",
+          "callee": "_mm_mulhi_epi16",
+          "lineNumber": 3619
+        },
+        {
+          "caller": "stbi__YCbCr_to_RGB_simd",
+          "callee": "_mm_mulhi_epi16",
+          "lineNumber": 3620
+        },
+        {
+          "caller": "stbi__YCbCr_to_RGB_simd",
+          "callee": "_mm_mulhi_epi16",
+          "lineNumber": 3621
+        },
+        {
+          "caller": "stbi__YCbCr_to_RGB_simd",
+          "callee": "_mm_add_epi16",
+          "lineNumber": 3622
+        },
+        {
+          "caller": "stbi__YCbCr_to_RGB_simd",
+          "callee": "_mm_add_epi16",
+          "lineNumber": 3623
+        },
+        {
+          "caller": "stbi__YCbCr_to_RGB_simd",
+          "callee": "_mm_add_epi16",
+          "lineNumber": 3624
+        },
+        {
+          "caller": "stbi__YCbCr_to_RGB_simd",
+          "callee": "_mm_add_epi16",
+          "lineNumber": 3625
+        },
+        {
+          "caller": "stbi__YCbCr_to_RGB_simd",
+          "callee": "_mm_srai_epi16",
+          "lineNumber": 3628
+        },
+        {
+          "caller": "stbi__YCbCr_to_RGB_simd",
+          "callee": "_mm_srai_epi16",
+          "lineNumber": 3629
+        },
+        {
+          "caller": "stbi__YCbCr_to_RGB_simd",
+          "callee": "_mm_srai_epi16",
+          "lineNumber": 3630
+        },
+        {
+          "caller": "stbi__YCbCr_to_RGB_simd",
+          "callee": "_mm_packus_epi16",
+          "lineNumber": 3633
+        },
+        {
+          "caller": "stbi__YCbCr_to_RGB_simd",
+          "callee": "_mm_packus_epi16",
+          "lineNumber": 3634
+        },
+        {
+          "caller": "stbi__YCbCr_to_RGB_simd",
+          "callee": "_mm_unpacklo_epi8",
+          "lineNumber": 3637
+        },
+        {
+          "caller": "stbi__YCbCr_to_RGB_simd",
+          "callee": "_mm_unpackhi_epi8",
+          "lineNumber": 3638
+        },
+        {
+          "caller": "stbi__YCbCr_to_RGB_simd",
+          "callee": "_mm_unpacklo_epi16",
+          "lineNumber": 3639
+        },
+        {
+          "caller": "stbi__YCbCr_to_RGB_simd",
+          "callee": "_mm_unpackhi_epi16",
+          "lineNumber": 3640
+        },
+        {
+          "caller": "stbi__YCbCr_to_RGB_simd",
+          "callee": "_mm_storeu_si128",
+          "lineNumber": 3643
+        },
+        {
+          "caller": "stbi__YCbCr_to_RGB_simd",
+          "callee": "_mm_storeu_si128",
+          "lineNumber": 3644
+        },
+        {
+          "caller": "stbi__YCbCr_to_RGB_simd",
+          "callee": "vdup_n_u8",
+          "lineNumber": 3654
+        },
+        {
+          "caller": "stbi__YCbCr_to_RGB_simd",
+          "callee": "vdupq_n_s16",
+          "lineNumber": 3655
+        },
+        {
+          "caller": "stbi__YCbCr_to_RGB_simd",
+          "callee": "vdupq_n_s16",
+          "lineNumber": 3656
+        },
+        {
+          "caller": "stbi__YCbCr_to_RGB_simd",
+          "callee": "vdupq_n_s16",
+          "lineNumber": 3657
+        },
+        {
+          "caller": "stbi__YCbCr_to_RGB_simd",
+          "callee": "vdupq_n_s16",
+          "lineNumber": 3658
+        },
+        {
+          "caller": "stbi__YCbCr_to_RGB_simd",
+          "callee": "vld1_u8",
+          "lineNumber": 3662
+        },
+        {
+          "caller": "stbi__YCbCr_to_RGB_simd",
+          "callee": "vld1_u8",
+          "lineNumber": 3663
+        },
+        {
+          "caller": "stbi__YCbCr_to_RGB_simd",
+          "callee": "vld1_u8",
+          "lineNumber": 3664
+        },
+        {
+          "caller": "stbi__YCbCr_to_RGB_simd",
+          "callee": "vreinterpret_s8_u8",
+          "lineNumber": 3665
+        },
+        {
+          "caller": "stbi__YCbCr_to_RGB_simd",
+          "callee": "vsub_u8",
+          "lineNumber": 3665
+        },
+        {
+          "caller": "stbi__YCbCr_to_RGB_simd",
+          "callee": "vreinterpret_s8_u8",
+          "lineNumber": 3666
+        },
+        {
+          "caller": "stbi__YCbCr_to_RGB_simd",
+          "callee": "vsub_u8",
+          "lineNumber": 3666
+        },
+        {
+          "caller": "stbi__YCbCr_to_RGB_simd",
+          "callee": "vreinterpretq_s16_u16",
+          "lineNumber": 3669
+        },
+        {
+          "caller": "stbi__YCbCr_to_RGB_simd",
+          "callee": "vshll_n_u8",
+          "lineNumber": 3669
+        },
+        {
+          "caller": "stbi__YCbCr_to_RGB_simd",
+          "callee": "vshll_n_s8",
+          "lineNumber": 3670
+        },
+        {
+          "caller": "stbi__YCbCr_to_RGB_simd",
+          "callee": "vshll_n_s8",
+          "lineNumber": 3671
+        },
+        {
+          "caller": "stbi__YCbCr_to_RGB_simd",
+          "callee": "vqdmulhq_s16",
+          "lineNumber": 3674
+        },
+        {
+          "caller": "stbi__YCbCr_to_RGB_simd",
+          "callee": "vqdmulhq_s16",
+          "lineNumber": 3675
+        },
+        {
+          "caller": "stbi__YCbCr_to_RGB_simd",
+          "callee": "vqdmulhq_s16",
+          "lineNumber": 3676
+        },
+        {
+          "caller": "stbi__YCbCr_to_RGB_simd",
+          "callee": "vqdmulhq_s16",
+          "lineNumber": 3677
+        },
+        {
+          "caller": "stbi__YCbCr_to_RGB_simd",
+          "callee": "vaddq_s16",
+          "lineNumber": 3678
+        },
+        {
+          "caller": "stbi__YCbCr_to_RGB_simd",
+          "callee": "vaddq_s16",
+          "lineNumber": 3679
+        },
+        {
+          "caller": "stbi__YCbCr_to_RGB_simd",
+          "callee": "vaddq_s16",
+          "lineNumber": 3679
+        },
+        {
+          "caller": "stbi__YCbCr_to_RGB_simd",
+          "callee": "vaddq_s16",
+          "lineNumber": 3680
+        },
+        {
+          "caller": "stbi__YCbCr_to_RGB_simd",
+          "callee": "vqrshrun_n_s16",
+          "lineNumber": 3684
+        },
+        {
+          "caller": "stbi__YCbCr_to_RGB_simd",
+          "callee": "vqrshrun_n_s16",
+          "lineNumber": 3685
+        },
+        {
+          "caller": "stbi__YCbCr_to_RGB_simd",
+          "callee": "vqrshrun_n_s16",
+          "lineNumber": 3686
+        },
+        {
+          "caller": "stbi__YCbCr_to_RGB_simd",
+          "callee": "vdup_n_u8",
+          "lineNumber": 3687
+        },
+        {
+          "caller": "stbi__YCbCr_to_RGB_simd",
+          "callee": "vst4_u8",
+          "lineNumber": 3690
+        },
+        {
+          "caller": "stbi__YCbCr_to_RGB_simd",
+          "callee": "stbi__float2fixed",
+          "lineNumber": 3701
+        },
+        {
+          "caller": "stbi__YCbCr_to_RGB_simd",
+          "callee": "stbi__float2fixed",
+          "lineNumber": 3702
+        },
+        {
+          "caller": "stbi__YCbCr_to_RGB_simd",
+          "callee": "stbi__float2fixed",
+          "lineNumber": 3702
+        },
+        {
+          "caller": "stbi__YCbCr_to_RGB_simd",
+          "callee": "stbi__float2fixed",
+          "lineNumber": 3703
+        },
+        {
+          "caller": "stbi__setup_jpeg",
+          "callee": "stbi__sse2_available",
+          "lineNumber": 3727
+        },
+        {
+          "caller": "stbi__cleanup_jpeg",
+          "callee": "stbi__free_jpeg_components",
+          "lineNumber": 3744
+        },
+        {
+          "caller": "stbi__blinn_8x8",
+          "callee": "(stbi_uc)",
+          "lineNumber": 3761
+        },
+        {
+          "caller": "stbi__jpeg_test",
+          "callee": "stbi__malloc",
+          "lineNumber": 3938
+        },
+        {
+          "caller": "stbi__jpeg_test",
+          "callee": "stbi__setup_jpeg",
+          "lineNumber": 3940
+        },
+        {
+          "caller": "stbi__jpeg_test",
+          "callee": "stbi__decode_jpeg_header",
+          "lineNumber": 3941
+        },
+        {
+          "caller": "stbi__jpeg_test",
+          "callee": "stbi__rewind",
+          "lineNumber": 3942
+        },
+        {
+          "caller": "stbi__jpeg_test",
+          "callee": "STBI_FREE",
+          "lineNumber": 3943
+        },
+        {
+          "caller": "stbi__jpeg_info_raw",
+          "callee": "stbi__decode_jpeg_header",
+          "lineNumber": 3949
+        },
+        {
+          "caller": "stbi__jpeg_info_raw",
+          "callee": "stbi__rewind",
+          "lineNumber": 3950
+        },
+        {
+          "caller": "stbi__jpeg_info",
+          "callee": "stbi__malloc",
+          "lineNumber": 3962
+        },
+        {
+          "caller": "stbi__jpeg_info",
+          "callee": "stbi__jpeg_info_raw",
+          "lineNumber": 3964
+        },
+        {
+          "caller": "stbi__jpeg_info",
+          "callee": "STBI_FREE",
+          "lineNumber": 3965
+        },
+        {
+          "caller": "stbi__bit_reverse",
+          "callee": "STBI_ASSERT",
+          "lineNumber": 4006
+        },
+        {
+          "caller": "stbi__bit_reverse",
+          "callee": "stbi__bitreverse16",
+          "lineNumber": 4009
+        },
+        {
+          "caller": "stbi__zbuild_huffman",
+          "callee": "memset",
+          "lineNumber": 4018
+        },
+        {
+          "caller": "stbi__zbuild_huffman",
+          "callee": "memset",
+          "lineNumber": 4019
+        },
+        {
+          "caller": "stbi__zbuild_huffman",
+          "callee": "stbi__err",
+          "lineNumber": 4025
+        },
+        {
+          "caller": "stbi__zbuild_huffman",
+          "callee": "stbi__err",
+          "lineNumber": 4033
+        },
+        {
+          "caller": "stbi__zbuild_huffman",
+          "callee": "(stbi__uint16)",
+          "lineNumber": 4043
+        },
+        {
+          "caller": "stbi__zbuild_huffman",
+          "callee": "stbi__bit_reverse",
+          "lineNumber": 4047
+        },
+        {
+          "caller": "stbi__zget8",
+          "callee": "stbi__zeof",
+          "lineNumber": 4086
+        },
+        {
+          "caller": "stbi__fill_bits",
+          "callee": "stbi__zget8",
+          "lineNumber": 4096
+        },
+        {
+          "caller": "stbi__zreceive",
+          "callee": "stbi__fill_bits",
+          "lineNumber": 4104
+        },
+        {
+          "caller": "stbi__zhuffman_decode_slowpath",
+          "callee": "stbi__bit_reverse",
+          "lineNumber": 4116
+        },
+        {
+          "caller": "stbi__zhuffman_decode",
+          "callee": "stbi__zeof",
+          "lineNumber": 4134
+        },
+        {
+          "caller": "stbi__zhuffman_decode",
+          "callee": "stbi__fill_bits",
+          "lineNumber": 4137
+        },
+        {
+          "caller": "stbi__zhuffman_decode",
+          "callee": "stbi__zhuffman_decode_slowpath",
+          "lineNumber": 4146
+        },
+        {
+          "caller": "stbi__zexpand",
+          "callee": "stbi__err",
+          "lineNumber": 4154
+        },
+        {
+          "caller": "stbi__zexpand",
+          "callee": "stbi__err",
+          "lineNumber": 4157
+        },
+        {
+          "caller": "stbi__zexpand",
+          "callee": "stbi__err",
+          "lineNumber": 4159
+        },
+        {
+          "caller": "stbi__zexpand",
+          "callee": "STBI_REALLOC_SIZED",
+          "lineNumber": 4162
+        },
+        {
+          "caller": "stbi__zexpand",
+          "callee": "STBI_NOTUSED",
+          "lineNumber": 4163
+        },
+        {
+          "caller": "stbi__zexpand",
+          "callee": "stbi__err",
+          "lineNumber": 4164
+        },
+        {
+          "caller": "stbi__parse_huffman_block",
+          "callee": "stbi__zhuffman_decode",
+          "lineNumber": 4189
+        },
+        {
+          "caller": "stbi__parse_huffman_block",
+          "callee": "stbi__err",
+          "lineNumber": 4191
+        },
+        {
+          "caller": "stbi__parse_huffman_block",
+          "callee": "stbi__zexpand",
+          "lineNumber": 4193
+        },
+        {
+          "caller": "stbi__parse_huffman_block",
+          "callee": "stbi__zreceive",
+          "lineNumber": 4206
+        },
+        {
+          "caller": "stbi__parse_huffman_block",
+          "callee": "stbi__zhuffman_decode",
+          "lineNumber": 4207
+        },
+        {
+          "caller": "stbi__parse_huffman_block",
+          "callee": "stbi__err",
+          "lineNumber": 4208
+        },
+        {
+          "caller": "stbi__parse_huffman_block",
+          "callee": "stbi__zreceive",
+          "lineNumber": 4210
+        },
+        {
+          "caller": "stbi__parse_huffman_block",
+          "callee": "stbi__err",
+          "lineNumber": 4211
+        },
+        {
+          "caller": "stbi__parse_huffman_block",
+          "callee": "stbi__zexpand",
+          "lineNumber": 4213
+        },
+        {
+          "caller": "stbi__compute_huffman_codes",
+          "callee": "stbi__zreceive",
+          "lineNumber": 4235
+        },
+        {
+          "caller": "stbi__compute_huffman_codes",
+          "callee": "stbi__zreceive",
+          "lineNumber": 4236
+        },
+        {
+          "caller": "stbi__compute_huffman_codes",
+          "callee": "stbi__zreceive",
+          "lineNumber": 4237
+        },
+        {
+          "caller": "stbi__compute_huffman_codes",
+          "callee": "memset",
+          "lineNumber": 4240
+        },
+        {
+          "caller": "stbi__compute_huffman_codes",
+          "callee": "stbi__zreceive",
+          "lineNumber": 4242
+        },
+        {
+          "caller": "stbi__compute_huffman_codes",
+          "callee": "stbi__zbuild_huffman",
+          "lineNumber": 4245
+        },
+        {
+          "caller": "stbi__compute_huffman_codes",
+          "callee": "stbi__zhuffman_decode",
+          "lineNumber": 4249
+        },
+        {
+          "caller": "stbi__compute_huffman_codes",
+          "callee": "stbi__err",
+          "lineNumber": 4250
+        },
+        {
+          "caller": "stbi__compute_huffman_codes",
+          "callee": "stbi__zreceive",
+          "lineNumber": 4256
+        },
+        {
+          "caller": "stbi__compute_huffman_codes",
+          "callee": "stbi__err",
+          "lineNumber": 4257
+        },
+        {
+          "caller": "stbi__compute_huffman_codes",
+          "callee": "stbi__zreceive",
+          "lineNumber": 4260
+        },
+        {
+          "caller": "stbi__compute_huffman_codes",
+          "callee": "stbi__zreceive",
+          "lineNumber": 4262
+        },
+        {
+          "caller": "stbi__compute_huffman_codes",
+          "callee": "stbi__err",
+          "lineNumber": 4264
+        },
+        {
+          "caller": "stbi__compute_huffman_codes",
+          "callee": "stbi__err",
+          "lineNumber": 4266
+        },
+        {
+          "caller": "stbi__compute_huffman_codes",
+          "callee": "memset",
+          "lineNumber": 4267
+        },
+        {
+          "caller": "stbi__compute_huffman_codes",
+          "callee": "stbi__err",
+          "lineNumber": 4271
+        },
+        {
+          "caller": "stbi__compute_huffman_codes",
+          "callee": "stbi__zbuild_huffman",
+          "lineNumber": 4272
+        },
+        {
+          "caller": "stbi__compute_huffman_codes",
+          "callee": "stbi__zbuild_huffman",
+          "lineNumber": 4273
+        },
+        {
+          "caller": "stbi__parse_uncompressed_block",
+          "callee": "stbi__zreceive",
+          "lineNumber": 4282
+        },
+        {
+          "caller": "stbi__parse_uncompressed_block",
+          "callee": "(stbi_uc)",
+          "lineNumber": 4286
+        },
+        {
+          "caller": "stbi__parse_uncompressed_block",
+          "callee": "stbi__err",
+          "lineNumber": 4290
+        },
+        {
+          "caller": "stbi__parse_uncompressed_block",
+          "callee": "stbi__zget8",
+          "lineNumber": 4293
+        },
+        {
+          "caller": "stbi__parse_uncompressed_block",
+          "callee": "stbi__err",
+          "lineNumber": 4296
+        },
+        {
+          "caller": "stbi__parse_uncompressed_block",
+          "callee": "stbi__err",
+          "lineNumber": 4297
+        },
+        {
+          "caller": "stbi__parse_uncompressed_block",
+          "callee": "stbi__zexpand",
+          "lineNumber": 4299
+        },
+        {
+          "caller": "stbi__parse_uncompressed_block",
+          "callee": "memcpy",
+          "lineNumber": 4300
+        },
+        {
+          "caller": "stbi__parse_zlib_header",
+          "callee": "stbi__zget8",
+          "lineNumber": 4308
+        },
+        {
+          "caller": "stbi__parse_zlib_header",
+          "callee": "stbi__zget8",
+          "lineNumber": 4311
+        },
+        {
+          "caller": "stbi__parse_zlib_header",
+          "callee": "stbi__zeof",
+          "lineNumber": 4312
+        },
+        {
+          "caller": "stbi__parse_zlib_header",
+          "callee": "stbi__err",
+          "lineNumber": 4312
+        },
+        {
+          "caller": "stbi__parse_zlib_header",
+          "callee": "stbi__err",
+          "lineNumber": 4313
+        },
+        {
+          "caller": "stbi__parse_zlib_header",
+          "callee": "stbi__err",
+          "lineNumber": 4314
+        },
+        {
+          "caller": "stbi__parse_zlib_header",
+          "callee": "stbi__err",
+          "lineNumber": 4315
+        },
+        {
+          "caller": "stbi__parse_zlib",
+          "callee": "stbi__parse_zlib_header",
+          "lineNumber": 4353
+        },
+        {
+          "caller": "stbi__parse_zlib",
+          "callee": "stbi__zreceive",
+          "lineNumber": 4357
+        },
+        {
+          "caller": "stbi__parse_zlib",
+          "callee": "stbi__zreceive",
+          "lineNumber": 4358
+        },
+        {
+          "caller": "stbi__parse_zlib",
+          "callee": "stbi__parse_uncompressed_block",
+          "lineNumber": 4360
+        },
+        {
+          "caller": "stbi__parse_zlib",
+          "callee": "stbi__zbuild_huffman",
+          "lineNumber": 4366
+        },
+        {
+          "caller": "stbi__parse_zlib",
+          "callee": "stbi__zbuild_huffman",
+          "lineNumber": 4367
+        },
+        {
+          "caller": "stbi__parse_zlib",
+          "callee": "stbi__compute_huffman_codes",
+          "lineNumber": 4369
+        },
+        {
+          "caller": "stbi__parse_zlib",
+          "callee": "stbi__parse_huffman_block",
+          "lineNumber": 4371
+        },
+        {
+          "caller": "stbi__do_zlib",
+          "callee": "stbi__parse_zlib",
+          "lineNumber": 4384
+        },
+        {
+          "caller": "stbi_zlib_decode_buffer",
+          "callee": "stbi__do_zlib",
+          "lineNumber": 4429
+        },
+        {
+          "caller": "stbi_zlib_decode_noheader_buffer",
+          "callee": "stbi__do_zlib",
+          "lineNumber": 4456
+        },
+        {
+          "caller": "stbi__get_chunk_header",
+          "callee": "stbi__get32be",
+          "lineNumber": 4483
+        },
+        {
+          "caller": "stbi__get_chunk_header",
+          "callee": "stbi__get32be",
+          "lineNumber": 4484
+        },
+        {
+          "caller": "stbi__check_png_header",
+          "callee": "stbi__get8",
+          "lineNumber": 4493
+        },
+        {
+          "caller": "stbi__check_png_header",
+          "callee": "stbi__err",
+          "lineNumber": 4493
+        },
+        {
+          "caller": "stbi__paeth",
+          "callee": "abs",
+          "lineNumber": 4528
+        },
+        {
+          "caller": "stbi__paeth",
+          "callee": "abs",
+          "lineNumber": 4529
+        },
+        {
+          "caller": "stbi__paeth",
+          "callee": "abs",
+          "lineNumber": 4530
+        },
+        {
+          "caller": "stbi__create_png_image_raw",
+          "callee": "STBI_ASSERT",
+          "lineNumber": 4552
+        },
+        {
+          "caller": "stbi__create_png_image_raw",
+          "callee": "stbi__malloc_mad3",
+          "lineNumber": 4553
+        },
+        {
+          "caller": "stbi__create_png_image_raw",
+          "callee": "stbi__err",
+          "lineNumber": 4554
+        },
+        {
+          "caller": "stbi__create_png_image_raw",
+          "callee": "stbi__mad3sizes_valid",
+          "lineNumber": 4556
+        },
+        {
+          "caller": "stbi__create_png_image_raw",
+          "callee": "stbi__err",
+          "lineNumber": 4556
+        },
+        {
+          "caller": "stbi__create_png_image_raw",
+          "callee": "stbi__err",
+          "lineNumber": 4563
+        },
+        {
+          "caller": "stbi__create_png_image_raw",
+          "callee": "stbi__err",
+          "lineNumber": 4571
+        },
+        {
+          "caller": "stbi__create_png_image_raw",
+          "callee": "stbi__err",
+          "lineNumber": 4574
+        },
+        {
+          "caller": "stbi__create_png_image_raw",
+          "callee": "STBI__BYTECAST",
+          "lineNumber": 4589
+        },
+        {
+          "caller": "stbi__create_png_image_raw",
+          "callee": "STBI__BYTECAST",
+          "lineNumber": 4590
+        },
+        {
+          "caller": "stbi__create_png_image_raw",
+          "callee": "STBI__BYTECAST",
+          "lineNumber": 4591
+        },
+        {
+          "caller": "stbi__create_png_image_raw",
+          "callee": "stbi__paeth",
+          "lineNumber": 4591
+        },
+        {
+          "caller": "stbi__create_png_image_raw",
+          "callee": "memcpy",
+          "lineNumber": 4625
+        },
+        {
+          "caller": "stbi__create_png_image_raw",
+          "callee": "STBI__BYTECAST",
+          "lineNumber": 4626
+        },
+        {
+          "caller": "STBI__CASE",
+          "callee": "STBI__BYTECAST",
+          "lineNumber": 4627
+        },
+        {
+          "caller": "STBI__CASE",
+          "callee": "STBI__BYTECAST",
+          "lineNumber": 4628
+        },
+        {
+          "caller": "STBI__CASE",
+          "callee": "STBI__BYTECAST",
+          "lineNumber": 4629
+        },
+        {
+          "caller": "STBI__CASE",
+          "callee": "stbi__paeth",
+          "lineNumber": 4629
+        },
+        {
+          "caller": "STBI__CASE",
+          "callee": "STBI__BYTECAST",
+          "lineNumber": 4630
+        },
+        {
+          "caller": "STBI__CASE",
+          "callee": "STBI__BYTECAST",
+          "lineNumber": 4631
+        },
+        {
+          "caller": "STBI__CASE",
+          "callee": "stbi__paeth",
+          "lineNumber": 4631
+        },
+        {
+          "caller": "stbi__create_png_image_raw",
+          "callee": "STBI_ASSERT",
+          "lineNumber": 4636
+        },
+        {
+          "caller": "STBI__CASE",
+          "callee": "STBI__BYTECAST",
+          "lineNumber": 4643
+        },
+        {
+          "caller": "STBI__CASE",
+          "callee": "STBI__BYTECAST",
+          "lineNumber": 4644
+        },
+        {
+          "caller": "STBI__CASE",
+          "callee": "STBI__BYTECAST",
+          "lineNumber": 4645
+        },
+        {
+          "caller": "STBI__CASE",
+          "callee": "STBI__BYTECAST",
+          "lineNumber": 4646
+        },
+        {
+          "caller": "STBI__CASE",
+          "callee": "stbi__paeth",
+          "lineNumber": 4646
+        },
+        {
+          "caller": "STBI__CASE",
+          "callee": "STBI__BYTECAST",
+          "lineNumber": 4647
+        },
+        {
+          "caller": "STBI__CASE",
+          "callee": "STBI__BYTECAST",
+          "lineNumber": 4648
+        },
+        {
+          "caller": "STBI__CASE",
+          "callee": "stbi__paeth",
+          "lineNumber": 4648
+        },
+        {
+          "caller": "stbi__create_png_image",
+          "callee": "stbi__create_png_image_raw",
+          "lineNumber": 4758
+        },
+        {
+          "caller": "stbi__create_png_image",
+          "callee": "stbi__malloc_mad3",
+          "lineNumber": 4761
+        },
+        {
+          "caller": "stbi__create_png_image",
+          "callee": "stbi__create_png_image_raw",
+          "lineNumber": 4773
+        },
+        {
+          "caller": "stbi__create_png_image",
+          "callee": "STBI_FREE",
+          "lineNumber": 4774
+        },
+        {
+          "caller": "stbi__create_png_image",
+          "callee": "memcpy",
+          "lineNumber": 4781
+        },
+        {
+          "caller": "stbi__create_png_image",
+          "callee": "STBI_FREE",
+          "lineNumber": 4785
+        },
+        {
+          "caller": "stbi__compute_transparency",
+          "callee": "STBI_ASSERT",
+          "lineNumber": 4803
+        },
+        {
+          "caller": "stbi__compute_transparency16",
+          "callee": "STBI_ASSERT",
+          "lineNumber": 4828
+        },
+        {
+          "caller": "stbi__expand_png_palette",
+          "callee": "stbi__malloc_mad2",
+          "lineNumber": 4850
+        },
+        {
+          "caller": "stbi__expand_png_palette",
+          "callee": "stbi__err",
+          "lineNumber": 4851
+        },
+        {
+          "caller": "stbi__expand_png_palette",
+          "callee": "STBI_FREE",
+          "lineNumber": 4874
+        },
+        {
+          "caller": "stbi__expand_png_palette",
+          "callee": "STBI_NOTUSED",
+          "lineNumber": 4877
+        },
+        {
+          "caller": "stbi__de_iphone",
+          "callee": "STBI_ASSERT",
+          "lineNumber": 4909
+        },
+        {
+          "caller": "stbi__parse_png_file",
+          "callee": "stbi__check_png_header",
+          "lineNumber": 4953
+        },
+        {
+          "caller": "stbi__parse_png_file",
+          "callee": "stbi__get_chunk_header",
+          "lineNumber": 4958
+        },
+        {
+          "caller": "stbi__parse_png_file",
+          "callee": "STBI__PNG_TYPE",
+          "lineNumber": 4960
+        },
+        {
+          "caller": "stbi__parse_png_file",
+          "callee": "stbi__skip",
+          "lineNumber": 4962
+        },
+        {
+          "caller": "stbi__parse_png_file",
+          "callee": "STBI__PNG_TYPE",
+          "lineNumber": 4964
+        },
+        {
+          "caller": "stbi__parse_png_file",
+          "callee": "stbi__err",
+          "lineNumber": 4966
+        },
+        {
+          "caller": "stbi__parse_png_file",
+          "callee": "stbi__err",
+          "lineNumber": 4968
+        },
+        {
+          "caller": "stbi__parse_png_file",
+          "callee": "stbi__get32be",
+          "lineNumber": 4969
+        },
+        {
+          "caller": "stbi__parse_png_file",
+          "callee": "stbi__get32be",
+          "lineNumber": 4970
+        },
+        {
+          "caller": "stbi__parse_png_file",
+          "callee": "stbi__err",
+          "lineNumber": 4971
+        },
+        {
+          "caller": "stbi__parse_png_file",
+          "callee": "stbi__err",
+          "lineNumber": 4972
+        },
+        {
+          "caller": "stbi__parse_png_file",
+          "callee": "stbi__get8",
+          "lineNumber": 4973
+        },
+        {
+          "caller": "stbi__parse_png_file",
+          "callee": "stbi__err",
+          "lineNumber": 4973
+        },
+        {
+          "caller": "stbi__parse_png_file",
+          "callee": "stbi__get8",
+          "lineNumber": 4974
+        },
+        {
+          "caller": "stbi__parse_png_file",
+          "callee": "stbi__err",
+          "lineNumber": 4974
+        },
+        {
+          "caller": "stbi__parse_png_file",
+          "callee": "stbi__err",
+          "lineNumber": 4975
+        },
+        {
+          "caller": "stbi__parse_png_file",
+          "callee": "stbi__err",
+          "lineNumber": 4976
+        },
+        {
+          "caller": "stbi__parse_png_file",
+          "callee": "stbi__get8",
+          "lineNumber": 4977
+        },
+        {
+          "caller": "stbi__parse_png_file",
+          "callee": "stbi__err",
+          "lineNumber": 4977
+        },
+        {
+          "caller": "stbi__parse_png_file",
+          "callee": "stbi__get8",
+          "lineNumber": 4978
+        },
+        {
+          "caller": "stbi__parse_png_file",
+          "callee": "stbi__err",
+          "lineNumber": 4978
+        },
+        {
+          "caller": "stbi__parse_png_file",
+          "callee": "stbi__get8",
+          "lineNumber": 4979
+        },
+        {
+          "caller": "stbi__parse_png_file",
+          "callee": "stbi__err",
+          "lineNumber": 4979
+        },
+        {
+          "caller": "stbi__parse_png_file",
+          "callee": "stbi__err",
+          "lineNumber": 4980
+        },
+        {
+          "caller": "stbi__parse_png_file",
+          "callee": "stbi__err",
+          "lineNumber": 4983
+        },
+        {
+          "caller": "stbi__parse_png_file",
+          "callee": "stbi__err",
+          "lineNumber": 4989
+        },
+        {
+          "caller": "stbi__parse_png_file",
+          "callee": "STBI__PNG_TYPE",
+          "lineNumber": 4995
+        },
+        {
+          "caller": "stbi__parse_png_file",
+          "callee": "stbi__err",
+          "lineNumber": 4996
+        },
+        {
+          "caller": "stbi__parse_png_file",
+          "callee": "stbi__err",
+          "lineNumber": 4997
+        },
+        {
+          "caller": "stbi__parse_png_file",
+          "callee": "stbi__err",
+          "lineNumber": 4999
+        },
+        {
+          "caller": "stbi__parse_png_file",
+          "callee": "stbi__get8",
+          "lineNumber": 5001
+        },
+        {
+          "caller": "stbi__parse_png_file",
+          "callee": "stbi__get8",
+          "lineNumber": 5002
+        },
+        {
+          "caller": "stbi__parse_png_file",
+          "callee": "stbi__get8",
+          "lineNumber": 5003
+        },
+        {
+          "caller": "stbi__parse_png_file",
+          "callee": "STBI__PNG_TYPE",
+          "lineNumber": 5009
+        },
+        {
+          "caller": "stbi__parse_png_file",
+          "callee": "stbi__err",
+          "lineNumber": 5010
+        },
+        {
+          "caller": "stbi__parse_png_file",
+          "callee": "stbi__err",
+          "lineNumber": 5011
+        },
+        {
+          "caller": "stbi__parse_png_file",
+          "callee": "stbi__err",
+          "lineNumber": 5014
+        },
+        {
+          "caller": "stbi__parse_png_file",
+          "callee": "stbi__err",
+          "lineNumber": 5015
+        },
+        {
+          "caller": "stbi__parse_png_file",
+          "callee": "stbi__get8",
+          "lineNumber": 5018
+        },
+        {
+          "caller": "stbi__parse_png_file",
+          "callee": "stbi__err",
+          "lineNumber": 5020
+        },
+        {
+          "caller": "stbi__parse_png_file",
+          "callee": "stbi__err",
+          "lineNumber": 5021
+        },
+        {
+          "caller": "stbi__parse_png_file",
+          "callee": "stbi__get16be",
+          "lineNumber": 5024
+        },
+        {
+          "caller": "stbi__parse_png_file",
+          "callee": "(stbi_uc)",
+          "lineNumber": 5026
+        },
+        {
+          "caller": "stbi__parse_png_file",
+          "callee": "stbi__get16be",
+          "lineNumber": 5026
+        },
+        {
+          "caller": "stbi__parse_png_file",
+          "callee": "STBI__PNG_TYPE",
+          "lineNumber": 5032
+        },
+        {
+          "caller": "stbi__parse_png_file",
+          "callee": "stbi__err",
+          "lineNumber": 5033
+        },
+        {
+          "caller": "stbi__parse_png_file",
+          "callee": "stbi__err",
+          "lineNumber": 5034
+        },
+        {
+          "caller": "stbi__parse_png_file",
+          "callee": "STBI_NOTUSED",
+          "lineNumber": 5043
+        },
+        {
+          "caller": "stbi__parse_png_file",
+          "callee": "STBI_REALLOC_SIZED",
+          "lineNumber": 5044
+        },
+        {
+          "caller": "stbi__parse_png_file",
+          "callee": "stbi__err",
+          "lineNumber": 5044
+        },
+        {
+          "caller": "stbi__parse_png_file",
+          "callee": "stbi__getn",
+          "lineNumber": 5047
+        },
+        {
+          "caller": "stbi__parse_png_file",
+          "callee": "stbi__err",
+          "lineNumber": 5047
+        },
+        {
+          "caller": "stbi__parse_png_file",
+          "callee": "STBI__PNG_TYPE",
+          "lineNumber": 5052
+        },
+        {
+          "caller": "stbi__parse_png_file",
+          "callee": "stbi__err",
+          "lineNumber": 5054
+        },
+        {
+          "caller": "stbi__parse_png_file",
+          "callee": "stbi__err",
+          "lineNumber": 5056
+        },
+        {
+          "caller": "stbi__parse_png_file",
+          "callee": "stbi_zlib_decode_malloc_guesssize_headerflag",
+          "lineNumber": 5060
+        },
+        {
+          "caller": "stbi__parse_png_file",
+          "callee": "STBI_FREE",
+          "lineNumber": 5062
+        },
+        {
+          "caller": "stbi__parse_png_file",
+          "callee": "stbi__create_png_image",
+          "lineNumber": 5067
+        },
+        {
+          "caller": "stbi__parse_png_file",
+          "callee": "stbi__compute_transparency16",
+          "lineNumber": 5070
+        },
+        {
+          "caller": "stbi__parse_png_file",
+          "callee": "stbi__compute_transparency",
+          "lineNumber": 5072
+        },
+        {
+          "caller": "stbi__parse_png_file",
+          "callee": "stbi__de_iphone",
+          "lineNumber": 5076
+        },
+        {
+          "caller": "stbi__parse_png_file",
+          "callee": "stbi__expand_png_palette",
+          "lineNumber": 5082
+        },
+        {
+          "caller": "stbi__parse_png_file",
+          "callee": "STBI_FREE",
+          "lineNumber": 5088
+        },
+        {
+          "caller": "stbi__parse_png_file",
+          "callee": "stbi__get32be",
+          "lineNumber": 5090
+        },
+        {
+          "caller": "stbi__parse_png_file",
+          "callee": "stbi__err",
+          "lineNumber": 5096
+        },
+        {
+          "caller": "stbi__parse_png_file",
+          "callee": "STBI__BYTECAST",
+          "lineNumber": 5101
+        },
+        {
+          "caller": "stbi__parse_png_file",
+          "callee": "STBI__BYTECAST",
+          "lineNumber": 5102
+        },
+        {
+          "caller": "stbi__parse_png_file",
+          "callee": "STBI__BYTECAST",
+          "lineNumber": 5103
+        },
+        {
+          "caller": "stbi__parse_png_file",
+          "callee": "STBI__BYTECAST",
+          "lineNumber": 5104
+        },
+        {
+          "caller": "stbi__parse_png_file",
+          "callee": "stbi__err",
+          "lineNumber": 5106
+        },
+        {
+          "caller": "stbi__parse_png_file",
+          "callee": "stbi__skip",
+          "lineNumber": 5108
+        },
+        {
+          "caller": "stbi__parse_png_file",
+          "callee": "stbi__get32be",
+          "lineNumber": 5112
+        },
+        {
+          "caller": "stbi__png_test",
+          "callee": "stbi__check_png_header",
+          "lineNumber": 5158
+        },
+        {
+          "caller": "stbi__png_test",
+          "callee": "stbi__rewind",
+          "lineNumber": 5159
+        },
+        {
+          "caller": "stbi__png_info_raw",
+          "callee": "stbi__parse_png_file",
+          "lineNumber": 5165
+        },
+        {
+          "caller": "stbi__png_info_raw",
+          "callee": "stbi__rewind",
+          "lineNumber": 5166
+        },
+        {
+          "caller": "stbi__png_info",
+          "callee": "stbi__png_info_raw",
+          "lineNumber": 5179
+        },
+        {
+          "caller": "stbi__png_is16",
+          "callee": "stbi__png_info_raw",
+          "lineNumber": 5186
+        },
+        {
+          "caller": "stbi__png_is16",
+          "callee": "stbi__rewind",
+          "lineNumber": 5189
+        },
+        {
+          "caller": "stbi__bmp_test_raw",
+          "callee": "stbi__get8",
+          "lineNumber": 5203
+        },
+        {
+          "caller": "stbi__bmp_test_raw",
+          "callee": "stbi__get8",
+          "lineNumber": 5204
+        },
+        {
+          "caller": "stbi__bmp_test_raw",
+          "callee": "stbi__get32le",
+          "lineNumber": 5205
+        },
+        {
+          "caller": "stbi__bmp_test_raw",
+          "callee": "stbi__get16le",
+          "lineNumber": 5206
+        },
+        {
+          "caller": "stbi__bmp_test_raw",
+          "callee": "stbi__get16le",
+          "lineNumber": 5207
+        },
+        {
+          "caller": "stbi__bmp_test_raw",
+          "callee": "stbi__get32le",
+          "lineNumber": 5208
+        },
+        {
+          "caller": "stbi__bmp_test_raw",
+          "callee": "stbi__get32le",
+          "lineNumber": 5209
+        },
+        {
+          "caller": "stbi__bmp_test",
+          "callee": "stbi__bmp_test_raw",
+          "lineNumber": 5216
+        },
+        {
+          "caller": "stbi__bmp_test",
+          "callee": "stbi__rewind",
+          "lineNumber": 5217
+        },
+        {
+          "caller": "stbi__shiftsigned",
+          "callee": "STBI_ASSERT",
+          "lineNumber": 5262
+        },
+        {
+          "caller": "stbi__shiftsigned",
+          "callee": "STBI_ASSERT",
+          "lineNumber": 5264
+        },
+        {
+          "caller": "stbi__tga_info",
+          "callee": "stbi__get8",
+          "lineNumber": 5578
+        },
+        {
+          "caller": "stbi__tga_info",
+          "callee": "stbi__get8",
+          "lineNumber": 5579
+        },
+        {
+          "caller": "stbi__tga_info",
+          "callee": "stbi__rewind",
+          "lineNumber": 5581
+        },
+        {
+          "caller": "stbi__tga_info",
+          "callee": "stbi__get8",
+          "lineNumber": 5584
+        },
+        {
+          "caller": "stbi__tga_info",
+          "callee": "stbi__rewind",
+          "lineNumber": 5587
+        },
+        {
+          "caller": "stbi__tga_info",
+          "callee": "stbi__skip",
+          "lineNumber": 5590
+        },
+        {
+          "caller": "stbi__tga_info",
+          "callee": "stbi__get8",
+          "lineNumber": 5591
+        },
+        {
+          "caller": "stbi__tga_info",
+          "callee": "stbi__rewind",
+          "lineNumber": 5593
+        },
+        {
+          "caller": "stbi__tga_info",
+          "callee": "stbi__skip",
+          "lineNumber": 5596
+        },
+        {
+          "caller": "stbi__tga_info",
+          "callee": "stbi__rewind",
+          "lineNumber": 5600
+        },
+        {
+          "caller": "stbi__tga_info",
+          "callee": "stbi__skip",
+          "lineNumber": 5603
+        },
+        {
+          "caller": "stbi__tga_info",
+          "callee": "stbi__get16le",
+          "lineNumber": 5606
+        },
+        {
+          "caller": "stbi__tga_info",
+          "callee": "stbi__rewind",
+          "lineNumber": 5608
+        },
+        {
+          "caller": "stbi__tga_info",
+          "callee": "stbi__get16le",
+          "lineNumber": 5611
+        },
+        {
+          "caller": "stbi__tga_info",
+          "callee": "stbi__rewind",
+          "lineNumber": 5613
+        },
+        {
+          "caller": "stbi__tga_info",
+          "callee": "stbi__get8",
+          "lineNumber": 5616
+        },
+        {
+          "caller": "stbi__tga_info",
+          "callee": "stbi__get8",
+          "lineNumber": 5617
+        },
+        {
+          "caller": "stbi__tga_info",
+          "callee": "stbi__rewind",
+          "lineNumber": 5622
+        },
+        {
+          "caller": "stbi__tga_info",
+          "callee": "stbi__tga_get_comp",
+          "lineNumber": 5625
+        },
+        {
+          "caller": "stbi__tga_info",
+          "callee": "stbi__tga_get_comp",
+          "lineNumber": 5627
+        },
+        {
+          "caller": "stbi__tga_info",
+          "callee": "stbi__rewind",
+          "lineNumber": 5630
+        },
+        {
+          "caller": "stbi__tga_test",
+          "callee": "stbi__get8",
+          "lineNumber": 5643
+        },
+        {
+          "caller": "stbi__tga_test",
+          "callee": "stbi__get8",
+          "lineNumber": 5644
+        },
+        {
+          "caller": "stbi__tga_test",
+          "callee": "stbi__get8",
+          "lineNumber": 5646
+        },
+        {
+          "caller": "stbi__tga_test",
+          "callee": "stbi__skip",
+          "lineNumber": 5649
+        },
+        {
+          "caller": "stbi__tga_test",
+          "callee": "stbi__get8",
+          "lineNumber": 5650
+        },
+        {
+          "caller": "stbi__tga_test",
+          "callee": "stbi__skip",
+          "lineNumber": 5652
+        },
+        {
+          "caller": "stbi__tga_test",
+          "callee": "stbi__skip",
+          "lineNumber": 5655
+        },
+        {
+          "caller": "stbi__tga_test",
+          "callee": "stbi__get16le",
+          "lineNumber": 5657
+        },
+        {
+          "caller": "stbi__tga_test",
+          "callee": "stbi__get16le",
+          "lineNumber": 5658
+        },
+        {
+          "caller": "stbi__tga_test",
+          "callee": "stbi__get8",
+          "lineNumber": 5659
+        },
+        {
+          "caller": "stbi__tga_test",
+          "callee": "stbi__rewind",
+          "lineNumber": 5666
+        },
+        {
+          "caller": "stbi__tga_read_rgb16",
+          "callee": "stbi__get16le",
+          "lineNumber": 5673
+        },
+        {
+          "caller": "stbi__tga_read_rgb16",
+          "callee": "(stbi_uc)",
+          "lineNumber": 5680
+        },
+        {
+          "caller": "stbi__tga_read_rgb16",
+          "callee": "(stbi_uc)",
+          "lineNumber": 5681
+        },
+        {
+          "caller": "stbi__tga_read_rgb16",
+          "callee": "(stbi_uc)",
+          "lineNumber": 5682
+        },
+        {
+          "caller": "stbi__psd_test",
+          "callee": "stbi__get32be",
+          "lineNumber": 5902
+        },
+        {
+          "caller": "stbi__psd_test",
+          "callee": "stbi__rewind",
+          "lineNumber": 5903
+        },
+        {
+          "caller": "stbi__psd_decode_rle",
+          "callee": "stbi__get8",
+          "lineNumber": 5913
+        },
+        {
+          "caller": "stbi__psd_decode_rle",
+          "callee": "stbi__get8",
+          "lineNumber": 5922
+        },
+        {
+          "caller": "stbi__psd_decode_rle",
+          "callee": "stbi__get8",
+          "lineNumber": 5932
+        },
+        {
+          "caller": "stbi__pic_is4",
+          "callee": "stbi__get8",
+          "lineNumber": 6159
+        },
+        {
+          "caller": "stbi__pic_test_core",
+          "callee": "stbi__pic_is4",
+          "lineNumber": 6169
+        },
+        {
+          "caller": "stbi__pic_test_core",
+          "callee": "stbi__get8",
+          "lineNumber": 6173
+        },
+        {
+          "caller": "stbi__pic_test_core",
+          "callee": "stbi__pic_is4",
+          "lineNumber": 6175
+        },
+        {
+          "caller": "stbi__pic_test",
+          "callee": "stbi__pic_test_core",
+          "lineNumber": 6361
+        },
+        {
+          "caller": "stbi__pic_test",
+          "callee": "stbi__rewind",
+          "lineNumber": 6362
+        },
+        {
+          "caller": "stbi__gif_test_raw",
+          "callee": "stbi__get8",
+          "lineNumber": 6401
+        },
+        {
+          "caller": "stbi__gif_test_raw",
+          "callee": "stbi__get8",
+          "lineNumber": 6401
+        },
+        {
+          "caller": "stbi__gif_test_raw",
+          "callee": "stbi__get8",
+          "lineNumber": 6401
+        },
+        {
+          "caller": "stbi__gif_test_raw",
+          "callee": "stbi__get8",
+          "lineNumber": 6401
+        },
+        {
+          "caller": "stbi__gif_test_raw",
+          "callee": "stbi__get8",
+          "lineNumber": 6402
+        },
+        {
+          "caller": "stbi__gif_test_raw",
+          "callee": "stbi__get8",
+          "lineNumber": 6404
+        },
+        {
+          "caller": "stbi__gif_test",
+          "callee": "stbi__gif_test_raw",
+          "lineNumber": 6410
+        },
+        {
+          "caller": "stbi__gif_test",
+          "callee": "stbi__rewind",
+          "lineNumber": 6411
+        },
+        {
+          "caller": "stbi__gif_parse_colortable",
+          "callee": "stbi__get8",
+          "lineNumber": 6419
+        },
+        {
+          "caller": "stbi__gif_parse_colortable",
+          "callee": "stbi__get8",
+          "lineNumber": 6420
+        },
+        {
+          "caller": "stbi__gif_parse_colortable",
+          "callee": "stbi__get8",
+          "lineNumber": 6421
+        },
+        {
+          "caller": "stbi__gif_header",
+          "callee": "stbi__get8",
+          "lineNumber": 6429
+        },
+        {
+          "caller": "stbi__gif_header",
+          "callee": "stbi__get8",
+          "lineNumber": 6429
+        },
+        {
+          "caller": "stbi__gif_header",
+          "callee": "stbi__get8",
+          "lineNumber": 6429
+        },
+        {
+          "caller": "stbi__gif_header",
+          "callee": "stbi__get8",
+          "lineNumber": 6429
+        },
+        {
+          "caller": "stbi__gif_header",
+          "callee": "stbi__err",
+          "lineNumber": 6430
+        },
+        {
+          "caller": "stbi__gif_header",
+          "callee": "stbi__get8",
+          "lineNumber": 6432
+        },
+        {
+          "caller": "stbi__gif_header",
+          "callee": "stbi__err",
+          "lineNumber": 6433
+        },
+        {
+          "caller": "stbi__gif_header",
+          "callee": "stbi__get8",
+          "lineNumber": 6434
+        },
+        {
+          "caller": "stbi__gif_header",
+          "callee": "stbi__err",
+          "lineNumber": 6434
+        },
+        {
+          "caller": "stbi__gif_header",
+          "callee": "stbi__get16le",
+          "lineNumber": 6437
+        },
+        {
+          "caller": "stbi__gif_header",
+          "callee": "stbi__get16le",
+          "lineNumber": 6438
+        },
+        {
+          "caller": "stbi__gif_header",
+          "callee": "stbi__get8",
+          "lineNumber": 6439
+        },
+        {
+          "caller": "stbi__gif_header",
+          "callee": "stbi__get8",
+          "lineNumber": 6440
+        },
+        {
+          "caller": "stbi__gif_header",
+          "callee": "stbi__get8",
+          "lineNumber": 6441
+        },
+        {
+          "caller": "stbi__gif_header",
+          "callee": "stbi__err",
+          "lineNumber": 6444
+        },
+        {
+          "caller": "stbi__gif_header",
+          "callee": "stbi__err",
+          "lineNumber": 6445
+        },
+        {
+          "caller": "stbi__gif_header",
+          "callee": "stbi__gif_parse_colortable",
+          "lineNumber": 6452
+        },
+        {
+          "caller": "stbi__gif_info_raw",
+          "callee": "stbi__malloc",
+          "lineNumber": 6459
+        },
+        {
+          "caller": "stbi__gif_info_raw",
+          "callee": "stbi__gif_header",
+          "lineNumber": 6460
+        },
+        {
+          "caller": "stbi__gif_info_raw",
+          "callee": "STBI_FREE",
+          "lineNumber": 6461
+        },
+        {
+          "caller": "stbi__gif_info_raw",
+          "callee": "stbi__rewind",
+          "lineNumber": 6462
+        },
+        {
+          "caller": "stbi__gif_info_raw",
+          "callee": "STBI_FREE",
+          "lineNumber": 6467
+        },
+        {
+          "caller": "stbi__out_gif_code",
+          "callee": "stbi__out_gif_code",
+          "lineNumber": 6479
+        },
+        {
+          "caller": "stbi__gif_info",
+          "callee": "stbi__gif_info_raw",
+          "lineNumber": 6878
+        },
+        {
+          "caller": "stbi__hdr_test_core",
+          "callee": "stbi__get8",
+          "lineNumber": 6890
+        },
+        {
+          "caller": "stbi__hdr_test_core",
+          "callee": "stbi__rewind",
+          "lineNumber": 6892
+        },
+        {
+          "caller": "stbi__hdr_test",
+          "callee": "stbi__hdr_test_core",
+          "lineNumber": 6898
+        },
+        {
+          "caller": "stbi__hdr_test",
+          "callee": "stbi__rewind",
+          "lineNumber": 6899
+        },
+        {
+          "caller": "stbi__hdr_test",
+          "callee": "stbi__hdr_test_core",
+          "lineNumber": 6901
+        },
+        {
+          "caller": "stbi__hdr_test",
+          "callee": "stbi__rewind",
+          "lineNumber": 6902
+        },
+        {
+          "caller": "stbi__hdr_convert",
+          "callee": "ldexp",
+          "lineNumber": 6935
+        },
+        {
+          "caller": "stbi__hdr_info",
+          "callee": "stbi__hdr_test",
+          "lineNumber": 7099
+        },
+        {
+          "caller": "stbi__hdr_info",
+          "callee": "stbi__rewind",
+          "lineNumber": 7100
+        },
+        {
+          "caller": "stbi__hdr_info",
+          "callee": "stbi__hdr_gettoken",
+          "lineNumber": 7105
+        },
+        {
+          "caller": "stbi__hdr_info",
+          "callee": "strcmp",
+          "lineNumber": 7107
+        },
+        {
+          "caller": "stbi__hdr_info",
+          "callee": "stbi__rewind",
+          "lineNumber": 7111
+        },
+        {
+          "caller": "stbi__hdr_info",
+          "callee": "stbi__hdr_gettoken",
+          "lineNumber": 7114
+        },
+        {
+          "caller": "stbi__hdr_info",
+          "callee": "strncmp",
+          "lineNumber": 7115
+        },
+        {
+          "caller": "stbi__hdr_info",
+          "callee": "stbi__rewind",
+          "lineNumber": 7116
+        },
+        {
+          "caller": "stbi__hdr_info",
+          "callee": "strtol",
+          "lineNumber": 7120
+        },
+        {
+          "caller": "stbi__hdr_info",
+          "callee": "strncmp",
+          "lineNumber": 7122
+        },
+        {
+          "caller": "stbi__hdr_info",
+          "callee": "stbi__rewind",
+          "lineNumber": 7123
+        },
+        {
+          "caller": "stbi__hdr_info",
+          "callee": "strtol",
+          "lineNumber": 7127
+        },
+        {
+          "caller": "stbi__bmp_info",
+          "callee": "stbi__bmp_parse_header",
+          "lineNumber": 7140
+        },
+        {
+          "caller": "stbi__bmp_info",
+          "callee": "stbi__rewind",
+          "lineNumber": 7141
+        },
+        {
+          "caller": "stbi__psd_info",
+          "callee": "stbi__get32be",
+          "lineNumber": 7163
+        },
+        {
+          "caller": "stbi__psd_info",
+          "callee": "stbi__rewind",
+          "lineNumber": 7164
+        },
+        {
+          "caller": "stbi__psd_info",
+          "callee": "stbi__get16be",
+          "lineNumber": 7167
+        },
+        {
+          "caller": "stbi__psd_info",
+          "callee": "stbi__rewind",
+          "lineNumber": 7168
+        },
+        {
+          "caller": "stbi__psd_info",
+          "callee": "stbi__skip",
+          "lineNumber": 7171
+        },
+        {
+          "caller": "stbi__psd_info",
+          "callee": "stbi__get16be",
+          "lineNumber": 7172
+        },
+        {
+          "caller": "stbi__psd_info",
+          "callee": "stbi__rewind",
+          "lineNumber": 7174
+        },
+        {
+          "caller": "stbi__psd_info",
+          "callee": "stbi__get32be",
+          "lineNumber": 7177
+        },
+        {
+          "caller": "stbi__psd_info",
+          "callee": "stbi__get32be",
+          "lineNumber": 7178
+        },
+        {
+          "caller": "stbi__psd_info",
+          "callee": "stbi__get16be",
+          "lineNumber": 7179
+        },
+        {
+          "caller": "stbi__psd_info",
+          "callee": "stbi__rewind",
+          "lineNumber": 7181
+        },
+        {
+          "caller": "stbi__psd_info",
+          "callee": "stbi__get16be",
+          "lineNumber": 7184
+        },
+        {
+          "caller": "stbi__psd_info",
+          "callee": "stbi__rewind",
+          "lineNumber": 7185
+        },
+        {
+          "caller": "stbi__psd_is16",
+          "callee": "stbi__get32be",
+          "lineNumber": 7195
+        },
+        {
+          "caller": "stbi__psd_is16",
+          "callee": "stbi__rewind",
+          "lineNumber": 7196
+        },
+        {
+          "caller": "stbi__psd_is16",
+          "callee": "stbi__get16be",
+          "lineNumber": 7199
+        },
+        {
+          "caller": "stbi__psd_is16",
+          "callee": "stbi__rewind",
+          "lineNumber": 7200
+        },
+        {
+          "caller": "stbi__psd_is16",
+          "callee": "stbi__skip",
+          "lineNumber": 7203
+        },
+        {
+          "caller": "stbi__psd_is16",
+          "callee": "stbi__get16be",
+          "lineNumber": 7204
+        },
+        {
+          "caller": "stbi__psd_is16",
+          "callee": "stbi__rewind",
+          "lineNumber": 7206
+        },
+        {
+          "caller": "stbi__psd_is16",
+          "callee": "stbi__get32be",
+          "lineNumber": 7209
+        },
+        {
+          "caller": "stbi__psd_is16",
+          "callee": "stbi__get32be",
+          "lineNumber": 7210
+        },
+        {
+          "caller": "stbi__psd_is16",
+          "callee": "stbi__get16be",
+          "lineNumber": 7211
+        },
+        {
+          "caller": "stbi__psd_is16",
+          "callee": "stbi__rewind",
+          "lineNumber": 7213
+        },
+        {
+          "caller": "stbi__pic_info",
+          "callee": "stbi__pic_is4",
+          "lineNumber": 7230
+        },
+        {
+          "caller": "stbi__pic_info",
+          "callee": "stbi__rewind",
+          "lineNumber": 7231
+        },
+        {
+          "caller": "stbi__pic_info",
+          "callee": "stbi__skip",
+          "lineNumber": 7235
+        },
+        {
+          "caller": "stbi__pic_info",
+          "callee": "stbi__get16be",
+          "lineNumber": 7237
+        },
+        {
+          "caller": "stbi__pic_info",
+          "callee": "stbi__get16be",
+          "lineNumber": 7238
+        },
+        {
+          "caller": "stbi__pic_info",
+          "callee": "stbi__at_eof",
+          "lineNumber": 7239
+        },
+        {
+          "caller": "stbi__pic_info",
+          "callee": "stbi__rewind",
+          "lineNumber": 7240
+        },
+        {
+          "caller": "stbi__pic_info",
+          "callee": "stbi__rewind",
+          "lineNumber": 7244
+        },
+        {
+          "caller": "stbi__pic_info",
+          "callee": "stbi__skip",
+          "lineNumber": 7248
+        },
+        {
+          "caller": "stbi__pic_info",
+          "callee": "stbi__get8",
+          "lineNumber": 7257
+        },
+        {
+          "caller": "stbi__pic_info",
+          "callee": "stbi__get8",
+          "lineNumber": 7258
+        },
+        {
+          "caller": "stbi__pic_info",
+          "callee": "stbi__get8",
+          "lineNumber": 7259
+        },
+        {
+          "caller": "stbi__pic_info",
+          "callee": "stbi__get8",
+          "lineNumber": 7260
+        },
+        {
+          "caller": "stbi__pic_info",
+          "callee": "stbi__at_eof",
+          "lineNumber": 7263
+        },
+        {
+          "caller": "stbi__pic_info",
+          "callee": "stbi__rewind",
+          "lineNumber": 7264
+        },
+        {
+          "caller": "stbi__pic_info",
+          "callee": "stbi__rewind",
+          "lineNumber": 7268
+        },
+        {
+          "caller": "stbi__pnm_test",
+          "callee": "stbi__get8",
+          "lineNumber": 7296
+        },
+        {
+          "caller": "stbi__pnm_test",
+          "callee": "stbi__get8",
+          "lineNumber": 7297
+        },
+        {
+          "caller": "stbi__pnm_test",
+          "callee": "stbi__rewind",
+          "lineNumber": 7299
+        },
+        {
+          "caller": "stbi__pnm_skip_whitespace",
+          "callee": "stbi__at_eof",
+          "lineNumber": 7342
+        },
+        {
+          "caller": "stbi__pnm_skip_whitespace",
+          "callee": "stbi__pnm_isspace",
+          "lineNumber": 7342
+        },
+        {
+          "caller": "stbi__pnm_skip_whitespace",
+          "callee": "stbi__get8",
+          "lineNumber": 7343
+        },
+        {
+          "caller": "stbi__pnm_skip_whitespace",
+          "callee": "stbi__at_eof",
+          "lineNumber": 7345
+        },
+        {
+          "caller": "stbi__pnm_skip_whitespace",
+          "callee": "stbi__at_eof",
+          "lineNumber": 7348
+        },
+        {
+          "caller": "stbi__pnm_skip_whitespace",
+          "callee": "stbi__get8",
+          "lineNumber": 7349
+        },
+        {
+          "caller": "stbi__pnm_getinteger",
+          "callee": "stbi__at_eof",
+          "lineNumber": 7362
+        },
+        {
+          "caller": "stbi__pnm_getinteger",
+          "callee": "stbi__pnm_isdigit",
+          "lineNumber": 7362
+        },
+        {
+          "caller": "stbi__pnm_getinteger",
+          "callee": "stbi__get8",
+          "lineNumber": 7364
+        },
+        {
+          "caller": "stbi__pnm_info",
+          "callee": "stbi__rewind",
+          "lineNumber": 7379
+        },
+        {
+          "caller": "stbi__pnm_info",
+          "callee": "stbi__get8",
+          "lineNumber": 7382
+        },
+        {
+          "caller": "stbi__pnm_info",
+          "callee": "stbi__get8",
+          "lineNumber": 7383
+        },
+        {
+          "caller": "stbi__pnm_info",
+          "callee": "stbi__rewind",
+          "lineNumber": 7385
+        },
+        {
+          "caller": "stbi__pnm_info",
+          "callee": "stbi__get8",
+          "lineNumber": 7391
+        },
+        {
+          "caller": "stbi__pnm_info",
+          "callee": "stbi__pnm_skip_whitespace",
+          "lineNumber": 7392
+        },
+        {
+          "caller": "stbi__pnm_info",
+          "callee": "stbi__pnm_getinteger",
+          "lineNumber": 7394
+        },
+        {
+          "caller": "stbi__pnm_info",
+          "callee": "stbi__pnm_skip_whitespace",
+          "lineNumber": 7395
+        },
+        {
+          "caller": "stbi__pnm_info",
+          "callee": "stbi__pnm_getinteger",
+          "lineNumber": 7397
+        },
+        {
+          "caller": "stbi__pnm_info",
+          "callee": "stbi__pnm_skip_whitespace",
+          "lineNumber": 7398
+        },
+        {
+          "caller": "stbi__pnm_info",
+          "callee": "stbi__pnm_getinteger",
+          "lineNumber": 7400
+        },
+        {
+          "caller": "stbi__pnm_info",
+          "callee": "stbi__err",
+          "lineNumber": 7403
+        },
+        {
+          "caller": "stbi__info_main",
+          "callee": "stbi__jpeg_info",
+          "lineNumber": 7412
+        },
+        {
+          "caller": "stbi__info_main",
+          "callee": "stbi__png_info",
+          "lineNumber": 7416
+        },
+        {
+          "caller": "stbi__info_main",
+          "callee": "stbi__gif_info",
+          "lineNumber": 7420
+        },
+        {
+          "caller": "stbi__info_main",
+          "callee": "stbi__bmp_info",
+          "lineNumber": 7424
+        },
+        {
+          "caller": "stbi__info_main",
+          "callee": "stbi__psd_info",
+          "lineNumber": 7428
+        },
+        {
+          "caller": "stbi__info_main",
+          "callee": "stbi__pic_info",
+          "lineNumber": 7432
+        },
+        {
+          "caller": "stbi__info_main",
+          "callee": "stbi__pnm_info",
+          "lineNumber": 7436
+        },
+        {
+          "caller": "stbi__info_main",
+          "callee": "stbi__hdr_info",
+          "lineNumber": 7440
+        },
+        {
+          "caller": "stbi__info_main",
+          "callee": "stbi__tga_info",
+          "lineNumber": 7445
+        },
+        {
+          "caller": "stbi__info_main",
+          "callee": "stbi__err",
+          "lineNumber": 7448
+        },
+        {
+          "caller": "stbi__is_16_main",
+          "callee": "stbi__png_is16",
+          "lineNumber": 7454
+        },
+        {
+          "caller": "stbi__is_16_main",
+          "callee": "stbi__psd_is16",
+          "lineNumber": 7458
+        },
+        {
+          "caller": "stbi_info",
+          "callee": "stbi__fopen",
+          "lineNumber": 7467
+        },
+        {
+          "caller": "stbi_info",
+          "callee": "stbi__err",
+          "lineNumber": 7469
+        },
+        {
+          "caller": "stbi_info",
+          "callee": "stbi_info_from_file",
+          "lineNumber": 7470
+        },
+        {
+          "caller": "stbi_info",
+          "callee": "fclose",
+          "lineNumber": 7471
+        },
+        {
+          "caller": "stbi_info_from_file",
+          "callee": "ftell",
+          "lineNumber": 7479
+        },
+        {
+          "caller": "stbi_info_from_file",
+          "callee": "stbi__start_file",
+          "lineNumber": 7480
+        },
+        {
+          "caller": "stbi_info_from_file",
+          "callee": "stbi__info_main",
+          "lineNumber": 7481
+        },
+        {
+          "caller": "stbi_info_from_file",
+          "callee": "fseek",
+          "lineNumber": 7482
+        },
+        {
+          "caller": "stbi_is_16_bit",
+          "callee": "stbi__fopen",
+          "lineNumber": 7488
+        },
+        {
+          "caller": "stbi_is_16_bit",
+          "callee": "stbi__err",
+          "lineNumber": 7490
+        },
+        {
+          "caller": "stbi_is_16_bit",
+          "callee": "stbi_is_16_bit_from_file",
+          "lineNumber": 7491
+        },
+        {
+          "caller": "stbi_is_16_bit",
+          "callee": "fclose",
+          "lineNumber": 7492
+        },
+        {
+          "caller": "stbi_is_16_bit_from_file",
+          "callee": "ftell",
+          "lineNumber": 7500
+        },
+        {
+          "caller": "stbi_is_16_bit_from_file",
+          "callee": "stbi__start_file",
+          "lineNumber": 7501
+        },
+        {
+          "caller": "stbi_is_16_bit_from_file",
+          "callee": "stbi__is_16_main",
+          "lineNumber": 7502
+        },
+        {
+          "caller": "stbi_is_16_bit_from_file",
+          "callee": "fseek",
+          "lineNumber": 7503
+        },
+        {
+          "caller": "stbi_info_from_memory",
+          "callee": "stbi__start_mem",
+          "lineNumber": 7511
+        },
+        {
+          "caller": "stbi_info_from_memory",
+          "callee": "stbi__info_main",
+          "lineNumber": 7512
+        },
+        {
+          "caller": "stbi_info_from_callbacks",
+          "callee": "stbi__start_callbacks",
+          "lineNumber": 7518
+        },
+        {
+          "caller": "stbi_info_from_callbacks",
+          "callee": "stbi__info_main",
+          "lineNumber": 7519
+        },
+        {
+          "caller": "stbi_is_16_bit_from_memory",
+          "callee": "stbi__start_mem",
+          "lineNumber": 7525
+        },
+        {
+          "caller": "stbi_is_16_bit_from_memory",
+          "callee": "stbi__is_16_main",
+          "lineNumber": 7526
+        },
+        {
+          "caller": "stbi_is_16_bit_from_callbacks",
+          "callee": "stbi__start_callbacks",
+          "lineNumber": 7532
+        },
+        {
+          "caller": "stbi_is_16_bit_from_callbacks",
+          "callee": "stbi__is_16_main",
+          "lineNumber": 7533
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "13-数据重构/global/base.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 36,
+      "nonEmptyLines": 30,
+      "functions": [
+        {
+          "name": "RGBA",
+          "startLine": 22,
+          "endLine": 32,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "RGBA",
+          "startLine": 16,
+          "endLine": 33,
+          "methods": [
+            "RGBA"
+          ],
+          "properties": [
+            "mR",
+            "mG",
+            "mB",
+            "mA"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "RGBA",
+          "line": 22,
+          "isDefault": false
+        },
+        {
+          "name": "RGBA",
+          "line": 16,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 2,
+        "functionCount": 1,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "13-数据重构/gpu/bufferObject.cpp",
+      "language": "cpp",
+      "fileCategory": "code",
+      "totalLines": 28,
+      "nonEmptyLines": 22,
+      "functions": [
+        {
+          "name": "BufferObject",
+          "startLine": 4,
+          "endLine": 4,
+          "params": []
+        },
+        {
+          "name": "~BufferObject",
+          "startLine": 6,
+          "endLine": 10,
+          "params": []
+        },
+        {
+          "name": "setBufferData",
+          "startLine": 12,
+          "endLine": 24,
+          "params": [
+            "dataSize",
+            "data"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "BufferObject",
+          "line": 4,
+          "isDefault": false
+        },
+        {
+          "name": "~BufferObject",
+          "line": 6,
+          "isDefault": false
+        },
+        {
+          "name": "setBufferData",
+          "line": 12,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "setBufferData",
+          "callee": "memcpy",
+          "lineNumber": 23
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 3,
+        "functionCount": 3,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "13-数据重构/gpu/bufferObject.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 17,
+      "nonEmptyLines": 14,
+      "functions": [
+        {
+          "name": "BufferObject",
+          "startLine": 8,
+          "endLine": 8,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "BufferObject",
+          "startLine": 4,
+          "endLine": 17,
+          "methods": [
+            "BufferObject",
+            "setBufferData"
+          ],
+          "properties": [
+            "getBuffer",
+            "mBufferSize",
+            "mBuffer"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "BufferObject",
+          "line": 8,
+          "isDefault": false
+        },
+        {
+          "name": "setBufferData",
+          "line": 11,
+          "isDefault": false
+        },
+        {
+          "name": "BufferObject",
+          "line": 4,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 3,
+        "functionCount": 1,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "13-数据重构/gpu/dataStructures.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 25,
+      "nonEmptyLines": 21,
+      "classes": [
+        {
+          "name": "BindingDescription",
+          "startLine": 8,
+          "endLine": 13,
+          "methods": [],
+          "properties": [
+            "mVboId",
+            "mItemSize",
+            "mStride",
+            "mOffset"
+          ]
+        },
+        {
+          "name": "VsOutput",
+          "startLine": 15,
+          "endLine": 19,
+          "methods": [],
+          "properties": [
+            "mPosition",
+            "mColor",
+            "mUV"
+          ]
+        },
+        {
+          "name": "FsOutput",
+          "startLine": 21,
+          "endLine": 25,
+          "methods": [],
+          "properties": [
+            "mPixelPos",
+            "mDepth",
+            "mColor"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "BindingDescription",
+          "line": 8,
+          "isDefault": false
+        },
+        {
+          "name": "VsOutput",
+          "line": 15,
+          "isDefault": false
+        },
+        {
+          "name": "FsOutput",
+          "line": 21,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 3,
+        "functionCount": 0,
+        "classCount": 3
+      }
+    },
+    {
+      "path": "13-数据重构/gpu/frameBuffer.cpp",
+      "language": "cpp",
+      "fileCategory": "code",
+      "totalLines": 23,
+      "nonEmptyLines": 18,
+      "functions": [
+        {
+          "name": "FrameBuffer",
+          "startLine": 3,
+          "endLine": 17,
+          "params": [
+            "width",
+            "height",
+            "buffer"
+          ]
+        },
+        {
+          "name": "~FrameBuffer",
+          "startLine": 19,
+          "endLine": 23,
+          "params": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "FrameBuffer",
+          "line": 3,
+          "isDefault": false
+        },
+        {
+          "name": "~FrameBuffer",
+          "line": 19,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 2,
+        "functionCount": 2,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "13-数据重构/gpu/frameBuffer.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 18,
+      "nonEmptyLines": 16,
+      "functions": [
+        {
+          "name": "FrameBuffer",
+          "startLine": 12,
+          "endLine": 12,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "FrameBuffer",
+          "startLine": 8,
+          "endLine": 18,
+          "methods": [
+            "FrameBuffer"
+          ],
+          "properties": [
+            "mWidth",
+            "mHeight",
+            "mColorBuffer",
+            "mExternBuffer"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "FrameBuffer",
+          "line": 12,
+          "isDefault": false
+        },
+        {
+          "name": "FrameBuffer",
+          "line": 8,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 2,
+        "functionCount": 1,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "13-数据重构/gpu/gpu.cpp",
+      "language": "cpp",
+      "fileCategory": "code",
+      "totalLines": 130,
+      "nonEmptyLines": 106,
+      "functions": [
+        {
+          "name": "GPU",
+          "startLine": 13,
+          "endLine": 13,
+          "params": []
+        },
+        {
+          "name": "~GPU",
+          "startLine": 15,
+          "endLine": 29,
+          "params": []
+        },
+        {
+          "name": "initSurface",
+          "startLine": 31,
+          "endLine": 33,
+          "params": [
+            "width",
+            "height",
+            "buffer"
+          ]
+        },
+        {
+          "name": "clear",
+          "startLine": 35,
+          "endLine": 38,
+          "params": []
+        },
+        {
+          "name": "printVAO",
+          "startLine": 40,
+          "endLine": 45,
+          "params": [
+            "vaoID"
+          ]
+        },
+        {
+          "name": "genBuffer",
+          "startLine": 47,
+          "endLine": 52,
+          "params": []
+        },
+        {
+          "name": "deleteBuffer",
+          "startLine": 54,
+          "endLine": 64,
+          "params": [
+            "bufferID"
+          ]
+        },
+        {
+          "name": "bindBuffer",
+          "startLine": 66,
+          "endLine": 73,
+          "params": [
+            "bufferType",
+            "bufferID"
+          ]
+        },
+        {
+          "name": "bufferData",
+          "startLine": 75,
+          "endLine": 92,
+          "params": [
+            "bufferType",
+            "dataSize",
+            "data"
+          ]
+        },
+        {
+          "name": "genVertexArray",
+          "startLine": 94,
+          "endLine": 99,
+          "params": []
+        },
+        {
+          "name": "deleteVertexArray",
+          "startLine": 101,
+          "endLine": 111,
+          "params": [
+            "vaoID"
+          ]
+        },
+        {
+          "name": "bindVertexArray",
+          "startLine": 113,
+          "endLine": 115,
+          "params": [
+            "vaoID"
+          ]
+        },
+        {
+          "name": "vertexAttributePointer",
+          "startLine": 117,
+          "endLine": 130,
+          "params": [
+            "binding",
+            "itemSize",
+            "stride",
+            "offset"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "GPU",
+          "line": 13,
+          "isDefault": false
+        },
+        {
+          "name": "~GPU",
+          "line": 15,
+          "isDefault": false
+        },
+        {
+          "name": "initSurface",
+          "line": 31,
+          "isDefault": false
+        },
+        {
+          "name": "clear",
+          "line": 35,
+          "isDefault": false
+        },
+        {
+          "name": "printVAO",
+          "line": 40,
+          "isDefault": false
+        },
+        {
+          "name": "genBuffer",
+          "line": 47,
+          "isDefault": false
+        },
+        {
+          "name": "deleteBuffer",
+          "line": 54,
+          "isDefault": false
+        },
+        {
+          "name": "bindBuffer",
+          "line": 66,
+          "isDefault": false
+        },
+        {
+          "name": "bufferData",
+          "line": 75,
+          "isDefault": false
+        },
+        {
+          "name": "genVertexArray",
+          "line": 94,
+          "isDefault": false
+        },
+        {
+          "name": "deleteVertexArray",
+          "line": 101,
+          "isDefault": false
+        },
+        {
+          "name": "bindVertexArray",
+          "line": 113,
+          "isDefault": false
+        },
+        {
+          "name": "vertexAttributePointer",
+          "line": 117,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "~GPU",
+          "callee": "clear",
+          "lineNumber": 23
+        },
+        {
+          "caller": "~GPU",
+          "callee": "clear",
+          "lineNumber": 28
+        },
+        {
+          "caller": "clear",
+          "callee": "std::fill_n",
+          "lineNumber": 37
+        },
+        {
+          "caller": "clear",
+          "callee": "RGBA",
+          "lineNumber": 37
+        },
+        {
+          "caller": "printVAO",
+          "callee": "find",
+          "lineNumber": 41
+        },
+        {
+          "caller": "printVAO",
+          "callee": "end",
+          "lineNumber": 42
+        },
+        {
+          "caller": "printVAO",
+          "callee": "print",
+          "lineNumber": 43
+        },
+        {
+          "caller": "genBuffer",
+          "callee": "insert",
+          "lineNumber": 49
+        },
+        {
+          "caller": "genBuffer",
+          "callee": "std::make_pair",
+          "lineNumber": 49
+        },
+        {
+          "caller": "deleteBuffer",
+          "callee": "find",
+          "lineNumber": 55
+        },
+        {
+          "caller": "deleteBuffer",
+          "callee": "end",
+          "lineNumber": 56
+        },
+        {
+          "caller": "deleteBuffer",
+          "callee": "erase",
+          "lineNumber": 63
+        },
+        {
+          "caller": "bufferData",
+          "callee": "assert",
+          "lineNumber": 82
+        },
+        {
+          "caller": "bufferData",
+          "callee": "find",
+          "lineNumber": 85
+        },
+        {
+          "caller": "bufferData",
+          "callee": "end",
+          "lineNumber": 86
+        },
+        {
+          "caller": "bufferData",
+          "callee": "assert",
+          "lineNumber": 87
+        },
+        {
+          "caller": "bufferData",
+          "callee": "setBufferData",
+          "lineNumber": 91
+        },
+        {
+          "caller": "genVertexArray",
+          "callee": "insert",
+          "lineNumber": 96
+        },
+        {
+          "caller": "genVertexArray",
+          "callee": "std::make_pair",
+          "lineNumber": 96
+        },
+        {
+          "caller": "deleteVertexArray",
+          "callee": "find",
+          "lineNumber": 102
+        },
+        {
+          "caller": "deleteVertexArray",
+          "callee": "end",
+          "lineNumber": 103
+        },
+        {
+          "caller": "deleteVertexArray",
+          "callee": "erase",
+          "lineNumber": 110
+        },
+        {
+          "caller": "vertexAttributePointer",
+          "callee": "find",
+          "lineNumber": 123
+        },
+        {
+          "caller": "vertexAttributePointer",
+          "callee": "end",
+          "lineNumber": 124
+        },
+        {
+          "caller": "vertexAttributePointer",
+          "callee": "assert",
+          "lineNumber": 125
+        },
+        {
+          "caller": "vertexAttributePointer",
+          "callee": "set",
+          "lineNumber": 129
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 13,
+        "functionCount": 13,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "13-数据重构/gpu/gpu.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 80,
+      "nonEmptyLines": 63,
+      "classes": [
+        {
+          "name": "GPU",
+          "startLine": 15,
+          "endLine": 80,
+          "methods": [
+            "initSurface",
+            "clear",
+            "printVAO",
+            "genBuffer",
+            "deleteBuffer",
+            "bindBuffer",
+            "bufferData",
+            "genVertexArray",
+            "deleteVertexArray",
+            "bindVertexArray",
+            "vertexAttributePointer"
+          ],
+          "properties": [
+            "getInstance",
+            "mInstance",
+            "mFrameBuffer",
+            "mCurrentVBO",
+            "mCurrentEBO",
+            "mBufferCounter",
+            "mBufferMap",
+            "mCurrentVAO",
+            "mVaoCounter",
+            "mVaoMap"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "initSurface",
+          "line": 23,
+          "isDefault": false
+        },
+        {
+          "name": "clear",
+          "line": 26,
+          "isDefault": false
+        },
+        {
+          "name": "printVAO",
+          "line": 29,
+          "isDefault": false
+        },
+        {
+          "name": "genBuffer",
+          "line": 34,
+          "isDefault": false
+        },
+        {
+          "name": "deleteBuffer",
+          "line": 36,
+          "isDefault": false
+        },
+        {
+          "name": "bindBuffer",
+          "line": 38,
+          "isDefault": false
+        },
+        {
+          "name": "bufferData",
+          "line": 40,
+          "isDefault": false
+        },
+        {
+          "name": "genVertexArray",
+          "line": 45,
+          "isDefault": false
+        },
+        {
+          "name": "deleteVertexArray",
+          "line": 47,
+          "isDefault": false
+        },
+        {
+          "name": "bindVertexArray",
+          "line": 49,
+          "isDefault": false
+        },
+        {
+          "name": "vertexAttributePointer",
+          "line": 57,
+          "isDefault": false
+        },
+        {
+          "name": "GPU",
+          "line": 15,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 6,
+        "exportCount": 12,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "13-数据重构/gpu/raster.cpp",
+      "language": "cpp",
+      "fileCategory": "code",
+      "totalLines": 161,
+      "nonEmptyLines": 126,
+      "functions": [
+        {
+          "name": "Raster",
+          "startLine": 5,
+          "endLine": 5,
+          "params": []
+        },
+        {
+          "name": "~Raster",
+          "startLine": 7,
+          "endLine": 7,
+          "params": []
+        },
+        {
+          "name": "rasterizeLine",
+          "startLine": 9,
+          "endLine": 86,
+          "params": [
+            "results",
+            "v0",
+            "v1"
+          ]
+        },
+        {
+          "name": "interpolantLine",
+          "startLine": 88,
+          "endLine": 100,
+          "params": [
+            "v0",
+            "v1",
+            "target"
+          ]
+        },
+        {
+          "name": "rasterizeTriangle",
+          "startLine": 102,
+          "endLine": 136,
+          "params": [
+            "results",
+            "v0",
+            "v1",
+            "v2"
+          ]
+        },
+        {
+          "name": "interpolantTriangle",
+          "startLine": 138,
+          "endLine": 161,
+          "params": [
+            "v0",
+            "v1",
+            "v2",
+            "p"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "Raster",
+          "line": 5,
+          "isDefault": false
+        },
+        {
+          "name": "~Raster",
+          "line": 7,
+          "isDefault": false
+        },
+        {
+          "name": "rasterizeLine",
+          "line": 9,
+          "isDefault": false
+        },
+        {
+          "name": "interpolantLine",
+          "line": 88,
+          "isDefault": false
+        },
+        {
+          "name": "rasterizeTriangle",
+          "line": 102,
+          "isDefault": false
+        },
+        {
+          "name": "interpolantTriangle",
+          "line": 138,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "rasterizeLine",
+          "callee": "push_back",
+          "lineNumber": 24
+        },
+        {
+          "caller": "rasterizeLine",
+          "callee": "static_cast<int>",
+          "lineNumber": 35
+        },
+        {
+          "caller": "rasterizeLine",
+          "callee": "static_cast<int>",
+          "lineNumber": 36
+        },
+        {
+          "caller": "rasterizeLine",
+          "callee": "std::swap",
+          "lineNumber": 40
+        },
+        {
+          "caller": "rasterizeLine",
+          "callee": "std::swap",
+          "lineNumber": 41
+        },
+        {
+          "caller": "rasterizeLine",
+          "callee": "std::swap",
+          "lineNumber": 42
+        },
+        {
+          "caller": "rasterizeLine",
+          "callee": "static_cast<int>",
+          "lineNumber": 47
+        },
+        {
+          "caller": "rasterizeLine",
+          "callee": "static_cast<int>",
+          "lineNumber": 48
+        },
+        {
+          "caller": "rasterizeLine",
+          "callee": "std::swap",
+          "lineNumber": 70
+        },
+        {
+          "caller": "rasterizeLine",
+          "callee": "interpolantLine",
+          "lineNumber": 81
+        },
+        {
+          "caller": "rasterizeLine",
+          "callee": "push_back",
+          "lineNumber": 83
+        },
+        {
+          "caller": "interpolantLine",
+          "callee": "math::lerp",
+          "lineNumber": 98
+        },
+        {
+          "caller": "interpolantLine",
+          "callee": "math::lerp",
+          "lineNumber": 99
+        },
+        {
+          "caller": "rasterizeTriangle",
+          "callee": "static_cast<int>",
+          "lineNumber": 107
+        },
+        {
+          "caller": "rasterizeTriangle",
+          "callee": "std::max",
+          "lineNumber": 107
+        },
+        {
+          "caller": "rasterizeTriangle",
+          "callee": "std::max",
+          "lineNumber": 107
+        },
+        {
+          "caller": "rasterizeTriangle",
+          "callee": "static_cast<int>",
+          "lineNumber": 108
+        },
+        {
+          "caller": "rasterizeTriangle",
+          "callee": "std::min",
+          "lineNumber": 108
+        },
+        {
+          "caller": "rasterizeTriangle",
+          "callee": "std::min",
+          "lineNumber": 108
+        },
+        {
+          "caller": "rasterizeTriangle",
+          "callee": "static_cast<int>",
+          "lineNumber": 109
+        },
+        {
+          "caller": "rasterizeTriangle",
+          "callee": "std::max",
+          "lineNumber": 109
+        },
+        {
+          "caller": "rasterizeTriangle",
+          "callee": "std::max",
+          "lineNumber": 109
+        },
+        {
+          "caller": "rasterizeTriangle",
+          "callee": "static_cast<int>",
+          "lineNumber": 110
+        },
+        {
+          "caller": "rasterizeTriangle",
+          "callee": "std::min",
+          "lineNumber": 110
+        },
+        {
+          "caller": "rasterizeTriangle",
+          "callee": "std::min",
+          "lineNumber": 110
+        },
+        {
+          "caller": "rasterizeTriangle",
+          "callee": "math::vec2f",
+          "lineNumber": 116
+        },
+        {
+          "caller": "rasterizeTriangle",
+          "callee": "math::vec2f",
+          "lineNumber": 117
+        },
+        {
+          "caller": "rasterizeTriangle",
+          "callee": "math::vec2f",
+          "lineNumber": 118
+        },
+        {
+          "caller": "rasterizeTriangle",
+          "callee": "math::cross",
+          "lineNumber": 120
+        },
+        {
+          "caller": "rasterizeTriangle",
+          "callee": "math::cross",
+          "lineNumber": 121
+        },
+        {
+          "caller": "rasterizeTriangle",
+          "callee": "math::cross",
+          "lineNumber": 122
+        },
+        {
+          "caller": "rasterizeTriangle",
+          "callee": "interpolantTriangle",
+          "lineNumber": 130
+        },
+        {
+          "caller": "rasterizeTriangle",
+          "callee": "push_back",
+          "lineNumber": 132
+        },
+        {
+          "caller": "interpolantTriangle",
+          "callee": "math::vec2f",
+          "lineNumber": 139
+        },
+        {
+          "caller": "interpolantTriangle",
+          "callee": "math::vec2f",
+          "lineNumber": 140
+        },
+        {
+          "caller": "interpolantTriangle",
+          "callee": "std::abs",
+          "lineNumber": 141
+        },
+        {
+          "caller": "interpolantTriangle",
+          "callee": "math::cross",
+          "lineNumber": 141
+        },
+        {
+          "caller": "interpolantTriangle",
+          "callee": "math::vec2f",
+          "lineNumber": 143
+        },
+        {
+          "caller": "interpolantTriangle",
+          "callee": "math::vec2f",
+          "lineNumber": 144
+        },
+        {
+          "caller": "interpolantTriangle",
+          "callee": "math::vec2f",
+          "lineNumber": 145
+        },
+        {
+          "caller": "interpolantTriangle",
+          "callee": "std::abs",
+          "lineNumber": 148
+        },
+        {
+          "caller": "interpolantTriangle",
+          "callee": "math::cross",
+          "lineNumber": 148
+        },
+        {
+          "caller": "interpolantTriangle",
+          "callee": "std::abs",
+          "lineNumber": 149
+        },
+        {
+          "caller": "interpolantTriangle",
+          "callee": "math::cross",
+          "lineNumber": 149
+        },
+        {
+          "caller": "interpolantTriangle",
+          "callee": "std::abs",
+          "lineNumber": 150
+        },
+        {
+          "caller": "interpolantTriangle",
+          "callee": "math::cross",
+          "lineNumber": 150
+        },
+        {
+          "caller": "interpolantTriangle",
+          "callee": "math::lerp",
+          "lineNumber": 157
+        },
+        {
+          "caller": "interpolantTriangle",
+          "callee": "math::lerp",
+          "lineNumber": 160
+        }
+      ],
+      "metrics": {
+        "importCount": 3,
+        "exportCount": 6,
+        "functionCount": 6,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "13-数据重构/gpu/raster.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 31,
+      "nonEmptyLines": 25,
+      "classes": [
+        {
+          "name": "Raster",
+          "startLine": 9,
+          "endLine": 31,
+          "methods": [
+            "rasterizeLine",
+            "interpolantLine",
+            "rasterizeTriangle",
+            "interpolantTriangle"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "rasterizeLine",
+          "line": 14,
+          "isDefault": false
+        },
+        {
+          "name": "interpolantLine",
+          "line": 20,
+          "isDefault": false
+        },
+        {
+          "name": "rasterizeTriangle",
+          "line": 22,
+          "isDefault": false
+        },
+        {
+          "name": "interpolantTriangle",
+          "line": 29,
+          "isDefault": false
+        },
+        {
+          "name": "Raster",
+          "line": 9,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 5,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "13-数据重构/gpu/vao.cpp",
+      "language": "cpp",
+      "fileCategory": "code",
+      "totalLines": 32,
+      "nonEmptyLines": 27,
+      "functions": [
+        {
+          "name": "VertexArrayObject",
+          "startLine": 3,
+          "endLine": 3,
+          "params": []
+        },
+        {
+          "name": "~VertexArrayObject",
+          "startLine": 4,
+          "endLine": 4,
+          "params": []
+        },
+        {
+          "name": "set",
+          "startLine": 6,
+          "endLine": 17,
+          "params": [
+            "binding",
+            "vboId",
+            "itemSize",
+            "stride",
+            "offset"
+          ]
+        },
+        {
+          "name": "getBindingMap",
+          "startLine": 19,
+          "endLine": 21,
+          "params": []
+        },
+        {
+          "name": "print",
+          "startLine": 23,
+          "endLine": 32,
+          "params": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "VertexArrayObject",
+          "line": 3,
+          "isDefault": false
+        },
+        {
+          "name": "~VertexArrayObject",
+          "line": 4,
+          "isDefault": false
+        },
+        {
+          "name": "set",
+          "line": 6,
+          "isDefault": false
+        },
+        {
+          "name": "getBindingMap",
+          "line": 19,
+          "isDefault": false
+        },
+        {
+          "name": "print",
+          "line": 23,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "set",
+          "callee": "find",
+          "lineNumber": 7
+        },
+        {
+          "caller": "set",
+          "callee": "end",
+          "lineNumber": 8
+        },
+        {
+          "caller": "set",
+          "callee": "insert",
+          "lineNumber": 9
+        },
+        {
+          "caller": "set",
+          "callee": "std::make_pair",
+          "lineNumber": 9
+        },
+        {
+          "caller": "set",
+          "callee": "BindingDescription",
+          "lineNumber": 9
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 5,
+        "functionCount": 5,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "13-数据重构/gpu/vao.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 20,
+      "nonEmptyLines": 14,
+      "classes": [
+        {
+          "name": "VertexArrayObject",
+          "startLine": 5,
+          "endLine": 20,
+          "methods": [
+            "set",
+            "getBindingMap",
+            "print"
+          ],
+          "properties": [
+            "mBindingMap"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "set",
+          "line": 11,
+          "isDefault": false
+        },
+        {
+          "name": "getBindingMap",
+          "line": 13,
+          "isDefault": false
+        },
+        {
+          "name": "print",
+          "line": 15,
+          "isDefault": false
+        },
+        {
+          "name": "VertexArrayObject",
+          "line": 5,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 4,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "13-数据重构/main.cpp",
+      "language": "cpp",
+      "fileCategory": "code",
+      "totalLines": 137,
+      "nonEmptyLines": 108,
+      "functions": [
+        {
+          "name": "render",
+          "startLine": 11,
+          "endLine": 13,
+          "params": []
+        },
+        {
+          "name": "prepare",
+          "startLine": 23,
+          "endLine": 106,
+          "params": []
+        },
+        {
+          "name": "main",
+          "startLine": 108,
+          "endLine": 137,
+          "params": [
+            "argc",
+            "argv"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "render",
+          "line": 11,
+          "isDefault": false
+        },
+        {
+          "name": "prepare",
+          "line": 23,
+          "isDefault": false
+        },
+        {
+          "name": "main",
+          "line": 108,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "render",
+          "callee": "clear",
+          "lineNumber": 12
+        },
+        {
+          "caller": "prepare",
+          "callee": "genBuffer",
+          "lineNumber": 54
+        },
+        {
+          "caller": "prepare",
+          "callee": "bindBuffer",
+          "lineNumber": 56
+        },
+        {
+          "caller": "prepare",
+          "callee": "bufferData",
+          "lineNumber": 58
+        },
+        {
+          "caller": "prepare",
+          "callee": "bindBuffer",
+          "lineNumber": 60
+        },
+        {
+          "caller": "prepare",
+          "callee": "genVertexArray",
+          "lineNumber": 68
+        },
+        {
+          "caller": "prepare",
+          "callee": "bindVertexArray",
+          "lineNumber": 70
+        },
+        {
+          "caller": "prepare",
+          "callee": "genBuffer",
+          "lineNumber": 78
+        },
+        {
+          "caller": "prepare",
+          "callee": "bindBuffer",
+          "lineNumber": 79
+        },
+        {
+          "caller": "prepare",
+          "callee": "bufferData",
+          "lineNumber": 80
+        },
+        {
+          "caller": "prepare",
+          "callee": "vertexAttributePointer",
+          "lineNumber": 82
+        },
+        {
+          "caller": "prepare",
+          "callee": "genBuffer",
+          "lineNumber": 85
+        },
+        {
+          "caller": "prepare",
+          "callee": "bindBuffer",
+          "lineNumber": 86
+        },
+        {
+          "caller": "prepare",
+          "callee": "bufferData",
+          "lineNumber": 87
+        },
+        {
+          "caller": "prepare",
+          "callee": "vertexAttributePointer",
+          "lineNumber": 89
+        },
+        {
+          "caller": "prepare",
+          "callee": "genBuffer",
+          "lineNumber": 92
+        },
+        {
+          "caller": "prepare",
+          "callee": "bindBuffer",
+          "lineNumber": 93
+        },
+        {
+          "caller": "prepare",
+          "callee": "bufferData",
+          "lineNumber": 94
+        },
+        {
+          "caller": "prepare",
+          "callee": "vertexAttributePointer",
+          "lineNumber": 96
+        },
+        {
+          "caller": "prepare",
+          "callee": "bindBuffer",
+          "lineNumber": 99
+        },
+        {
+          "caller": "prepare",
+          "callee": "bindVertexArray",
+          "lineNumber": 100
+        },
+        {
+          "caller": "prepare",
+          "callee": "printVAO",
+          "lineNumber": 105
+        },
+        {
+          "caller": "main",
+          "callee": "AppWindow::create",
+          "lineNumber": 109
+        },
+        {
+          "caller": "main",
+          "callee": "init",
+          "lineNumber": 111
+        },
+        {
+          "caller": "main",
+          "callee": "initSurface",
+          "lineNumber": 115
+        },
+        {
+          "caller": "main",
+          "callee": "getWidth",
+          "lineNumber": 115
+        },
+        {
+          "caller": "main",
+          "callee": "getHeight",
+          "lineNumber": 115
+        },
+        {
+          "caller": "main",
+          "callee": "getCanvas",
+          "lineNumber": 115
+        },
+        {
+          "caller": "main",
+          "callee": "prepare",
+          "lineNumber": 118
+        },
+        {
+          "caller": "main",
+          "callee": "render",
+          "lineNumber": 120
+        },
+        {
+          "caller": "main",
+          "callee": "reinterpret_cast<slint::Rgba8Pixel*>",
+          "lineNumber": 123
+        },
+        {
+          "caller": "main",
+          "callee": "getCanvas",
+          "lineNumber": 123
+        },
+        {
+          "caller": "main",
+          "callee": "set_framebuffer",
+          "lineNumber": 124
+        },
+        {
+          "caller": "main",
+          "callee": "slint::Image",
+          "lineNumber": 124
+        },
+        {
+          "caller": "main",
+          "callee": "start",
+          "lineNumber": 127
+        },
+        {
+          "caller": "main",
+          "callee": "std::chrono::milliseconds",
+          "lineNumber": 127
+        },
+        {
+          "caller": "main",
+          "callee": "render",
+          "lineNumber": 128
+        },
+        {
+          "caller": "main",
+          "callee": "reinterpret_cast<slint::Rgba8Pixel*>",
+          "lineNumber": 131
+        },
+        {
+          "caller": "main",
+          "callee": "getCanvas",
+          "lineNumber": 131
+        },
+        {
+          "caller": "main",
+          "callee": "set_framebuffer",
+          "lineNumber": 132
+        },
+        {
+          "caller": "main",
+          "callee": "slint::Image",
+          "lineNumber": 132
+        },
+        {
+          "caller": "main",
+          "callee": "run",
+          "lineNumber": 135
+        }
+      ],
+      "metrics": {
+        "importCount": 3,
+        "exportCount": 3,
+        "functionCount": 3,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "13-数据重构/math/math.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 5,
+      "nonEmptyLines": 4,
+      "metrics": {
+        "importCount": 3,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "13-数据重构/math/mathFunctions.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 527,
+      "nonEmptyLines": 420,
+      "functions": [
+        {
+          "name": "lerp",
+          "startLine": 11,
+          "endLine": 13,
+          "params": [
+            "v1",
+            "v2",
+            "weight"
+          ]
+        },
+        {
+          "name": "lerp",
+          "startLine": 15,
+          "endLine": 17,
+          "params": [
+            "v1",
+            "v2",
+            "weight"
+          ]
+        },
+        {
+          "name": "lerp",
+          "startLine": 19,
+          "endLine": 21,
+          "params": [
+            "v1",
+            "v2",
+            "weight"
+          ]
+        },
+        {
+          "name": "lerp",
+          "startLine": 23,
+          "endLine": 25,
+          "params": [
+            "v1",
+            "v2",
+            "weight"
+          ]
+        },
+        {
+          "name": "lerp",
+          "startLine": 27,
+          "endLine": 35,
+          "params": [
+            "v1",
+            "v2",
+            "weight"
+          ]
+        },
+        {
+          "name": "lerp",
+          "startLine": 38,
+          "endLine": 40,
+          "params": [
+            "v1",
+            "v2",
+            "v3",
+            "weight1",
+            "weight2",
+            "weight3"
+          ]
+        },
+        {
+          "name": "lerp",
+          "startLine": 42,
+          "endLine": 44,
+          "params": [
+            "v1",
+            "v2",
+            "v3",
+            "weight1",
+            "weight2",
+            "weight3"
+          ]
+        },
+        {
+          "name": "lerp",
+          "startLine": 46,
+          "endLine": 48,
+          "params": [
+            "v1",
+            "v2",
+            "v3",
+            "weight1",
+            "weight2",
+            "weight3"
+          ]
+        },
+        {
+          "name": "lerp",
+          "startLine": 50,
+          "endLine": 52,
+          "params": [
+            "v1",
+            "v2",
+            "v3",
+            "weight1",
+            "weight2",
+            "weight3"
+          ]
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "lerp",
+          "callee": "static_cast<byte>",
+          "lineNumber": 29
+        },
+        {
+          "caller": "lerp",
+          "callee": "static_cast<float>",
+          "lineNumber": 29
+        },
+        {
+          "caller": "lerp",
+          "callee": "static_cast<float>",
+          "lineNumber": 29
+        },
+        {
+          "caller": "lerp",
+          "callee": "static_cast<byte>",
+          "lineNumber": 30
+        },
+        {
+          "caller": "lerp",
+          "callee": "static_cast<float>",
+          "lineNumber": 30
+        },
+        {
+          "caller": "lerp",
+          "callee": "static_cast<float>",
+          "lineNumber": 30
+        },
+        {
+          "caller": "lerp",
+          "callee": "static_cast<byte>",
+          "lineNumber": 31
+        },
+        {
+          "caller": "lerp",
+          "callee": "static_cast<float>",
+          "lineNumber": 31
+        },
+        {
+          "caller": "lerp",
+          "callee": "static_cast<float>",
+          "lineNumber": 31
+        },
+        {
+          "caller": "lerp",
+          "callee": "static_cast<byte>",
+          "lineNumber": 32
+        },
+        {
+          "caller": "lerp",
+          "callee": "static_cast<float>",
+          "lineNumber": 32
+        },
+        {
+          "caller": "lerp",
+          "callee": "static_cast<float>",
+          "lineNumber": 32
+        },
+        {
+          "caller": "operator *",
+          "callee": "Vector2<T>",
+          "lineNumber": 79
+        },
+        {
+          "caller": "operator *",
+          "callee": "Vector3<T>",
+          "lineNumber": 84
+        },
+        {
+          "caller": "operator *",
+          "callee": "Vector4<T>",
+          "lineNumber": 89
+        },
+        {
+          "caller": "abs",
+          "callee": "Vector2<T>",
+          "lineNumber": 97
+        },
+        {
+          "caller": "abs",
+          "callee": "std::abs",
+          "lineNumber": 97
+        },
+        {
+          "caller": "abs",
+          "callee": "std::abs",
+          "lineNumber": 97
+        },
+        {
+          "caller": "abs",
+          "callee": "Vector3<T>",
+          "lineNumber": 102
+        },
+        {
+          "caller": "abs",
+          "callee": "std::abs",
+          "lineNumber": 102
+        },
+        {
+          "caller": "abs",
+          "callee": "std::abs",
+          "lineNumber": 102
+        },
+        {
+          "caller": "abs",
+          "callee": "std::abs",
+          "lineNumber": 102
+        },
+        {
+          "caller": "abs",
+          "callee": "Vector4<T>",
+          "lineNumber": 107
+        },
+        {
+          "caller": "abs",
+          "callee": "std::abs",
+          "lineNumber": 107
+        },
+        {
+          "caller": "abs",
+          "callee": "std::abs",
+          "lineNumber": 107
+        },
+        {
+          "caller": "abs",
+          "callee": "std::abs",
+          "lineNumber": 107
+        },
+        {
+          "caller": "abs",
+          "callee": "std::abs",
+          "lineNumber": 107
+        },
+        {
+          "caller": "cross",
+          "callee": "Vector3<T>",
+          "lineNumber": 141
+        },
+        {
+          "caller": "length",
+          "callee": "std::sqrt",
+          "lineNumber": 171
+        },
+        {
+          "caller": "length",
+          "callee": "lengthSquared",
+          "lineNumber": 171
+        },
+        {
+          "caller": "length",
+          "callee": "std::sqrt",
+          "lineNumber": 176
+        },
+        {
+          "caller": "length",
+          "callee": "lengthSquared",
+          "lineNumber": 176
+        },
+        {
+          "caller": "length",
+          "callee": "std::sqrt",
+          "lineNumber": 181
+        },
+        {
+          "caller": "length",
+          "callee": "lengthSquared",
+          "lineNumber": 181
+        },
+        {
+          "caller": "normalize",
+          "callee": "length",
+          "lineNumber": 189
+        },
+        {
+          "caller": "normalize",
+          "callee": "length",
+          "lineNumber": 194
+        },
+        {
+          "caller": "normalize",
+          "callee": "length",
+          "lineNumber": 199
+        },
+        {
+          "caller": "operator *",
+          "callee": "getColum",
+          "lineNumber": 244
+        },
+        {
+          "caller": "operator *",
+          "callee": "getColum",
+          "lineNumber": 245
+        },
+        {
+          "caller": "operator *",
+          "callee": "getColum",
+          "lineNumber": 246
+        },
+        {
+          "caller": "operator *",
+          "callee": "getColum",
+          "lineNumber": 248
+        },
+        {
+          "caller": "operator *",
+          "callee": "getColum",
+          "lineNumber": 249
+        },
+        {
+          "caller": "operator *",
+          "callee": "getColum",
+          "lineNumber": 250
+        },
+        {
+          "caller": "operator *",
+          "callee": "setColum",
+          "lineNumber": 259
+        },
+        {
+          "caller": "operator *",
+          "callee": "setColum",
+          "lineNumber": 260
+        },
+        {
+          "caller": "operator *",
+          "callee": "setColum",
+          "lineNumber": 261
+        },
+        {
+          "caller": "operator *",
+          "callee": "getColum",
+          "lineNumber": 268
+        },
+        {
+          "caller": "operator *",
+          "callee": "getColum",
+          "lineNumber": 269
+        },
+        {
+          "caller": "operator *",
+          "callee": "getColum",
+          "lineNumber": 270
+        },
+        {
+          "caller": "operator *",
+          "callee": "getColum",
+          "lineNumber": 271
+        },
+        {
+          "caller": "operator *",
+          "callee": "getColum",
+          "lineNumber": 273
+        },
+        {
+          "caller": "operator *",
+          "callee": "getColum",
+          "lineNumber": 274
+        },
+        {
+          "caller": "operator *",
+          "callee": "getColum",
+          "lineNumber": 275
+        },
+        {
+          "caller": "operator *",
+          "callee": "getColum",
+          "lineNumber": 276
+        },
+        {
+          "caller": "operator *",
+          "callee": "setColum",
+          "lineNumber": 286
+        },
+        {
+          "caller": "operator *",
+          "callee": "setColum",
+          "lineNumber": 287
+        },
+        {
+          "caller": "operator *",
+          "callee": "setColum",
+          "lineNumber": 288
+        },
+        {
+          "caller": "operator *",
+          "callee": "setColum",
+          "lineNumber": 289
+        },
+        {
+          "caller": "inverse",
+          "callee": "static_cast<T>",
+          "lineNumber": 302
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 305
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 305
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 305
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 305
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 307
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 307
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 307
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 307
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 308
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 308
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 308
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 308
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 310
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 310
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 310
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 310
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 311
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 311
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 311
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 311
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 313
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 313
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 313
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 313
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 314
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 314
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 314
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 314
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 315
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 315
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 315
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 315
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 316
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 316
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 316
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 316
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 318
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 318
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 318
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 318
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 319
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 319
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 319
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 319
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 320
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 320
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 320
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 320
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 322
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 322
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 322
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 322
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 323
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 323
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 323
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 323
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 324
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 324
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 324
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 324
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 325
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 325
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 325
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 325
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 326
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 326
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 326
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 326
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 327
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 327
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 327
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 327
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 338
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 338
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 338
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 339
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 339
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 339
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 340
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 340
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 340
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 341
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 341
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 341
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 343
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 343
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 343
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 344
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 344
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 344
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 345
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 345
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 345
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 346
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 346
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 346
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 348
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 348
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 348
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 349
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 349
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 349
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 350
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 350
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 350
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 351
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 351
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 351
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 353
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 353
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 353
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 354
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 354
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 354
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 355
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 355
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 355
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 356
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 356
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 356
+        },
+        {
+          "caller": "inverse",
+          "callee": "setColum",
+          "lineNumber": 358
+        },
+        {
+          "caller": "inverse",
+          "callee": "setColum",
+          "lineNumber": 359
+        },
+        {
+          "caller": "inverse",
+          "callee": "setColum",
+          "lineNumber": 360
+        },
+        {
+          "caller": "inverse",
+          "callee": "setColum",
+          "lineNumber": 361
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 364
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 364
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 364
+        },
+        {
+          "caller": "inverse",
+          "callee": "get",
+          "lineNumber": 364
+        },
+        {
+          "caller": "inverse",
+          "callee": "getColum",
+          "lineNumber": 365
+        },
+        {
+          "caller": "inverse",
+          "callee": "dot",
+          "lineNumber": 366
+        },
+        {
+          "caller": "inverse",
+          "callee": "assert",
+          "lineNumber": 368
+        },
+        {
+          "caller": "inverse",
+          "callee": "static_cast<T>",
+          "lineNumber": 370
+        },
+        {
+          "caller": "scale",
+          "callee": "getColum",
+          "lineNumber": 386
+        },
+        {
+          "caller": "scale",
+          "callee": "getColum",
+          "lineNumber": 387
+        },
+        {
+          "caller": "scale",
+          "callee": "getColum",
+          "lineNumber": 388
+        },
+        {
+          "caller": "scale",
+          "callee": "getColum",
+          "lineNumber": 389
+        },
+        {
+          "caller": "scale",
+          "callee": "setColum",
+          "lineNumber": 395
+        },
+        {
+          "caller": "scale",
+          "callee": "setColum",
+          "lineNumber": 396
+        },
+        {
+          "caller": "scale",
+          "callee": "setColum",
+          "lineNumber": 397
+        },
+        {
+          "caller": "scale",
+          "callee": "setColum",
+          "lineNumber": 398
+        },
+        {
+          "caller": "translate",
+          "callee": "getColum",
+          "lineNumber": 406
+        },
+        {
+          "caller": "translate",
+          "callee": "getColum",
+          "lineNumber": 407
+        },
+        {
+          "caller": "translate",
+          "callee": "getColum",
+          "lineNumber": 408
+        },
+        {
+          "caller": "translate",
+          "callee": "getColum",
+          "lineNumber": 409
+        },
+        {
+          "caller": "translate",
+          "callee": "setColum",
+          "lineNumber": 412
+        },
+        {
+          "caller": "translate",
+          "callee": "translate",
+          "lineNumber": 419
+        },
+        {
+          "caller": "rotate",
+          "callee": "std::cos",
+          "lineNumber": 429
+        },
+        {
+          "caller": "rotate",
+          "callee": "std::sin",
+          "lineNumber": 430
+        },
+        {
+          "caller": "rotate",
+          "callee": "normalize",
+          "lineNumber": 432
+        },
+        {
+          "caller": "rotate",
+          "callee": "T",
+          "lineNumber": 433
+        },
+        {
+          "caller": "rotate",
+          "callee": "set",
+          "lineNumber": 436
+        },
+        {
+          "caller": "rotate",
+          "callee": "set",
+          "lineNumber": 437
+        },
+        {
+          "caller": "rotate",
+          "callee": "set",
+          "lineNumber": 438
+        },
+        {
+          "caller": "rotate",
+          "callee": "set",
+          "lineNumber": 440
+        },
+        {
+          "caller": "rotate",
+          "callee": "set",
+          "lineNumber": 441
+        },
+        {
+          "caller": "rotate",
+          "callee": "set",
+          "lineNumber": 442
+        },
+        {
+          "caller": "rotate",
+          "callee": "set",
+          "lineNumber": 444
+        },
+        {
+          "caller": "rotate",
+          "callee": "set",
+          "lineNumber": 445
+        },
+        {
+          "caller": "rotate",
+          "callee": "set",
+          "lineNumber": 446
+        },
+        {
+          "caller": "rotate",
+          "callee": "getColum",
+          "lineNumber": 449
+        },
+        {
+          "caller": "rotate",
+          "callee": "getColum",
+          "lineNumber": 450
+        },
+        {
+          "caller": "rotate",
+          "callee": "getColum",
+          "lineNumber": 451
+        },
+        {
+          "caller": "rotate",
+          "callee": "getColum",
+          "lineNumber": 452
+        },
+        {
+          "caller": "rotate",
+          "callee": "getColum",
+          "lineNumber": 454
+        },
+        {
+          "caller": "rotate",
+          "callee": "getColum",
+          "lineNumber": 455
+        },
+        {
+          "caller": "rotate",
+          "callee": "getColum",
+          "lineNumber": 456
+        },
+        {
+          "caller": "rotate",
+          "callee": "getColum",
+          "lineNumber": 457
+        },
+        {
+          "caller": "rotate",
+          "callee": "setColum",
+          "lineNumber": 466
+        },
+        {
+          "caller": "rotate",
+          "callee": "setColum",
+          "lineNumber": 467
+        },
+        {
+          "caller": "rotate",
+          "callee": "setColum",
+          "lineNumber": 468
+        },
+        {
+          "caller": "rotate",
+          "callee": "setColum",
+          "lineNumber": 469
+        },
+        {
+          "caller": "orthographic",
+          "callee": "static_cast<T>",
+          "lineNumber": 478
+        },
+        {
+          "caller": "orthographic",
+          "callee": "set",
+          "lineNumber": 480
+        },
+        {
+          "caller": "orthographic",
+          "callee": "static_cast<T>",
+          "lineNumber": 480
+        },
+        {
+          "caller": "orthographic",
+          "callee": "set",
+          "lineNumber": 481
+        },
+        {
+          "caller": "orthographic",
+          "callee": "set",
+          "lineNumber": 482
+        },
+        {
+          "caller": "orthographic",
+          "callee": "static_cast<T>",
+          "lineNumber": 482
+        },
+        {
+          "caller": "orthographic",
+          "callee": "set",
+          "lineNumber": 483
+        },
+        {
+          "caller": "orthographic",
+          "callee": "set",
+          "lineNumber": 484
+        },
+        {
+          "caller": "orthographic",
+          "callee": "static_cast<T>",
+          "lineNumber": 484
+        },
+        {
+          "caller": "orthographic",
+          "callee": "set",
+          "lineNumber": 485
+        },
+        {
+          "caller": "perspective",
+          "callee": "std::tan",
+          "lineNumber": 494
+        },
+        {
+          "caller": "perspective",
+          "callee": "DEG2RAD",
+          "lineNumber": 494
+        },
+        {
+          "caller": "perspective",
+          "callee": "static_cast<T>",
+          "lineNumber": 494
+        },
+        {
+          "caller": "perspective",
+          "callee": "static_cast<T>",
+          "lineNumber": 496
+        },
+        {
+          "caller": "perspective",
+          "callee": "set",
+          "lineNumber": 497
+        },
+        {
+          "caller": "perspective",
+          "callee": "static_cast<T>",
+          "lineNumber": 497
+        },
+        {
+          "caller": "perspective",
+          "callee": "set",
+          "lineNumber": 498
+        },
+        {
+          "caller": "perspective",
+          "callee": "static_cast<T>",
+          "lineNumber": 498
+        },
+        {
+          "caller": "perspective",
+          "callee": "set",
+          "lineNumber": 499
+        },
+        {
+          "caller": "perspective",
+          "callee": "set",
+          "lineNumber": 500
+        },
+        {
+          "caller": "perspective",
+          "callee": "static_cast<T>",
+          "lineNumber": 500
+        },
+        {
+          "caller": "perspective",
+          "callee": "set",
+          "lineNumber": 501
+        },
+        {
+          "caller": "perspective",
+          "callee": "static_cast<T>",
+          "lineNumber": 501
+        },
+        {
+          "caller": "screenMatrix",
+          "callee": "static_cast<T>",
+          "lineNumber": 510
+        },
+        {
+          "caller": "screenMatrix",
+          "callee": "set",
+          "lineNumber": 513
+        },
+        {
+          "caller": "screenMatrix",
+          "callee": "static_cast<T>",
+          "lineNumber": 513
+        },
+        {
+          "caller": "screenMatrix",
+          "callee": "static_cast<T>",
+          "lineNumber": 513
+        },
+        {
+          "caller": "screenMatrix",
+          "callee": "set",
+          "lineNumber": 514
+        },
+        {
+          "caller": "screenMatrix",
+          "callee": "static_cast<T>",
+          "lineNumber": 514
+        },
+        {
+          "caller": "screenMatrix",
+          "callee": "static_cast<T>",
+          "lineNumber": 514
+        },
+        {
+          "caller": "screenMatrix",
+          "callee": "set",
+          "lineNumber": 517
+        },
+        {
+          "caller": "screenMatrix",
+          "callee": "static_cast<T>",
+          "lineNumber": 517
+        },
+        {
+          "caller": "screenMatrix",
+          "callee": "static_cast<T>",
+          "lineNumber": 517
+        },
+        {
+          "caller": "screenMatrix",
+          "callee": "set",
+          "lineNumber": 518
+        },
+        {
+          "caller": "screenMatrix",
+          "callee": "static_cast<T>",
+          "lineNumber": 518
+        },
+        {
+          "caller": "screenMatrix",
+          "callee": "static_cast<T>",
+          "lineNumber": 518
+        },
+        {
+          "caller": "screenMatrix",
+          "callee": "set",
+          "lineNumber": 521
+        },
+        {
+          "caller": "screenMatrix",
+          "callee": "set",
+          "lineNumber": 522
+        }
+      ],
+      "metrics": {
+        "importCount": 3,
+        "exportCount": 0,
+        "functionCount": 9,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "13-数据重构/math/matrix.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 212,
+      "nonEmptyLines": 178,
+      "callGraph": [
+        {
+          "caller": "Matrix33",
+          "callee": "memcpy",
+          "lineNumber": 26
+        },
+        {
+          "caller": "operator*",
+          "callee": "getColum",
+          "lineNumber": 38
+        },
+        {
+          "caller": "operator*",
+          "callee": "getColum",
+          "lineNumber": 39
+        },
+        {
+          "caller": "operator*",
+          "callee": "getColum",
+          "lineNumber": 40
+        },
+        {
+          "caller": "operator*",
+          "callee": "setColum",
+          "lineNumber": 42
+        },
+        {
+          "caller": "operator*",
+          "callee": "setColum",
+          "lineNumber": 43
+        },
+        {
+          "caller": "operator*",
+          "callee": "setColum",
+          "lineNumber": 44
+        },
+        {
+          "caller": "operator*",
+          "callee": "Vector3<T>",
+          "lineNumber": 50
+        },
+        {
+          "caller": "set",
+          "callee": "assert",
+          "lineNumber": 58
+        },
+        {
+          "caller": "identity",
+          "callee": "set",
+          "lineNumber": 73
+        },
+        {
+          "caller": "getColum",
+          "callee": "assert",
+          "lineNumber": 83
+        },
+        {
+          "caller": "getColum",
+          "callee": "Vector3<T>",
+          "lineNumber": 84
+        },
+        {
+          "caller": "setColum",
+          "callee": "assert",
+          "lineNumber": 88
+        },
+        {
+          "caller": "Matrix44",
+          "callee": "memcpy",
+          "lineNumber": 119
+        },
+        {
+          "caller": "operator*",
+          "callee": "getColum",
+          "lineNumber": 125
+        },
+        {
+          "caller": "operator*",
+          "callee": "getColum",
+          "lineNumber": 126
+        },
+        {
+          "caller": "operator*",
+          "callee": "getColum",
+          "lineNumber": 127
+        },
+        {
+          "caller": "operator*",
+          "callee": "getColum",
+          "lineNumber": 128
+        },
+        {
+          "caller": "operator*",
+          "callee": "setColum",
+          "lineNumber": 130
+        },
+        {
+          "caller": "operator*",
+          "callee": "setColum",
+          "lineNumber": 131
+        },
+        {
+          "caller": "operator*",
+          "callee": "setColum",
+          "lineNumber": 132
+        },
+        {
+          "caller": "operator*",
+          "callee": "setColum",
+          "lineNumber": 133
+        },
+        {
+          "caller": "operator*",
+          "callee": "Vector4",
+          "lineNumber": 139
+        },
+        {
+          "caller": "get",
+          "callee": "assert",
+          "lineNumber": 148
+        },
+        {
+          "caller": "set",
+          "callee": "assert",
+          "lineNumber": 153
+        },
+        {
+          "caller": "identity",
+          "callee": "set",
+          "lineNumber": 170
+        },
+        {
+          "caller": "getColum",
+          "callee": "assert",
+          "lineNumber": 181
+        },
+        {
+          "caller": "getColum",
+          "callee": "Vector4<T>",
+          "lineNumber": 182
+        },
+        {
+          "caller": "setColum",
+          "callee": "assert",
+          "lineNumber": 190
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "13-数据重构/math/vector.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 322,
+      "nonEmptyLines": 259,
+      "callGraph": [
+        {
+          "caller": "operator[]",
+          "callee": "assert",
+          "lineNumber": 26
+        },
+        {
+          "caller": "operator+",
+          "callee": "Vector2",
+          "lineNumber": 61
+        },
+        {
+          "caller": "operator*",
+          "callee": "Vector2",
+          "lineNumber": 78
+        },
+        {
+          "caller": "operator/",
+          "callee": "assert",
+          "lineNumber": 95
+        },
+        {
+          "caller": "operator/",
+          "callee": "static_cast<T>",
+          "lineNumber": 96
+        },
+        {
+          "caller": "operator/",
+          "callee": "Vector2",
+          "lineNumber": 97
+        },
+        {
+          "caller": "operator/=",
+          "callee": "assert",
+          "lineNumber": 105
+        },
+        {
+          "caller": "operator/=",
+          "callee": "static_cast<T>",
+          "lineNumber": 106
+        },
+        {
+          "caller": "operator-",
+          "callee": "Vector2",
+          "lineNumber": 116
+        },
+        {
+          "caller": "operator[]",
+          "callee": "assert",
+          "lineNumber": 139
+        },
+        {
+          "caller": "operator+",
+          "callee": "Vector3<T>",
+          "lineNumber": 167
+        },
+        {
+          "caller": "operator-",
+          "callee": "Vector3",
+          "lineNumber": 176
+        },
+        {
+          "caller": "operator*",
+          "callee": "Vector3",
+          "lineNumber": 185
+        },
+        {
+          "caller": "operator/",
+          "callee": "assert",
+          "lineNumber": 194
+        },
+        {
+          "caller": "operator/",
+          "callee": "Vector3",
+          "lineNumber": 196
+        },
+        {
+          "caller": "operator/=",
+          "callee": "assert",
+          "lineNumber": 200
+        },
+        {
+          "caller": "operator-",
+          "callee": "Vector3<T>",
+          "lineNumber": 207
+        },
+        {
+          "caller": "operator[]",
+          "callee": "assert",
+          "lineNumber": 228
+        },
+        {
+          "caller": "operator+",
+          "callee": "Vector4",
+          "lineNumber": 258
+        },
+        {
+          "caller": "operator-",
+          "callee": "Vector4<T>",
+          "lineNumber": 267
+        },
+        {
+          "caller": "operator*",
+          "callee": "Vector4",
+          "lineNumber": 276
+        },
+        {
+          "caller": "operator/",
+          "callee": "assert",
+          "lineNumber": 290
+        },
+        {
+          "caller": "operator/",
+          "callee": "Vector4",
+          "lineNumber": 292
+        },
+        {
+          "caller": "operator/=",
+          "callee": "assert",
+          "lineNumber": 296
+        },
+        {
+          "caller": "operator-",
+          "callee": "Vector3",
+          "lineNumber": 303
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    }
+  ]
+}

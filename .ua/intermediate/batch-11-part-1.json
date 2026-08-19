@@ -1,0 +1,248 @@
+{
+  "nodes": [
+    {
+      "id": "file:13-数据重构/application/application.cpp",
+      "type": "file",
+      "name": "application.cpp",
+      "filePath": "13-数据重构/application/application.cpp",
+      "summary": "Application 单例类的实现文件，负责初始化画布缓冲区（分配 RGBA 像素内存）并在析构时释放资源。",
+      "tags": ["singleton", "initialization", "memory-management"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:13-数据重构/application/application.h",
+      "type": "file",
+      "name": "application.h",
+      "filePath": "13-数据重构/application/application.h",
+      "summary": "Application 单例类的头文件，管理应用窗口尺寸和画布内存缓冲区，提供全局访问宏 app。",
+      "tags": ["singleton", "type-definition", "application-layer"],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:13-数据重构/application/application.h:Application",
+      "type": "class",
+      "name": "Application",
+      "filePath": "13-数据重构/application/application.h",
+      "lineRange": [6, 25],
+      "summary": "应用层单例类，管理窗口尺寸和画布像素缓冲区，提供 init 初始化接口和画布内存访问方法。",
+      "tags": ["singleton", "application-layer", "canvas"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:13-数据重构/application/application.cpp:init",
+      "type": "function",
+      "name": "init",
+      "filePath": "13-数据重构/application/application.cpp",
+      "lineRange": [21, 29],
+      "summary": "初始化应用画布，设置宽高并分配 RGBA 像素缓冲区内存，用 memset 清零。",
+      "tags": ["initialization", "memory-allocation"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:13-数据重构/application/image.cpp",
+      "type": "file",
+      "name": "image.cpp",
+      "filePath": "13-数据重构/application/image.cpp",
+      "summary": "Image 类的实现文件，使用 stb_image 库加载图片文件并转换为 RGBA 像素数据，提供工厂方法 createImage 和销毁方法 destroyImage。",
+      "tags": ["image-loading", "factory", "third-party-integration"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:13-数据重构/application/image.h",
+      "type": "file",
+      "name": "image.h",
+      "filePath": "13-数据重构/application/image.h",
+      "summary": "Image 类的头文件，封装图片的宽高和 RGBA 像素数据，提供静态工厂方法和销毁方法。",
+      "tags": ["type-definition", "image-loading", "data-model"],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:13-数据重构/application/image.h:Image",
+      "type": "class",
+      "name": "Image",
+      "filePath": "13-数据重构/application/image.h",
+      "lineRange": [4, 16],
+      "summary": "图片资源类，存储图片的宽高和 RGBA 像素数据，通过静态工厂方法 createImage 从文件加载。",
+      "tags": ["data-model", "image-loading", "resource-management"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:13-数据重构/application/stb_image.h",
+      "type": "file",
+      "name": "stb_image.h",
+      "filePath": "13-数据重构/application/stb_image.h",
+      "summary": "第三方单头文件图片加载库 stb_image v2.26，支持 JPEG、PNG、TGA、BMP、PSD、GIF 等格式的解码。",
+      "tags": ["third-party", "image-loading", "library"],
+      "complexity": "complex",
+      "languageNotes": "单头文件库（single-header library），通过 #define STB_IMAGE_IMPLEMENTATION 在一个编译单元中启用实现。"
+    },
+    {
+      "id": "file:13-数据重构/global/base.h",
+      "type": "file",
+      "name": "base.h",
+      "filePath": "13-数据重构/global/base.h",
+      "summary": "全局基础头文件，定义 RGBA 颜色结构体、常用宏（PI、角度转弧度）和缓冲区类型常量（ARRAY_BUFFER、ELEMENT_ARRAY_BUFFER）。",
+      "tags": ["type-definition", "global-config", "constants"],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:13-数据重构/global/base.h:RGBA",
+      "type": "class",
+      "name": "RGBA",
+      "filePath": "13-数据重构/global/base.h",
+      "lineRange": [16, 33],
+      "summary": "RGBA 颜色结构体，存储红、绿、蓝、Alpha 四个字节分量，默认值为白色 (255,255,255,255)。",
+      "tags": ["data-model", "color", "core-type"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:13-数据重构/gpu/bufferObject.cpp",
+      "type": "file",
+      "name": "bufferObject.cpp",
+      "filePath": "13-数据重构/gpu/bufferObject.cpp",
+      "summary": "BufferObject 类的实现文件，管理 GPU 缓冲对象的字节级内存分配和数据拷贝，支持按需重新分配。",
+      "tags": ["gpu-resource", "memory-management", "buffer"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:13-数据重构/gpu/bufferObject.h",
+      "type": "file",
+      "name": "bufferObject.h",
+      "filePath": "13-数据重构/gpu/bufferObject.h",
+      "summary": "BufferObject 类的头文件，封装 GPU 缓冲对象（VBO/EBO）的字节存储，禁用拷贝构造以保证资源唯一性。",
+      "tags": ["type-definition", "gpu-resource", "buffer"],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:13-数据重构/gpu/bufferObject.h:BufferObject",
+      "type": "class",
+      "name": "BufferObject",
+      "filePath": "13-数据重构/gpu/bufferObject.h",
+      "lineRange": [4, 17],
+      "summary": "GPU 缓冲对象类，封装字节数组存储，支持按需分配和数据上传，用于 VBO 和 EBO 的底层实现。",
+      "tags": ["gpu-resource", "buffer", "memory-management"],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:13-数据重构/application/application.cpp",
+      "target": "file:13-数据重构/application/application.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:13-数据重构/application/application.h",
+      "target": "file:13-数据重构/global/base.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:13-数据重构/application/image.cpp",
+      "target": "file:13-数据重构/application/image.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:13-数据重构/application/image.cpp",
+      "target": "file:13-数据重构/application/stb_image.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:13-数据重构/application/image.h",
+      "target": "file:13-数据重构/global/base.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:13-数据重构/gpu/bufferObject.cpp",
+      "target": "file:13-数据重构/gpu/bufferObject.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:13-数据重构/gpu/bufferObject.h",
+      "target": "file:13-数据重构/global/base.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:13-数据重构/application/application.h",
+      "target": "class:13-数据重构/application/application.h:Application",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:13-数据重构/application/application.cpp",
+      "target": "function:13-数据重构/application/application.cpp:init",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:13-数据重构/application/image.h",
+      "target": "class:13-数据重构/application/image.h:Image",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:13-数据重构/global/base.h",
+      "target": "class:13-数据重构/global/base.h:RGBA",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:13-数据重构/gpu/bufferObject.h",
+      "target": "class:13-数据重构/gpu/bufferObject.h:BufferObject",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:13-数据重构/application/application.h",
+      "target": "class:13-数据重构/application/application.h:Application",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:13-数据重构/application/application.cpp",
+      "target": "function:13-数据重构/application/application.cpp:init",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:13-数据重构/application/image.h",
+      "target": "class:13-数据重构/application/image.h:Image",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:13-数据重构/global/base.h",
+      "target": "class:13-数据重构/global/base.h:RGBA",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:13-数据重构/gpu/bufferObject.h",
+      "target": "class:13-数据重构/gpu/bufferObject.h:BufferObject",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+[
+  {
+    "label": "build (Debug)",
+    "command": "./build_and_run.sh -b",
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "tags": ["build"]
+  },
+  {
+    "label": "build & run (Debug)",
+    "command": "./build_and_run.sh",
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "tags": ["build"]
+  },
+  {
+    "label": "build & run (Release)",
+    "command": "./build_and_run.sh -r",
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "tags": ["build"]
+  },
+  {
+    "label": "clean rebuild",
+    "command": "./build_and_run.sh -c",
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "tags": ["build"]
+  },
+  {
+    "label": "run softRenderer_16",
+    "command": "./build/softRenderer_16",
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "use_new_terminal": true,
+    "tags": ["run"]
+  }
+]

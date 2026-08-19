@@ -1,0 +1,20 @@
+{
+  "languages": {
+    "C++": {
+      "tab_size": 4,
+      "hard_tabs": true,
+      "format_on_save": "off"
+    }
+  },
+  "lsp": {
+    "clangd": {
+      "binary": {
+        "path": "clangd",
+        "arguments": [
+          "--compile-commands-dir=build",
+          "--background-index"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,1485 @@
+{
+  "nodes": [
+    {
+      "id": "file:17-面剔除/application/image.cpp",
+      "type": "file",
+      "name": "image.cpp",
+      "filePath": "17-面剔除/application/image.cpp",
+      "summary": "Image 类的构造函数、析构函数和 destroyImage 工具函数实现，负责纹理图像数据的内存管理。",
+      "tags": [
+        "data-model",
+        "utility",
+        "memory-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:17-面剔除/application/image.h",
+      "type": "file",
+      "name": "image.h",
+      "filePath": "17-面剔除/application/image.h",
+      "summary": "Image 类声明，封装纹理图像的宽、高和像素数据，用于纹理映射功能。",
+      "tags": [
+        "type-definition",
+        "data-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:17-面剔除/application/stb_image.h",
+      "type": "file",
+      "name": "stb_image.h",
+      "filePath": "17-面剔除/application/stb_image.h",
+      "summary": "第三方单头文件图像加载库 stb_image，支持 JPEG、PNG、BMP、GIF 等多种格式的解码，本项目中用于加载纹理图像。",
+      "tags": [
+        "third-party",
+        "image-loading",
+        "single-header"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:17-面剔除/global/base.h",
+      "type": "file",
+      "name": "base.h",
+      "filePath": "17-面剔除/global/base.h",
+      "summary": "全局基础定义头文件，包含 RGBA 颜色结构体、数学常量（PI、DEG2RAD）、OpenGL 风格的缓冲区类型和绘制模式宏定义，以及面剔除相关的枚举常量。",
+      "tags": [
+        "type-definition",
+        "configuration",
+        "global-constants"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:17-面剔除/gpu/bufferObject.cpp",
+      "type": "file",
+      "name": "bufferObject.cpp",
+      "filePath": "17-面剔除/gpu/bufferObject.cpp",
+      "summary": "BufferObject 类实现，管理 GPU 缓冲区对象的数据存储，包括缓冲区的创建、数据上传和内存释放。",
+      "tags": [
+        "gpu-resource",
+        "memory-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:17-面剔除/gpu/bufferObject.h",
+      "type": "file",
+      "name": "bufferObject.h",
+      "filePath": "17-面剔除/gpu/bufferObject.h",
+      "summary": "BufferObject 类声明，模拟 OpenGL 的缓冲区对象（VBO/EBO），用于存储顶点数据或索引数据。",
+      "tags": [
+        "type-definition",
+        "gpu-resource"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:17-面剔除/gpu/clipper.cpp",
+      "type": "file",
+      "name": "clipper.cpp",
+      "filePath": "17-面剔除/gpu/clipper.cpp",
+      "summary": "Clipper 类实现，包含 Sutherland-Hodgman 裁剪算法和面剔除（cullFace）逻辑。裁剪阶段将图元与视锥体六个裁剪平面求交，面剔除通过叉积法向量判断三角形正面/背面并决定是否剔除。",
+      "tags": [
+        "clipping",
+        "face-culling",
+        "geometry-processing",
+        "gpu-pipeline"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:17-面剔除/gpu/clipper.h",
+      "type": "file",
+      "name": "clipper.h",
+      "filePath": "17-面剔除/gpu/clipper.h",
+      "summary": "Clipper 类声明，定义裁剪和面剔除的接口，包含 doClipSpace、sutherlandHodgman、cullFace、inside、intersect 五个静态方法。",
+      "tags": [
+        "type-definition",
+        "clipping",
+        "face-culling"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:17-面剔除/gpu/dataStructures.h",
+      "type": "file",
+      "name": "dataStructures.h",
+      "filePath": "17-面剔除/gpu/dataStructures.h",
+      "summary": "GPU 管线核心数据结构定义，包含 BindingDescription（VBO 绑定描述）、VsOutput（顶点着色器输出，含位置、颜色、UV 和 1/w）、FsOutput（片段着色器输出，含像素位置、深度和颜色）。",
+      "tags": [
+        "type-definition",
+        "gpu-pipeline",
+        "data-structure"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:17-面剔除/gpu/frameBuffer.cpp",
+      "type": "file",
+      "name": "frameBuffer.cpp",
+      "filePath": "17-面剔除/gpu/frameBuffer.cpp",
+      "summary": "FrameBuffer 类实现，管理帧缓冲区的颜色缓冲区分配和释放，支持外部缓冲区引用模式。",
+      "tags": [
+        "gpu-resource",
+        "render-target"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:17-面剔除/gpu/frameBuffer.h",
+      "type": "file",
+      "name": "frameBuffer.h",
+      "filePath": "17-面剔除/gpu/frameBuffer.h",
+      "summary": "FrameBuffer 类声明，封装帧缓冲区的宽、高和颜色缓冲区指针，模拟 OpenGL 的帧缓冲区对象。",
+      "tags": [
+        "type-definition",
+        "gpu-resource",
+        "render-target"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:17-面剔除/gpu/gpu.cpp",
+      "type": "file",
+      "name": "gpu.cpp",
+      "filePath": "17-面剔除/gpu/gpu.cpp",
+      "summary": "GPU 类的核心实现（358 行），模拟完整的 OpenGL ES 图形管线。drawElement 方法串联了顶点着色、裁剪、透视除法、面剔除、屏幕映射和光栅化等完整流程。本章新增了面剔除功能的集成，通过 mEnableCullFace、mFrontFace、mCullFace 控制面剔除行为。",
+      "tags": [
+        "gpu-pipeline",
+        "singleton",
+        "core-engine",
+        "rendering"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:17-面剔除/gpu/gpu.h",
+      "type": "file",
+      "name": "gpu.h",
+      "filePath": "17-面剔除/gpu/gpu.h",
+      "summary": "GPU 类声明（单例模式），定义了完整的软件光栅化 GPU 接口，包括缓冲区管理、VAO 管理、着色器绑定、绘制调用以及面剔除配置（enable/disable/frontFace/cullFace）。",
+      "tags": [
+        "type-definition",
+        "singleton",
+        "gpu-pipeline",
+        "api-interface"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:17-面剔除/gpu/raster.cpp",
+      "type": "file",
+      "name": "raster.cpp",
+      "filePath": "17-面剔除/gpu/raster.cpp",
+      "summary": "Raster 类实现，包含线段光栅化（Bresenham 算法）和三角形光栅化（扫描线 + 重心坐标插值）的具体实现，以及对应的属性插值函数。",
+      "tags": [
+        "rasterization",
+        "gpu-pipeline",
+        "geometry-processing"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:17-面剔除/gpu/raster.h",
+      "type": "file",
+      "name": "raster.h",
+      "filePath": "17-面剔除/gpu/raster.h",
+      "summary": "Raster 类声明，定义光栅化接口，包含 rasterize、rasterizeLine、rasterizeTriangle 及对应的插值函数。",
+      "tags": [
+        "type-definition",
+        "rasterization",
+        "gpu-pipeline"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:17-面剔除/gpu/shader.cpp",
+      "type": "file",
+      "name": "shader.cpp",
+      "filePath": "17-面剔除/gpu/shader.cpp",
+      "summary": "Shader 基类的工具函数实现，提供 getVector 辅助函数，用于从 VBO 绑定映射和缓冲区映射中按属性位置和索引提取顶点数据向量。",
+      "tags": [
+        "utility",
+        "shader",
+        "gpu-pipeline"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:17-面剔除/gpu/shader.h",
+      "type": "file",
+      "name": "shader.h",
+      "filePath": "17-面剔除/gpu/shader.h",
+      "summary": "Shader 基类声明，定义了顶点着色器（vertexShader）和片段着色器（fragmentShader）的纯虚接口，以及 getVector 和 vectorToRGBA 工具方法。",
+      "tags": [
+        "type-definition",
+        "shader",
+        "abstract-class"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:17-面剔除/gpu/shader/defaultShader.cpp",
+      "type": "file",
+      "name": "defaultShader.cpp",
+      "filePath": "17-面剔除/gpu/shader/defaultShader.cpp",
+      "summary": "DefaultShader 的具体实现，顶点着色器执行模型-视图-投影变换并将颜色和 UV 传递给下一阶段，片段着色器直接输出顶点颜色。",
+      "tags": [
+        "shader",
+        "gpu-pipeline",
+        "mvp-transform"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:17-面剔除/gpu/shader/defaultShader.h",
+      "type": "file",
+      "name": "defaultShader.h",
+      "filePath": "17-面剔除/gpu/shader/defaultShader.h",
+      "summary": "DefaultShader 类声明，继承自 Shader，包含模型矩阵、视图矩阵和投影矩阵三个成员变量，用于 MVP 变换。",
+      "tags": [
+        "type-definition",
+        "shader",
+        "mvp-transform"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:17-面剔除/gpu/vao.cpp",
+      "type": "file",
+      "name": "vao.cpp",
+      "filePath": "17-面剔除/gpu/vao.cpp",
+      "summary": "VertexArrayObject 类实现，管理顶点属性绑定映射的设置、查询和调试打印。",
+      "tags": [
+        "gpu-resource",
+        "vertex-attribute"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:17-面剔除/gpu/vao.h",
+      "type": "file",
+      "name": "vao.h",
+      "filePath": "17-面剔除/gpu/vao.h",
+      "summary": "VertexArrayObject 类声明，模拟 OpenGL 的顶点数组对象，通过 bindingMap 管理顶点属性到 VBO 的绑定关系。",
+      "tags": [
+        "type-definition",
+        "gpu-resource",
+        "vertex-attribute"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:17-面剔除/main.cpp",
+      "type": "file",
+      "name": "main.cpp",
+      "filePath": "17-面剔除/main.cpp",
+      "summary": "程序入口和渲染主循环。初始化 GPU 表面、创建三角形顶点数据、配置面剔除参数（开启面剔除、逆时针正面、剔除背面），通过 Slint UI 框架实现定时渲染并将帧缓冲区图像显示到窗口。",
+      "tags": [
+        "entry-point",
+        "rendering",
+        "application-logic"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:17-面剔除/math/math.h",
+      "type": "file",
+      "name": "math.h",
+      "filePath": "17-面剔除/math/math.h",
+      "summary": "数学库聚合头文件，统一引入 mathFunctions.h、matrix.h 和 vector.h，为整个项目提供数学运算支持。",
+      "tags": [
+        "barrel",
+        "math-library"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:17-面剔除/math/mathFunctions.h",
+      "type": "file",
+      "name": "mathFunctions.h",
+      "filePath": "17-面剔除/math/mathFunctions.h",
+      "summary": "数学工具函数集合（526 行），提供多种类型的线性插值（lerp）重载、叉积、点积、归一化、透视矩阵生成、旋转矩阵、平移矩阵等核心图形学数学运算。",
+      "tags": [
+        "utility",
+        "math-library",
+        "interpolation",
+        "matrix-operations"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:17-面剔除/math/matrix.h",
+      "type": "file",
+      "name": "matrix.h",
+      "filePath": "17-面剔除/math/matrix.h",
+      "summary": "矩阵运算库（211 行），定义 mat4f 4x4 矩阵结构体及其运算符重载（乘法、加法、减法），支持矩阵与矩阵、矩阵与向量的乘法操作。",
+      "tags": [
+        "math-library",
+        "matrix-operations",
+        "type-definition"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:17-面剔除/math/vector.h",
+      "type": "file",
+      "name": "vector.h",
+      "filePath": "17-面剔除/math/vector.h",
+      "summary": "向量运算库（322 行），定义 vec2f、vec3f、vec4f 向量结构体及其运算符重载（加减乘除、点积、叉积、归一化），是整个渲染器数学运算的基础。",
+      "tags": [
+        "math-library",
+        "vector-operations",
+        "type-definition"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:17-面剔除/application/image.cpp:Image",
+      "type": "function",
+      "name": "Image::Image",
+      "filePath": "17-面剔除/application/image.cpp",
+      "lineRange": [
+        5,
+        12
+      ],
+      "summary": "Image 类构造函数，分配并拷贝像素数据到内部缓冲区。",
+      "tags": [
+        "constructor",
+        "memory-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:17-面剔除/application/image.cpp:destroyImage",
+      "type": "function",
+      "name": "destroyImage",
+      "filePath": "17-面剔除/application/image.cpp",
+      "lineRange": [
+        38,
+        42
+      ],
+      "summary": "静态工具函数，释放 Image 对象的像素数据内存。",
+      "tags": [
+        "utility",
+        "memory-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:17-面剔除/application/image.h:Image",
+      "type": "class",
+      "name": "Image",
+      "filePath": "17-面剔除/application/image.h",
+      "lineRange": [
+        4,
+        16
+      ],
+      "summary": "纹理图像类，封装图像宽度、高度和 RGBA 像素数据指针，用于纹理映射功能。",
+      "tags": [
+        "data-model",
+        "texture"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:17-面剔除/global/base.h:RGBA",
+      "type": "class",
+      "name": "RGBA",
+      "filePath": "17-面剔除/global/base.h",
+      "lineRange": [
+        17,
+        34
+      ],
+      "summary": "RGBA 颜色结构体，使用 4 字节分别存储红、绿、蓝、透明度分量，默认值为不透明白色。",
+      "tags": [
+        "data-model",
+        "color"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:17-面剔除/gpu/clipper.cpp:doClipSpace",
+      "type": "function",
+      "name": "Clipper::doClipSpace",
+      "filePath": "17-面剔除/gpu/clipper.cpp",
+      "lineRange": [
+        4,
+        49
+      ],
+      "summary": "裁剪空间入口函数，对三角形或线段图元依次调用 Sutherland-Hodgman 裁剪算法，并将裁剪后的多边形重新三角化。",
+      "tags": [
+        "clipping",
+        "gpu-pipeline",
+        "geometry-processing"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:17-面剔除/gpu/clipper.cpp:sutherlandHodgman",
+      "type": "function",
+      "name": "Clipper::sutherlandHodgman",
+      "filePath": "17-面剔除/gpu/clipper.cpp",
+      "lineRange": [
+        52,
+        124
+      ],
+      "summary": "Sutherland-Hodgman 多边形裁剪算法实现，依次用视锥体的 7 个裁剪平面对图元进行裁剪，通过 inside/intersect 判断顶点位置并生成新的裁剪后顶点。",
+      "tags": [
+        "clipping",
+        "algorithm",
+        "geometry-processing"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:17-面剔除/gpu/clipper.cpp:cullFace",
+      "type": "function",
+      "name": "Clipper::cullFace",
+      "filePath": "17-面剔除/gpu/clipper.cpp",
+      "lineRange": [
+        148,
+        187
+      ],
+      "summary": "面剔除核心函数，通过计算三角形两条边的叉积得到法向量，根据法向量 z 分量的符号和正面/背面约定判断三角形是否应该被剔除。",
+      "tags": [
+        "face-culling",
+        "algorithm",
+        "geometry-processing"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:17-面剔除/gpu/clipper.h:Clipper",
+      "type": "class",
+      "name": "Clipper",
+      "filePath": "17-面剔除/gpu/clipper.h",
+      "lineRange": [
+        4,
+        22
+      ],
+      "summary": "裁剪器类，提供裁剪空间裁剪（Sutherland-Hodgman 算法）和面剔除功能的静态方法接口。",
+      "tags": [
+        "clipping",
+        "face-culling",
+        "gpu-pipeline"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:17-面剔除/gpu/dataStructures.h:VsOutput",
+      "type": "class",
+      "name": "VsOutput",
+      "filePath": "17-面剔除/gpu/dataStructures.h",
+      "lineRange": [
+        13,
+        18
+      ],
+      "summary": "顶点着色器输出结构体，包含裁剪空间位置、颜色、UV 坐标和透视校正所需的 1/w 值，在整个管线的裁剪、光栅化阶段传递数据。",
+      "tags": [
+        "data-model",
+        "gpu-pipeline",
+        "type-definition"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:17-面剔除/gpu/dataStructures.h:FsOutput",
+      "type": "class",
+      "name": "FsOutput",
+      "filePath": "17-面剔除/gpu/dataStructures.h",
+      "lineRange": [
+        20,
+        24
+      ],
+      "summary": "片段着色器输出结构体，包含像素屏幕坐标、深度值和最终颜色，用于写入帧缓冲区。",
+      "tags": [
+        "data-model",
+        "gpu-pipeline",
+        "type-definition"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:17-面剔除/gpu/gpu.cpp:drawElement",
+      "type": "function",
+      "name": "GPU::drawElement",
+      "filePath": "17-面剔除/gpu/gpu.cpp",
+      "lineRange": [
+        172,
+        289
+      ],
+      "summary": "GPU 绘制调用的核心方法，串联完整的渲染管线流程：顶点着色 -> 裁剪 -> 透视除法 -> 面剔除 -> 屏幕映射 -> 光栅化 -> 片段着色 -> 深度测试 -> 帧缓冲区写入。本章新增了面剔除逻辑的集成。",
+      "tags": [
+        "gpu-pipeline",
+        "rendering",
+        "core-engine"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:17-面剔除/gpu/gpu.cpp:vertexShaderStage",
+      "type": "function",
+      "name": "GPU::vertexShaderStage",
+      "filePath": "17-面剔除/gpu/gpu.cpp",
+      "lineRange": [
+        291,
+        309
+      ],
+      "summary": "顶点着色阶段，遍历索引缓冲区中的每个顶点，调用当前绑定的着色器的 vertexShader 方法，将顶点属性转换为裁剪空间坐标。",
+      "tags": [
+        "gpu-pipeline",
+        "vertex-shader"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:17-面剔除/gpu/gpu.h:GPU",
+      "type": "class",
+      "name": "GPU",
+      "filePath": "17-面剔除/gpu/gpu.h",
+      "lineRange": [
+        17,
+        99
+      ],
+      "summary": "GPU 单例类，模拟 OpenGL ES 的软件光栅化 GPU，管理帧缓冲区、缓冲区对象、VAO、着色器，提供完整的渲染管线 API。本章新增 mEnableCullFace、mFrontFace、mCullFace 成员变量和对应的 enable/disable/frontFace/cullFace 方法。",
+      "tags": [
+        "singleton",
+        "gpu-pipeline",
+        "core-engine",
+        "api-interface"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:17-面剔除/gpu/raster.cpp:rasterize",
+      "type": "function",
+      "name": "Raster::rasterize",
+      "filePath": "17-面剔除/gpu/raster.cpp",
+      "lineRange": [
+        9,
+        25
+      ],
+      "summary": "光栅化入口函数，根据绘制模式（三角形或线段）分发到对应的光栅化子函数。",
+      "tags": [
+        "rasterization",
+        "gpu-pipeline"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:17-面剔除/gpu/raster.cpp:rasterizeTriangle",
+      "type": "function",
+      "name": "Raster::rasterizeTriangle",
+      "filePath": "17-面剔除/gpu/raster.cpp",
+      "lineRange": [
+        122,
+        156
+      ],
+      "summary": "三角形光栅化实现，使用包围盒遍历和重心坐标判断像素是否在三角形内部，并通过 interpolantTriangle 插值顶点属性。",
+      "tags": [
+        "rasterization",
+        "triangle",
+        "gpu-pipeline"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:17-面剔除/gpu/raster.cpp:rasterizeLine",
+      "type": "function",
+      "name": "Raster::rasterizeLine",
+      "filePath": "17-面剔除/gpu/raster.cpp",
+      "lineRange": [
+        27,
+        104
+      ],
+      "summary": "线段光栅化实现，基于 Bresenham 算法逐像素生成线段上的点，并通过 interpolantLine 插值颜色等属性。",
+      "tags": [
+        "rasterization",
+        "line",
+        "algorithm"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:17-面剔除/gpu/raster.h:Raster",
+      "type": "class",
+      "name": "Raster",
+      "filePath": "17-面剔除/gpu/raster.h",
+      "lineRange": [
+        9,
+        38
+      ],
+      "summary": "光栅化器类，提供线段和三角形的光栅化静态方法，以及对应的顶点属性插值函数。",
+      "tags": [
+        "rasterization",
+        "gpu-pipeline"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:17-面剔除/gpu/shader.h:Shader",
+      "type": "class",
+      "name": "Shader",
+      "filePath": "17-面剔除/gpu/shader.h",
+      "lineRange": [
+        6,
+        41
+      ],
+      "summary": "着色器基类，定义了顶点着色器和片段着色器的纯虚接口，以及 getVector（从 VBO 提取顶点属性）和 vectorToRGBA（向量转颜色）工具方法。",
+      "tags": [
+        "abstract-class",
+        "shader",
+        "gpu-pipeline"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:17-面剔除/gpu/shader/defaultShader.cpp:vertexShader",
+      "type": "function",
+      "name": "DefaultShader::vertexShader",
+      "filePath": "17-面剔除/gpu/shader/defaultShader.cpp",
+      "lineRange": [
+        7,
+        28
+      ],
+      "summary": "默认顶点着色器实现，提取顶点位置、颜色和 UV 属性，通过模型-视图-投影矩阵将位置变换到裁剪空间，并计算透视校正所需的 1/w。",
+      "tags": [
+        "vertex-shader",
+        "mvp-transform",
+        "gpu-pipeline"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:17-面剔除/gpu/shader/defaultShader.cpp:fragmentShader",
+      "type": "function",
+      "name": "DefaultShader::fragmentShader",
+      "filePath": "17-面剔除/gpu/shader/defaultShader.cpp",
+      "lineRange": [
+        30,
+        35
+      ],
+      "summary": "默认片段着色器实现，直接将插值后的顶点颜色作为像素颜色输出。",
+      "tags": [
+        "fragment-shader",
+        "gpu-pipeline"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:17-面剔除/gpu/shader/defaultShader.h:DefaultShader",
+      "type": "class",
+      "name": "DefaultShader",
+      "filePath": "17-面剔除/gpu/shader/defaultShader.h",
+      "lineRange": [
+        5,
+        23
+      ],
+      "summary": "默认着色器类，继承自 Shader，持有模型、视图、投影三个变换矩阵，实现基本的 MVP 顶点变换和纯色片段着色。",
+      "tags": [
+        "shader",
+        "mvp-transform",
+        "gpu-pipeline"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:17-面剔除/main.cpp:main",
+      "type": "function",
+      "name": "main",
+      "filePath": "17-面剔除/main.cpp",
+      "lineRange": [
+        106,
+        135
+      ],
+      "summary": "程序入口函数，初始化 GPU 表面、准备渲染数据、创建 Slint UI 窗口，启动 16ms 定时渲染循环并将帧缓冲区图像显示到窗口。",
+      "tags": [
+        "entry-point",
+        "application-logic"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:17-面剔除/main.cpp:prepare",
+      "type": "function",
+      "name": "prepare",
+      "filePath": "17-面剔除/main.cpp",
+      "lineRange": [
+        47,
+        104
+      ],
+      "summary": "渲染数据准备函数，创建着色器、配置透视投影矩阵，启用面剔除（逆时针正面、剔除背面），上传三角形顶点的位置、颜色和 UV 数据到 GPU 缓冲区。",
+      "tags": [
+        "setup",
+        "gpu-resource",
+        "face-culling"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:17-面剔除/main.cpp:render",
+      "type": "function",
+      "name": "render",
+      "filePath": "17-面剔除/main.cpp",
+      "lineRange": [
+        34,
+        45
+      ],
+      "summary": "每帧渲染函数，更新变换矩阵到着色器，清除帧缓冲区，绑定 VAO 和 EBO，执行三角形绘制调用。",
+      "tags": [
+        "rendering",
+        "per-frame"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:17-面剔除/main.cpp:transform",
+      "type": "function",
+      "name": "transform",
+      "filePath": "17-面剔除/main.cpp",
+      "lineRange": [
+        25,
+        32
+      ],
+      "summary": "变换更新函数，每帧递增旋转角度，生成绕 Y 轴旋转的模型矩阵和相机视图矩阵。",
+      "tags": [
+        "animation",
+        "transform"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:17-面剔除/application/image.cpp",
+      "target": "file:17-面剔除/application/image.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:17-面剔除/application/image.cpp",
+      "target": "file:17-面剔除/application/stb_image.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:17-面剔除/application/image.h",
+      "target": "file:17-面剔除/global/base.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:17-面剔除/gpu/bufferObject.cpp",
+      "target": "file:17-面剔除/gpu/bufferObject.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:17-面剔除/gpu/bufferObject.h",
+      "target": "file:17-面剔除/global/base.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:17-面剔除/gpu/clipper.cpp",
+      "target": "file:17-面剔除/gpu/clipper.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:17-面剔除/gpu/clipper.cpp",
+      "target": "file:17-面剔除/math/math.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:17-面剔除/gpu/clipper.h",
+      "target": "file:17-面剔除/gpu/dataStructures.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:17-面剔除/gpu/dataStructures.h",
+      "target": "file:17-面剔除/global/base.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:17-面剔除/gpu/dataStructures.h",
+      "target": "file:17-面剔除/math/math.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:17-面剔除/gpu/frameBuffer.cpp",
+      "target": "file:17-面剔除/gpu/frameBuffer.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:17-面剔除/gpu/frameBuffer.h",
+      "target": "file:17-面剔除/global/base.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:17-面剔除/gpu/gpu.cpp",
+      "target": "file:17-面剔除/gpu/clipper.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:17-面剔除/gpu/gpu.cpp",
+      "target": "file:17-面剔除/gpu/gpu.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:17-面剔除/gpu/gpu.cpp",
+      "target": "file:17-面剔除/gpu/raster.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:17-面剔除/gpu/gpu.h",
+      "target": "file:17-面剔除/global/base.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:17-面剔除/gpu/gpu.h",
+      "target": "file:17-面剔除/gpu/bufferObject.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:17-面剔除/gpu/gpu.h",
+      "target": "file:17-面剔除/gpu/dataStructures.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:17-面剔除/gpu/gpu.h",
+      "target": "file:17-面剔除/gpu/frameBuffer.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:17-面剔除/gpu/gpu.h",
+      "target": "file:17-面剔除/gpu/shader.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:17-面剔除/gpu/gpu.h",
+      "target": "file:17-面剔除/gpu/vao.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:17-面剔除/gpu/gpu.h",
+      "target": "file:17-面剔除/math/math.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:17-面剔除/gpu/raster.cpp",
+      "target": "file:17-面剔除/gpu/dataStructures.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:17-面剔除/gpu/raster.cpp",
+      "target": "file:17-面剔除/gpu/raster.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:17-面剔除/gpu/raster.cpp",
+      "target": "file:17-面剔除/math/math.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:17-面剔除/gpu/raster.h",
+      "target": "file:17-面剔除/global/base.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:17-面剔除/gpu/raster.h",
+      "target": "file:17-面剔除/gpu/dataStructures.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:17-面剔除/gpu/shader.cpp",
+      "target": "file:17-面剔除/gpu/shader.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:17-面剔除/gpu/shader.h",
+      "target": "file:17-面剔除/global/base.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:17-面剔除/gpu/shader.h",
+      "target": "file:17-面剔除/gpu/bufferObject.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:17-面剔除/gpu/shader.h",
+      "target": "file:17-面剔除/gpu/dataStructures.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:17-面剔除/gpu/shader/defaultShader.cpp",
+      "target": "file:17-面剔除/gpu/shader/defaultShader.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:17-面剔除/gpu/shader/defaultShader.h",
+      "target": "file:17-面剔除/gpu/shader.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:17-面剔除/gpu/shader/defaultShader.h",
+      "target": "file:17-面剔除/math/math.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:17-面剔除/gpu/vao.cpp",
+      "target": "file:17-面剔除/gpu/vao.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:17-面剔除/gpu/vao.h",
+      "target": "file:17-面剔除/global/base.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:17-面剔除/gpu/vao.h",
+      "target": "file:17-面剔除/gpu/dataStructures.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:17-面剔除/main.cpp",
+      "target": "file:17-面剔除/gpu/dataStructures.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:17-面剔除/main.cpp",
+      "target": "file:17-面剔除/gpu/gpu.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:17-面剔除/main.cpp",
+      "target": "file:17-面剔除/gpu/shader/defaultShader.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:17-面剔除/main.cpp",
+      "target": "file:17-面剔除/math/math.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:17-面剔除/math/math.h",
+      "target": "file:17-面剔除/math/mathFunctions.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:17-面剔除/math/math.h",
+      "target": "file:17-面剔除/math/matrix.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:17-面剔除/math/math.h",
+      "target": "file:17-面剔除/math/vector.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:17-面剔除/math/mathFunctions.h",
+      "target": "file:17-面剔除/global/base.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:17-面剔除/math/mathFunctions.h",
+      "target": "file:17-面剔除/math/matrix.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:17-面剔除/math/mathFunctions.h",
+      "target": "file:17-面剔除/math/vector.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:17-面剔除/math/matrix.h",
+      "target": "file:17-面剔除/math/vector.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:17-面剔除/application/image.cpp",
+      "target": "function:17-面剔除/application/image.cpp:Image",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:17-面剔除/application/image.cpp",
+      "target": "function:17-面剔除/application/image.cpp:destroyImage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:17-面剔除/application/image.h",
+      "target": "class:17-面剔除/application/image.h:Image",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:17-面剔除/global/base.h",
+      "target": "class:17-面剔除/global/base.h:RGBA",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:17-面剔除/gpu/clipper.cpp",
+      "target": "function:17-面剔除/gpu/clipper.cpp:doClipSpace",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:17-面剔除/gpu/clipper.cpp",
+      "target": "function:17-面剔除/gpu/clipper.cpp:sutherlandHodgman",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:17-面剔除/gpu/clipper.cpp",
+      "target": "function:17-面剔除/gpu/clipper.cpp:cullFace",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:17-面剔除/gpu/clipper.h",
+      "target": "class:17-面剔除/gpu/clipper.h:Clipper",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:17-面剔除/gpu/dataStructures.h",
+      "target": "class:17-面剔除/gpu/dataStructures.h:VsOutput",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:17-面剔除/gpu/dataStructures.h",
+      "target": "class:17-面剔除/gpu/dataStructures.h:FsOutput",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:17-面剔除/gpu/gpu.cpp",
+      "target": "function:17-面剔除/gpu/gpu.cpp:drawElement",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:17-面剔除/gpu/gpu.cpp",
+      "target": "function:17-面剔除/gpu/gpu.cpp:vertexShaderStage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:17-面剔除/gpu/gpu.h",
+      "target": "class:17-面剔除/gpu/gpu.h:GPU",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:17-面剔除/gpu/raster.cpp",
+      "target": "function:17-面剔除/gpu/raster.cpp:rasterize",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:17-面剔除/gpu/raster.cpp",
+      "target": "function:17-面剔除/gpu/raster.cpp:rasterizeTriangle",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:17-面剔除/gpu/raster.cpp",
+      "target": "function:17-面剔除/gpu/raster.cpp:rasterizeLine",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:17-面剔除/gpu/raster.h",
+      "target": "class:17-面剔除/gpu/raster.h:Raster",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:17-面剔除/gpu/shader.h",
+      "target": "class:17-面剔除/gpu/shader.h:Shader",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:17-面剔除/gpu/shader/defaultShader.cpp",
+      "target": "function:17-面剔除/gpu/shader/defaultShader.cpp:vertexShader",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:17-面剔除/gpu/shader/defaultShader.cpp",
+      "target": "function:17-面剔除/gpu/shader/defaultShader.cpp:fragmentShader",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:17-面剔除/gpu/shader/defaultShader.h",
+      "target": "class:17-面剔除/gpu/shader/defaultShader.h:DefaultShader",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:17-面剔除/main.cpp",
+      "target": "function:17-面剔除/main.cpp:main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:17-面剔除/main.cpp",
+      "target": "function:17-面剔除/main.cpp:prepare",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:17-面剔除/main.cpp",
+      "target": "function:17-面剔除/main.cpp:render",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:17-面剔除/main.cpp",
+      "target": "function:17-面剔除/main.cpp:transform",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "function:17-面剔除/main.cpp:main",
+      "target": "function:17-面剔除/main.cpp:prepare",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:17-面剔除/main.cpp:main",
+      "target": "function:17-面剔除/main.cpp:render",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:17-面剔除/main.cpp:render",
+      "target": "function:17-面剔除/main.cpp:transform",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:17-面剔除/main.cpp:render",
+      "target": "function:17-面剔除/gpu/gpu.cpp:drawElement",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:17-面剔除/main.cpp:prepare",
+      "target": "function:17-面剔除/gpu/shader/defaultShader.cpp:vertexShader",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:17-面剔除/gpu/gpu.cpp:drawElement",
+      "target": "function:17-面剔除/gpu/clipper.cpp:doClipSpace",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:17-面剔除/gpu/gpu.cpp:drawElement",
+      "target": "function:17-面剔除/gpu/clipper.cpp:cullFace",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:17-面剔除/gpu/gpu.cpp:drawElement",
+      "target": "function:17-面剔除/gpu/raster.cpp:rasterize",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:17-面剔除/gpu/gpu.cpp:drawElement",
+      "target": "function:17-面剔除/gpu/gpu.cpp:vertexShaderStage",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:17-面剔除/gpu/clipper.cpp:doClipSpace",
+      "target": "function:17-面剔除/gpu/clipper.cpp:sutherlandHodgman",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:17-面剔除/gpu/raster.cpp:rasterize",
+      "target": "function:17-面剔除/gpu/raster.cpp:rasterizeTriangle",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:17-面剔除/gpu/raster.cpp:rasterize",
+      "target": "function:17-面剔除/gpu/raster.cpp:rasterizeLine",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "class:17-面剔除/gpu/shader/defaultShader.h:DefaultShader",
+      "target": "class:17-面剔除/gpu/shader.h:Shader",
+      "type": "inherits",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "file:17-面剔除/main.cpp",
+      "target": "class:17-面剔除/gpu/gpu.h:GPU",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:17-面剔除/main.cpp",
+      "target": "class:17-面剔除/gpu/shader/defaultShader.h:DefaultShader",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "function:17-面剔除/gpu/gpu.cpp:drawElement",
+      "target": "class:17-面剔除/gpu/clipper.h:Clipper",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "function:17-面剔除/gpu/gpu.cpp:drawElement",
+      "target": "class:17-面剔除/gpu/raster.h:Raster",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "function:17-面剔除/gpu/shader/defaultShader.cpp:vertexShader",
+      "target": "file:17-面剔除/math/mathFunctions.h",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "function:17-面剔除/gpu/clipper.cpp:cullFace",
+      "target": "file:17-面剔除/math/vector.h",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "function:17-面剔除/gpu/clipper.cpp:sutherlandHodgman",
+      "target": "file:17-面剔除/math/vector.h",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "class:17-面剔除/gpu/clipper.h:Clipper",
+      "target": "class:17-面剔除/gpu/dataStructures.h:VsOutput",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "class:17-面剔除/gpu/gpu.h:GPU",
+      "target": "class:17-面剔除/gpu/clipper.h:Clipper",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "class:17-面剔除/gpu/gpu.h:GPU",
+      "target": "class:17-面剔除/gpu/raster.h:Raster",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "class:17-面剔除/gpu/gpu.h:GPU",
+      "target": "class:17-面剔除/gpu/shader.h:Shader",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:17-面剔除/application/image.h",
+      "target": "class:17-面剔除/application/image.h:Image",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:17-面剔除/application/image.h",
+      "target": "function:17-面剔除/application/image.cpp:destroyImage",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:17-面剔除/gpu/clipper.h",
+      "target": "class:17-面剔除/gpu/clipper.h:Clipper",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:17-面剔除/gpu/gpu.h",
+      "target": "class:17-面剔除/gpu/gpu.h:GPU",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:17-面剔除/gpu/shader.h",
+      "target": "class:17-面剔除/gpu/shader.h:Shader",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:17-面剔除/gpu/shader/defaultShader.h",
+      "target": "class:17-面剔除/gpu/shader/defaultShader.h:DefaultShader",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:17-面剔除/gpu/raster.h",
+      "target": "class:17-面剔除/gpu/raster.h:Raster",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

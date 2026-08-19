@@ -1,0 +1,484 @@
+{
+  "batchIndex": 14,
+  "files": [
+    {
+      "path": "23-光照/src/application/application.cpp",
+      "language": "cpp",
+      "sizeLines": 53,
+      "fileCategory": "code"
+    },
+    {
+      "path": "23-光照/src/application/application.h",
+      "language": "c",
+      "sizeLines": 35,
+      "fileCategory": "code"
+    },
+    {
+      "path": "23-光照/src/application/camera.cpp",
+      "language": "cpp",
+      "sizeLines": 139,
+      "fileCategory": "code"
+    },
+    {
+      "path": "23-光照/src/application/camera.h",
+      "language": "c",
+      "sizeLines": 62,
+      "fileCategory": "code"
+    },
+    {
+      "path": "23-光照/src/application/image.cpp",
+      "language": "cpp",
+      "sizeLines": 56,
+      "fileCategory": "code"
+    },
+    {
+      "path": "23-光照/src/application/image.h",
+      "language": "c",
+      "sizeLines": 15,
+      "fileCategory": "code"
+    },
+    {
+      "path": "23-光照/src/application/stb_image.h",
+      "language": "c",
+      "sizeLines": 7762,
+      "fileCategory": "code"
+    },
+    {
+      "path": "23-光照/src/global/base.h",
+      "language": "c",
+      "sizeLines": 68,
+      "fileCategory": "code"
+    },
+    {
+      "path": "23-光照/src/gpu/bufferObject.cpp",
+      "language": "cpp",
+      "sizeLines": 32,
+      "fileCategory": "code"
+    },
+    {
+      "path": "23-光照/src/gpu/bufferObject.h",
+      "language": "c",
+      "sizeLines": 17,
+      "fileCategory": "code"
+    },
+    {
+      "path": "23-光照/src/gpu/clipper.cpp",
+      "language": "cpp",
+      "sizeLines": 180,
+      "fileCategory": "code"
+    },
+    {
+      "path": "23-光照/src/gpu/clipper.h",
+      "language": "c",
+      "sizeLines": 21,
+      "fileCategory": "code"
+    },
+    {
+      "path": "23-光照/src/gpu/dataStructures.h",
+      "language": "c",
+      "sizeLines": 57,
+      "fileCategory": "code"
+    },
+    {
+      "path": "23-光照/src/gpu/frameBuffer.cpp",
+      "language": "cpp",
+      "sizeLines": 29,
+      "fileCategory": "code"
+    },
+    {
+      "path": "23-光照/src/gpu/frameBuffer.h",
+      "language": "c",
+      "sizeLines": 18,
+      "fileCategory": "code"
+    },
+    {
+      "path": "23-光照/src/gpu/gpu.cpp",
+      "language": "cpp",
+      "sizeLines": 497,
+      "fileCategory": "code"
+    },
+    {
+      "path": "23-光照/src/gpu/gpu.h",
+      "language": "c",
+      "sizeLines": 111,
+      "fileCategory": "code"
+    },
+    {
+      "path": "23-光照/src/gpu/raster.cpp",
+      "language": "cpp",
+      "sizeLines": 192,
+      "fileCategory": "code"
+    },
+    {
+      "path": "23-光照/src/gpu/raster.h",
+      "language": "c",
+      "sizeLines": 37,
+      "fileCategory": "code"
+    },
+    {
+      "path": "23-光照/src/gpu/shader.cpp",
+      "language": "cpp",
+      "sizeLines": 39,
+      "fileCategory": "code"
+    }
+  ],
+  "batchImportData": {
+    "23-光照/src/application/application.cpp": [
+      "23-光照/src/application/application.h"
+    ],
+    "23-光照/src/application/application.h": [
+      "23-光照/src/application/camera.h",
+      "23-光照/src/global/base.h"
+    ],
+    "23-光照/src/application/camera.cpp": [
+      "23-光照/src/application/camera.h"
+    ],
+    "23-光照/src/application/camera.h": [
+      "23-光照/src/global/base.h",
+      "23-光照/src/math/math.h"
+    ],
+    "23-光照/src/application/image.cpp": [
+      "23-光照/src/application/image.h",
+      "23-光照/src/application/stb_image.h"
+    ],
+    "23-光照/src/application/image.h": [
+      "23-光照/src/global/base.h"
+    ],
+    "23-光照/src/application/stb_image.h": [],
+    "23-光照/src/global/base.h": [],
+    "23-光照/src/gpu/bufferObject.cpp": [
+      "23-光照/src/gpu/bufferObject.h"
+    ],
+    "23-光照/src/gpu/bufferObject.h": [
+      "23-光照/src/global/base.h"
+    ],
+    "23-光照/src/gpu/clipper.cpp": [
+      "23-光照/src/gpu/clipper.h",
+      "23-光照/src/math/math.h"
+    ],
+    "23-光照/src/gpu/clipper.h": [
+      "23-光照/src/gpu/dataStructures.h"
+    ],
+    "23-光照/src/gpu/dataStructures.h": [
+      "23-光照/src/global/base.h",
+      "23-光照/src/math/math.h"
+    ],
+    "23-光照/src/gpu/frameBuffer.cpp": [
+      "23-光照/src/gpu/frameBuffer.h"
+    ],
+    "23-光照/src/gpu/frameBuffer.h": [
+      "23-光照/src/global/base.h"
+    ],
+    "23-光照/src/gpu/gpu.cpp": [
+      "23-光照/src/gpu/clipper.h",
+      "23-光照/src/gpu/gpu.h",
+      "23-光照/src/gpu/raster.h"
+    ],
+    "23-光照/src/gpu/gpu.h": [
+      "23-光照/src/global/base.h",
+      "23-光照/src/gpu/bufferObject.h",
+      "23-光照/src/gpu/dataStructures.h",
+      "23-光照/src/gpu/frameBuffer.h",
+      "23-光照/src/gpu/shader.h",
+      "23-光照/src/gpu/texture.h",
+      "23-光照/src/gpu/vao.h",
+      "23-光照/src/math/math.h"
+    ],
+    "23-光照/src/gpu/raster.cpp": [
+      "23-光照/src/gpu/dataStructures.h",
+      "23-光照/src/gpu/raster.h",
+      "23-光照/src/math/math.h"
+    ],
+    "23-光照/src/gpu/raster.h": [
+      "23-光照/src/global/base.h",
+      "23-光照/src/gpu/dataStructures.h"
+    ],
+    "23-光照/src/gpu/shader.cpp": [
+      "23-光照/src/gpu/shader.h"
+    ]
+  },
+  "neighborMap": {
+    "23-光照/src/application/application.h": [
+      {
+        "path": "23-光照/src/main.cpp",
+        "batchIndex": 15,
+        "symbols": [
+          "transform",
+          "render",
+          "resolveAssetPath",
+          "prepare",
+          "main"
+        ]
+      },
+      {
+        "path": "23-光照/src/ui/rendererbridge.cpp",
+        "batchIndex": 15,
+        "symbols": [
+          "RendererBridge",
+          "~RendererBridge",
+          "setViewport",
+          "mousePressed",
+          "mouseReleased",
+          "mouseMoved",
+          "keyPressed",
+          "keyReleased",
+          "tick"
+        ]
+      }
+    ],
+    "23-光照/src/application/camera.h": [
+      {
+        "path": "23-光照/src/math/math.h",
+        "batchIndex": 15,
+        "symbols": []
+      },
+      {
+        "path": "23-光照/src/main.cpp",
+        "batchIndex": 15,
+        "symbols": [
+          "transform",
+          "render",
+          "resolveAssetPath",
+          "prepare",
+          "main"
+        ]
+      }
+    ],
+    "23-光照/src/application/image.h": [
+      {
+        "path": "23-光照/src/main.cpp",
+        "batchIndex": 15,
+        "symbols": [
+          "transform",
+          "render",
+          "resolveAssetPath",
+          "prepare",
+          "main"
+        ]
+      }
+    ],
+    "23-光照/src/global/base.h": [
+      {
+        "path": "23-光照/src/gpu/shader.h",
+        "batchIndex": 15,
+        "symbols": [
+          "Shader",
+          "~Shader",
+          "vertexShader",
+          "fragmentShader",
+          "getVector",
+          "vectorToRGBA",
+          "Shader"
+        ]
+      },
+      {
+        "path": "23-光照/src/gpu/texture.h",
+        "batchIndex": 15,
+        "symbols": [
+          "setBufferData",
+          "getColor",
+          "setParameter",
+          "Texture"
+        ]
+      },
+      {
+        "path": "23-光照/src/gpu/vao.h",
+        "batchIndex": 15,
+        "symbols": [
+          "set",
+          "getBindingMap",
+          "print",
+          "VertexArrayObject"
+        ]
+      },
+      {
+        "path": "23-光照/src/math/mathFunctions.h",
+        "batchIndex": 15,
+        "symbols": []
+      },
+      {
+        "path": "23-光照/src/ui/rendererbridge.cpp",
+        "batchIndex": 15,
+        "symbols": [
+          "RendererBridge",
+          "~RendererBridge",
+          "setViewport",
+          "mousePressed",
+          "mouseReleased",
+          "mouseMoved",
+          "keyPressed",
+          "keyReleased",
+          "tick"
+        ]
+      }
+    ],
+    "23-光照/src/gpu/bufferObject.h": [
+      {
+        "path": "23-光照/src/gpu/shader.h",
+        "batchIndex": 15,
+        "symbols": [
+          "Shader",
+          "~Shader",
+          "vertexShader",
+          "fragmentShader",
+          "getVector",
+          "vectorToRGBA",
+          "Shader"
+        ]
+      }
+    ],
+    "23-光照/src/gpu/clipper.cpp": [
+      {
+        "path": "23-光照/src/math/math.h",
+        "batchIndex": 15,
+        "symbols": []
+      }
+    ],
+    "23-光照/src/gpu/dataStructures.h": [
+      {
+        "path": "23-光照/src/math/math.h",
+        "batchIndex": 15,
+        "symbols": []
+      },
+      {
+        "path": "23-光照/src/gpu/shader.h",
+        "batchIndex": 15,
+        "symbols": [
+          "Shader",
+          "~Shader",
+          "vertexShader",
+          "fragmentShader",
+          "getVector",
+          "vectorToRGBA",
+          "Shader"
+        ]
+      },
+      {
+        "path": "23-光照/src/gpu/vao.h",
+        "batchIndex": 15,
+        "symbols": [
+          "set",
+          "getBindingMap",
+          "print",
+          "VertexArrayObject"
+        ]
+      },
+      {
+        "path": "23-光照/src/main.cpp",
+        "batchIndex": 15,
+        "symbols": [
+          "transform",
+          "render",
+          "resolveAssetPath",
+          "prepare",
+          "main"
+        ]
+      }
+    ],
+    "23-光照/src/gpu/frameBuffer.h": [
+      {
+        "path": "23-光照/src/ui/rendererbridge.cpp",
+        "batchIndex": 15,
+        "symbols": [
+          "RendererBridge",
+          "~RendererBridge",
+          "setViewport",
+          "mousePressed",
+          "mouseReleased",
+          "mouseMoved",
+          "keyPressed",
+          "keyReleased",
+          "tick"
+        ]
+      }
+    ],
+    "23-光照/src/gpu/gpu.h": [
+      {
+        "path": "23-光照/src/gpu/shader.h",
+        "batchIndex": 15,
+        "symbols": [
+          "Shader",
+          "~Shader",
+          "vertexShader",
+          "fragmentShader",
+          "getVector",
+          "vectorToRGBA",
+          "Shader"
+        ]
+      },
+      {
+        "path": "23-光照/src/gpu/texture.h",
+        "batchIndex": 15,
+        "symbols": [
+          "setBufferData",
+          "getColor",
+          "setParameter",
+          "Texture"
+        ]
+      },
+      {
+        "path": "23-光照/src/gpu/vao.h",
+        "batchIndex": 15,
+        "symbols": [
+          "set",
+          "getBindingMap",
+          "print",
+          "VertexArrayObject"
+        ]
+      },
+      {
+        "path": "23-光照/src/math/math.h",
+        "batchIndex": 15,
+        "symbols": []
+      },
+      {
+        "path": "23-光照/src/main.cpp",
+        "batchIndex": 15,
+        "symbols": [
+          "transform",
+          "render",
+          "resolveAssetPath",
+          "prepare",
+          "main"
+        ]
+      },
+      {
+        "path": "23-光照/src/ui/rendererbridge.cpp",
+        "batchIndex": 15,
+        "symbols": [
+          "RendererBridge",
+          "~RendererBridge",
+          "setViewport",
+          "mousePressed",
+          "mouseReleased",
+          "mouseMoved",
+          "keyPressed",
+          "keyReleased",
+          "tick"
+        ]
+      }
+    ],
+    "23-光照/src/gpu/raster.cpp": [
+      {
+        "path": "23-光照/src/math/math.h",
+        "batchIndex": 15,
+        "symbols": []
+      }
+    ],
+    "23-光照/src/gpu/shader.cpp": [
+      {
+        "path": "23-光照/src/gpu/shader.h",
+        "batchIndex": 15,
+        "symbols": [
+          "Shader",
+          "~Shader",
+          "vertexShader",
+          "fragmentShader",
+          "getVector",
+          "vectorToRGBA",
+          "Shader"
+        ]
+      }
+    ]
+  }
+}

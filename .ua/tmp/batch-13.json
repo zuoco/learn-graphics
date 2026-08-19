@@ -1,0 +1,646 @@
+{
+  "batchIndex": 13,
+  "files": [
+    {
+      "path": "24-模型/gpu/shader.cpp",
+      "language": "cpp",
+      "sizeLines": 39,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/gpu/shader.h",
+      "language": "c",
+      "sizeLines": 56,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/gpu/shader/defaultShader.cpp",
+      "language": "cpp",
+      "sizeLines": 35,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/gpu/shader/defaultShader.h",
+      "language": "c",
+      "sizeLines": 17,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/gpu/shader/lightShader.cpp",
+      "language": "cpp",
+      "sizeLines": 64,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/gpu/shader/lightShader.h",
+      "language": "c",
+      "sizeLines": 31,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/gpu/shader/textureShader.cpp",
+      "language": "cpp",
+      "sizeLines": 41,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/gpu/shader/textureShader.h",
+      "language": "c",
+      "sizeLines": 19,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/gpu/texture.cpp",
+      "language": "cpp",
+      "sizeLines": 136,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/gpu/texture.h",
+      "language": "c",
+      "sizeLines": 28,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/gpu/vao.cpp",
+      "language": "cpp",
+      "sizeLines": 31,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/gpu/vao.h",
+      "language": "c",
+      "sizeLines": 19,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/main.cpp",
+      "language": "cpp",
+      "sizeLines": 167,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/math/math.h",
+      "language": "c",
+      "sizeLines": 4,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/math/mathFunctions.h",
+      "language": "c",
+      "sizeLines": 556,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/math/matrix.h",
+      "language": "c",
+      "sizeLines": 211,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/math/vector.h",
+      "language": "c",
+      "sizeLines": 327,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/ui/frameview.cpp",
+      "language": "cpp",
+      "sizeLines": 40,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/ui/frameview.h",
+      "language": "c",
+      "sizeLines": 34,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/ui/rendererbridge.cpp",
+      "language": "cpp",
+      "sizeLines": 171,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/ui/rendererbridge.h",
+      "language": "c",
+      "sizeLines": 72,
+      "fileCategory": "code"
+    }
+  ],
+  "batchImportData": {
+    "24-模型/gpu/shader.cpp": [
+      "24-模型/gpu/shader.h"
+    ],
+    "24-模型/gpu/shader.h": [
+      "24-模型/global/base.h",
+      "24-模型/gpu/bufferObject.h",
+      "24-模型/gpu/dataStructures.h",
+      "24-模型/gpu/texture.h"
+    ],
+    "24-模型/gpu/shader/defaultShader.cpp": [
+      "24-模型/gpu/shader/defaultShader.h"
+    ],
+    "24-模型/gpu/shader/defaultShader.h": [
+      "24-模型/gpu/shader.h",
+      "24-模型/math/math.h"
+    ],
+    "24-模型/gpu/shader/lightShader.cpp": [
+      "24-模型/gpu/shader/lightShader.h"
+    ],
+    "24-模型/gpu/shader/lightShader.h": [
+      "24-模型/gpu/shader.h",
+      "24-模型/math/math.h"
+    ],
+    "24-模型/gpu/shader/textureShader.cpp": [
+      "24-模型/gpu/shader/textureShader.h"
+    ],
+    "24-模型/gpu/shader/textureShader.h": [
+      "24-模型/gpu/shader.h",
+      "24-模型/math/math.h"
+    ],
+    "24-模型/gpu/texture.cpp": [
+      "24-模型/gpu/texture.h",
+      "24-模型/math/math.h"
+    ],
+    "24-模型/gpu/texture.h": [
+      "24-模型/global/base.h",
+      "24-模型/math/math.h"
+    ],
+    "24-模型/gpu/vao.cpp": [
+      "24-模型/gpu/vao.h"
+    ],
+    "24-模型/gpu/vao.h": [
+      "24-模型/global/base.h",
+      "24-模型/gpu/dataStructures.h"
+    ],
+    "24-模型/main.cpp": [
+      "24-模型/application/application.h",
+      "24-模型/application/camera.h",
+      "24-模型/application/image.h",
+      "24-模型/application/model.h",
+      "24-模型/gpu/dataStructures.h",
+      "24-模型/gpu/gpu.h",
+      "24-模型/gpu/shader/lightShader.h",
+      "24-模型/ui/rendererbridge.h"
+    ],
+    "24-模型/math/math.h": [
+      "24-模型/math/mathFunctions.h",
+      "24-模型/math/matrix.h",
+      "24-模型/math/vector.h"
+    ],
+    "24-模型/math/mathFunctions.h": [
+      "24-模型/global/base.h",
+      "24-模型/math/matrix.h",
+      "24-模型/math/vector.h"
+    ],
+    "24-模型/math/matrix.h": [
+      "24-模型/math/vector.h"
+    ],
+    "24-模型/math/vector.h": [],
+    "24-模型/ui/frameview.cpp": [
+      "24-模型/ui/frameview.h"
+    ],
+    "24-模型/ui/frameview.h": [],
+    "24-模型/ui/rendererbridge.cpp": [
+      "24-模型/application/application.h",
+      "24-模型/global/base.h",
+      "24-模型/gpu/frameBuffer.h",
+      "24-模型/gpu/gpu.h",
+      "24-模型/ui/frameview.h",
+      "24-模型/ui/rendererbridge.h"
+    ],
+    "24-模型/ui/rendererbridge.h": []
+  },
+  "neighborMap": {
+    "24-模型/gpu/shader.h": [
+      {
+        "path": "24-模型/global/base.h",
+        "batchIndex": 12,
+        "symbols": [
+          "RGBA",
+          "RGBA"
+        ]
+      },
+      {
+        "path": "24-模型/gpu/bufferObject.h",
+        "batchIndex": 12,
+        "symbols": [
+          "BufferObject",
+          "setBufferData",
+          "getSize",
+          "BufferObject"
+        ]
+      },
+      {
+        "path": "24-模型/gpu/dataStructures.h",
+        "batchIndex": 12,
+        "symbols": [
+          "BindingDescription",
+          "VsOutput",
+          "FsOutput"
+        ]
+      },
+      {
+        "path": "24-模型/gpu/gpu.h",
+        "batchIndex": 12,
+        "symbols": [
+          "initSurface",
+          "clear",
+          "printVAO",
+          "genBuffer",
+          "deleteBuffer",
+          "bindBuffer",
+          "bufferData",
+          "genVertexArray",
+          "deleteVertexArray",
+          "bindVertexArray",
+          "vertexAttributePointer",
+          "useProgram",
+          "enable",
+          "disable",
+          "frontFace",
+          "cullFace",
+          "depthFunc",
+          "depthWrite",
+          "genTexture",
+          "deleteTexture",
+          "bindTexture",
+          "texImage2D",
+          "texParameter",
+          "drawElement",
+          "GPU"
+        ]
+      }
+    ],
+    "24-模型/gpu/shader/lightShader.h": [
+      {
+        "path": "24-模型/application/model.h",
+        "batchIndex": 12,
+        "symbols": [
+          "Vertex",
+          "Model",
+          "addChild",
+          "draw",
+          "Mesh",
+          "read",
+          "draw",
+          "setModelMatrix",
+          "Model"
+        ]
+      }
+    ],
+    "24-模型/gpu/texture.h": [
+      {
+        "path": "24-模型/global/base.h",
+        "batchIndex": 12,
+        "symbols": [
+          "RGBA",
+          "RGBA"
+        ]
+      },
+      {
+        "path": "24-模型/gpu/gpu.h",
+        "batchIndex": 12,
+        "symbols": [
+          "initSurface",
+          "clear",
+          "printVAO",
+          "genBuffer",
+          "deleteBuffer",
+          "bindBuffer",
+          "bufferData",
+          "genVertexArray",
+          "deleteVertexArray",
+          "bindVertexArray",
+          "vertexAttributePointer",
+          "useProgram",
+          "enable",
+          "disable",
+          "frontFace",
+          "cullFace",
+          "depthFunc",
+          "depthWrite",
+          "genTexture",
+          "deleteTexture",
+          "bindTexture",
+          "texImage2D",
+          "texParameter",
+          "drawElement",
+          "GPU"
+        ]
+      }
+    ],
+    "24-模型/gpu/vao.h": [
+      {
+        "path": "24-模型/global/base.h",
+        "batchIndex": 12,
+        "symbols": [
+          "RGBA",
+          "RGBA"
+        ]
+      },
+      {
+        "path": "24-模型/gpu/dataStructures.h",
+        "batchIndex": 12,
+        "symbols": [
+          "BindingDescription",
+          "VsOutput",
+          "FsOutput"
+        ]
+      },
+      {
+        "path": "24-模型/gpu/gpu.h",
+        "batchIndex": 12,
+        "symbols": [
+          "initSurface",
+          "clear",
+          "printVAO",
+          "genBuffer",
+          "deleteBuffer",
+          "bindBuffer",
+          "bufferData",
+          "genVertexArray",
+          "deleteVertexArray",
+          "bindVertexArray",
+          "vertexAttributePointer",
+          "useProgram",
+          "enable",
+          "disable",
+          "frontFace",
+          "cullFace",
+          "depthFunc",
+          "depthWrite",
+          "genTexture",
+          "deleteTexture",
+          "bindTexture",
+          "texImage2D",
+          "texParameter",
+          "drawElement",
+          "GPU"
+        ]
+      }
+    ],
+    "24-模型/main.cpp": [
+      {
+        "path": "24-模型/application/application.h",
+        "batchIndex": 12,
+        "symbols": [
+          "setCamera",
+          "onKeyDown",
+          "onKeyUp",
+          "onMouseDown",
+          "onMouseUp",
+          "onMouseMove",
+          "Application"
+        ]
+      },
+      {
+        "path": "24-模型/application/camera.h",
+        "batchIndex": 12,
+        "symbols": [
+          "onMouseDown",
+          "onMouseUp",
+          "onMouseMove",
+          "onKeyDown",
+          "onKeyUp",
+          "update",
+          "getViewMatrix",
+          "getProjectionMatrix",
+          "Camera"
+        ]
+      },
+      {
+        "path": "24-模型/application/image.h",
+        "batchIndex": 12,
+        "symbols": [
+          "destroyImage",
+          "Image"
+        ]
+      },
+      {
+        "path": "24-模型/application/model.h",
+        "batchIndex": 12,
+        "symbols": [
+          "Vertex",
+          "Model",
+          "addChild",
+          "draw",
+          "Mesh",
+          "read",
+          "draw",
+          "setModelMatrix",
+          "Model"
+        ]
+      },
+      {
+        "path": "24-模型/gpu/dataStructures.h",
+        "batchIndex": 12,
+        "symbols": [
+          "BindingDescription",
+          "VsOutput",
+          "FsOutput"
+        ]
+      },
+      {
+        "path": "24-模型/gpu/gpu.h",
+        "batchIndex": 12,
+        "symbols": [
+          "initSurface",
+          "clear",
+          "printVAO",
+          "genBuffer",
+          "deleteBuffer",
+          "bindBuffer",
+          "bufferData",
+          "genVertexArray",
+          "deleteVertexArray",
+          "bindVertexArray",
+          "vertexAttributePointer",
+          "useProgram",
+          "enable",
+          "disable",
+          "frontFace",
+          "cullFace",
+          "depthFunc",
+          "depthWrite",
+          "genTexture",
+          "deleteTexture",
+          "bindTexture",
+          "texImage2D",
+          "texParameter",
+          "drawElement",
+          "GPU"
+        ]
+      }
+    ],
+    "24-模型/math/math.h": [
+      {
+        "path": "24-模型/application/camera.h",
+        "batchIndex": 12,
+        "symbols": [
+          "onMouseDown",
+          "onMouseUp",
+          "onMouseMove",
+          "onKeyDown",
+          "onKeyUp",
+          "update",
+          "getViewMatrix",
+          "getProjectionMatrix",
+          "Camera"
+        ]
+      },
+      {
+        "path": "24-模型/application/model.h",
+        "batchIndex": 12,
+        "symbols": [
+          "Vertex",
+          "Model",
+          "addChild",
+          "draw",
+          "Mesh",
+          "read",
+          "draw",
+          "setModelMatrix",
+          "Model"
+        ]
+      },
+      {
+        "path": "24-模型/gpu/clipper.cpp",
+        "batchIndex": 12,
+        "symbols": [
+          "doClipSpace",
+          "sutherlandHodgman",
+          "inside",
+          "intersect",
+          "cullFace"
+        ]
+      },
+      {
+        "path": "24-模型/gpu/dataStructures.h",
+        "batchIndex": 12,
+        "symbols": [
+          "BindingDescription",
+          "VsOutput",
+          "FsOutput"
+        ]
+      },
+      {
+        "path": "24-模型/gpu/gpu.h",
+        "batchIndex": 12,
+        "symbols": [
+          "initSurface",
+          "clear",
+          "printVAO",
+          "genBuffer",
+          "deleteBuffer",
+          "bindBuffer",
+          "bufferData",
+          "genVertexArray",
+          "deleteVertexArray",
+          "bindVertexArray",
+          "vertexAttributePointer",
+          "useProgram",
+          "enable",
+          "disable",
+          "frontFace",
+          "cullFace",
+          "depthFunc",
+          "depthWrite",
+          "genTexture",
+          "deleteTexture",
+          "bindTexture",
+          "texImage2D",
+          "texParameter",
+          "drawElement",
+          "GPU"
+        ]
+      },
+      {
+        "path": "24-模型/gpu/raster.cpp",
+        "batchIndex": 12,
+        "symbols": [
+          "Raster",
+          "~Raster",
+          "rasterize",
+          "rasterizeLine",
+          "interpolantLine",
+          "rasterizeTriangle",
+          "interpolantTriangle"
+        ]
+      }
+    ],
+    "24-模型/math/mathFunctions.h": [
+      {
+        "path": "24-模型/global/base.h",
+        "batchIndex": 12,
+        "symbols": [
+          "RGBA",
+          "RGBA"
+        ]
+      }
+    ],
+    "24-模型/ui/rendererbridge.cpp": [
+      {
+        "path": "24-模型/application/application.h",
+        "batchIndex": 12,
+        "symbols": [
+          "setCamera",
+          "onKeyDown",
+          "onKeyUp",
+          "onMouseDown",
+          "onMouseUp",
+          "onMouseMove",
+          "Application"
+        ]
+      },
+      {
+        "path": "24-模型/global/base.h",
+        "batchIndex": 12,
+        "symbols": [
+          "RGBA",
+          "RGBA"
+        ]
+      },
+      {
+        "path": "24-模型/gpu/frameBuffer.h",
+        "batchIndex": 12,
+        "symbols": [
+          "FrameBuffer",
+          "FrameBuffer"
+        ]
+      },
+      {
+        "path": "24-模型/gpu/gpu.h",
+        "batchIndex": 12,
+        "symbols": [
+          "initSurface",
+          "clear",
+          "printVAO",
+          "genBuffer",
+          "deleteBuffer",
+          "bindBuffer",
+          "bufferData",
+          "genVertexArray",
+          "deleteVertexArray",
+          "bindVertexArray",
+          "vertexAttributePointer",
+          "useProgram",
+          "enable",
+          "disable",
+          "frontFace",
+          "cullFace",
+          "depthFunc",
+          "depthWrite",
+          "genTexture",
+          "deleteTexture",
+          "bindTexture",
+          "texImage2D",
+          "texParameter",
+          "drawElement",
+          "GPU"
+        ]
+      }
+    ]
+  }
+}

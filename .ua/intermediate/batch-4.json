@@ -1,0 +1,991 @@
+{
+  "nodes": [
+    {
+      "id": "file:15-裁剪/application/application.cpp",
+      "type": "file",
+      "name": "application.cpp",
+      "filePath": "15-裁剪/application/application.cpp",
+      "summary": "Application 类的构造函数和析构函数实现文件，负责窗口应用的初始化与清理。",
+      "tags": ["entry-point", "service", "singleton"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:15-裁剪/application/application.h",
+      "type": "file",
+      "name": "application.h",
+      "filePath": "15-裁剪/application/application.h",
+      "summary": "Application 窗口应用类的头文件，采用单例模式管理应用实例，提供窗口宽高获取接口。",
+      "tags": ["singleton", "service", "type-definition"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:15-裁剪/application/image.cpp",
+      "type": "file",
+      "name": "image.cpp",
+      "filePath": "15-裁剪/application/image.cpp",
+      "summary": "Image 类的实现文件，负责从文件加载图片数据并管理像素内存，封装了 stb_image 的加载功能。",
+      "tags": ["utility", "data-model", "image-loading"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:15-裁剪/application/image.h",
+      "type": "file",
+      "name": "image.h",
+      "filePath": "15-裁剪/application/image.h",
+      "summary": "Image 图像类的头文件，存储图片的宽高和像素数据，提供创建和销毁接口。",
+      "tags": ["type-definition", "data-model", "image-loading"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:15-裁剪/application/stb_image.h",
+      "type": "file",
+      "name": "stb_image.h",
+      "filePath": "15-裁剪/application/stb_image.h",
+      "summary": "第三方单头文件图像加载库 stb_image，支持 JPEG、PNG、BMP、GIF、TGA 等多种格式的解码，本项目用于加载纹理图片。",
+      "tags": ["utility", "third-party", "image-loading"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:15-裁剪/global/base.h",
+      "type": "file",
+      "name": "base.h",
+      "filePath": "15-裁剪/global/base.h",
+      "summary": "全局基础定义头文件，定义了 RGBA 颜色结构体、常用数学宏（PI、DEG2RAD）、缓冲区类型和绘制模式枚举常量。",
+      "tags": ["type-definition", "utility", "global-config"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:15-裁剪/gpu/bufferObject.cpp",
+      "type": "file",
+      "name": "bufferObject.cpp",
+      "filePath": "15-裁剪/gpu/bufferObject.cpp",
+      "summary": "BufferObject 缓冲区对象的实现，管理 GPU 顶点和索引数据的内存分配、拷贝与查询。",
+      "tags": ["service", "gpu", "data-model"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:15-裁剪/gpu/bufferObject.h",
+      "type": "file",
+      "name": "bufferObject.h",
+      "filePath": "15-裁剪/gpu/bufferObject.h",
+      "summary": "BufferObject 缓冲区对象的头文件，定义了 VBO/EBO 的数据存储接口，支持 setBufferData 和 getSize 操作。",
+      "tags": ["type-definition", "gpu", "data-model"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:15-裁剪/gpu/clipper.cpp",
+      "type": "file",
+      "name": "clipper.cpp",
+      "filePath": "15-裁剪/gpu/clipper.cpp",
+      "summary": "裁剪器的核心实现，包含 Sutherland-Hodgman 多边形裁剪算法，对三角形和线段在裁剪空间中进行7个裁剪平面的裁剪处理。",
+      "tags": ["gpu", "algorithm", "clipping"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:15-裁剪/gpu/clipper.h",
+      "type": "file",
+      "name": "clipper.h",
+      "filePath": "15-裁剪/gpu/clipper.h",
+      "summary": "Clipper 裁剪器类的头文件，定义了裁剪空间裁剪接口，封装了 Sutherland-Hodgman 算法所需的判内和求交辅助函数。",
+      "tags": ["type-definition", "gpu", "algorithm"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:15-裁剪/gpu/dataStructures.h",
+      "type": "file",
+      "name": "dataStructures.h",
+      "filePath": "15-裁剪/gpu/dataStructures.h",
+      "summary": "GPU 管线核心数据结构定义，包括顶点绑定描述 BindingDescription、顶点着色器输出 VsOutput 和片段着色器输出 FsOutput。",
+      "tags": ["type-definition", "gpu", "data-model"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:15-裁剪/gpu/frameBuffer.cpp",
+      "type": "file",
+      "name": "frameBuffer.cpp",
+      "filePath": "15-裁剪/gpu/frameBuffer.cpp",
+      "summary": "FrameBuffer 帧缓冲区的实现，负责分配和管理颜色缓冲区的内存。",
+      "tags": ["service", "gpu", "rendering"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:15-裁剪/gpu/frameBuffer.h",
+      "type": "file",
+      "name": "frameBuffer.h",
+      "filePath": "15-裁剪/gpu/frameBuffer.h",
+      "summary": "FrameBuffer 帧缓冲区类的头文件，存储宽高和 RGBA 颜色缓冲区指针。",
+      "tags": ["type-definition", "gpu", "rendering"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:15-裁剪/gpu/gpu.cpp",
+      "type": "file",
+      "name": "gpu.cpp",
+      "filePath": "15-裁剪/gpu/gpu.cpp",
+      "summary": "软件 GPU 的核心实现，模拟 OpenGL ES 图形管线，包含顶点着色、裁剪、透视除法、屏幕映射、光栅化和片段着色的完整渲染流程。",
+      "tags": ["gpu", "rendering", "service"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:15-裁剪/gpu/gpu.h",
+      "type": "file",
+      "name": "gpu.h",
+      "filePath": "15-裁剪/gpu/gpu.h",
+      "summary": "GPU 类的头文件，采用单例模式，提供模拟 OpenGL ES 的完整 API 接口，包括缓冲区管理、VAO 管理、着色器绑定和绘制调用。",
+      "tags": ["type-definition", "gpu", "singleton", "api-handler"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:15-裁剪/gpu/raster.cpp",
+      "type": "file",
+      "name": "raster.cpp",
+      "filePath": "15-裁剪/gpu/raster.cpp",
+      "summary": "光栅化器的实现，包含 Bresenham 直线光栅化和三角形扫描线光栅化算法，支持顶点属性的线性插值。",
+      "tags": ["gpu", "algorithm", "rasterization"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:15-裁剪/gpu/raster.h",
+      "type": "file",
+      "name": "raster.h",
+      "filePath": "15-裁剪/gpu/raster.h",
+      "summary": "Raster 光栅化器类的头文件，定义了线段和三角形的光栅化接口及其属性插值辅助函数。",
+      "tags": ["type-definition", "gpu", "algorithm"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:15-裁剪/gpu/shader.cpp",
+      "type": "file",
+      "name": "shader.cpp",
+      "filePath": "15-裁剪/gpu/shader.cpp",
+      "summary": "Shader 基类的实现，提供从缓冲区读取顶点属性向量的辅助函数 getVector。",
+      "tags": ["utility", "gpu", "shader"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:15-裁剪/gpu/shader.h",
+      "type": "file",
+      "name": "shader.h",
+      "filePath": "15-裁剪/gpu/shader.h",
+      "summary": "Shader 着色器基类的头文件，定义了顶点着色器和片段着色器的虚函数接口，以及向量与 RGBA 的转换工具函数。",
+      "tags": ["type-definition", "gpu", "shader", "factory"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:15-裁剪/gpu/shader/defaultShader.cpp",
+      "type": "file",
+      "name": "defaultShader.cpp",
+      "filePath": "15-裁剪/gpu/shader/defaultShader.cpp",
+      "summary": "默认着色器的实现，顶点着色器应用 MVP 矩阵变换，片段着色器将插值颜色转换为 RGBA 像素值。",
+      "tags": ["gpu", "shader", "rendering"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:15-裁剪/gpu/shader/defaultShader.h",
+      "type": "file",
+      "name": "defaultShader.h",
+      "filePath": "15-裁剪/gpu/shader/defaultShader.h",
+      "summary": "DefaultShader 默认着色器的头文件，继承自 Shader 基类，包含模型、视图和投影矩阵成员。",
+      "tags": ["type-definition", "gpu", "shader"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:15-裁剪/gpu/vao.cpp",
+      "type": "file",
+      "name": "vao.cpp",
+      "filePath": "15-裁剪/gpu/vao.cpp",
+      "summary": "VertexArrayObject 顶点数组对象的实现，管理顶点属性绑定映射表的设置、查询和调试输出。",
+      "tags": ["service", "gpu", "data-model"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:15-裁剪/gpu/vao.h",
+      "type": "file",
+      "name": "vao.h",
+      "filePath": "15-裁剪/gpu/vao.h",
+      "summary": "VertexArrayObject 顶点数组对象的头文件，存储 binding -> BindingDescription 的映射关系。",
+      "tags": ["type-definition", "gpu", "data-model"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:15-裁剪/main.cpp",
+      "type": "file",
+      "name": "main.cpp",
+      "filePath": "15-裁剪/main.cpp",
+      "summary": "应用程序入口，初始化软件 GPU 渲染表面，设置三角形的顶点位置、颜色和 UV 数据，通过 Slint UI 框架实现定时渲染循环。",
+      "tags": ["entry-point", "rendering", "demo"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:15-裁剪/math/math.h",
+      "type": "file",
+      "name": "math.h",
+      "filePath": "15-裁剪/math/math.h",
+      "summary": "数学库统一入口头文件，聚合包含 mathFunctions.h、matrix.h 和 vector.h 三个子模块。",
+      "tags": ["barrel", "math", "utility"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:15-裁剪/math/mathFunctions.h",
+      "type": "file",
+      "name": "mathFunctions.h",
+      "filePath": "15-裁剪/math/mathFunctions.h",
+      "summary": "数学函数库，提供标量、向量和颜色的线性插值 lerp，以及矩阵变换（平移、旋转、缩放、透视投影、屏幕映射）和矩阵求逆等核心运算。",
+      "tags": ["utility", "math", "algorithm"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:15-裁剪/math/matrix.h",
+      "type": "file",
+      "name": "matrix.h",
+      "filePath": "15-裁剪/math/matrix.h",
+      "summary": "矩阵模板类定义，实现了 2x2、3x3、4x4 方阵的构造、运算符重载（乘法、加法、标量乘、相等比较）以及矩阵转置功能。",
+      "tags": ["type-definition", "math", "data-model"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:15-裁剪/math/vector.h",
+      "type": "file",
+      "name": "vector.h",
+      "filePath": "15-裁剪/math/vector.h",
+      "summary": "向量模板类定义，实现了 2/3/4 维向量的构造、算术运算、点积、叉积、归一化、长度计算等核心向量运算。",
+      "tags": ["type-definition", "math", "data-model"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:15-裁剪/gpu/gpu.h:GPU",
+      "type": "class",
+      "name": "GPU",
+      "filePath": "15-裁剪/gpu/gpu.h",
+      "lineRange": [12, 73],
+      "summary": "软件 GPU 核心类，单例模式实现，模拟 OpenGL ES 管线的完整 API，包括缓冲区/VAO 管理、着色器绑定、绘制调用，以及内部的顶点着色、裁剪、透视除法和屏幕映射流水线。",
+      "tags": ["gpu", "singleton", "api-handler", "rendering"],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:15-裁剪/gpu/clipper.h:Clipper",
+      "type": "class",
+      "name": "Clipper",
+      "filePath": "15-裁剪/gpu/clipper.h",
+      "lineRange": [3, 67],
+      "summary": "裁剪器类，封装 Sutherland-Hodgman 多边形裁剪算法，对三角形和线段在裁剪空间中进行7个裁剪平面的逐面裁剪。",
+      "tags": ["gpu", "algorithm", "clipping"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:15-裁剪/gpu/raster.h:Raster",
+      "type": "class",
+      "name": "Raster",
+      "filePath": "15-裁剪/gpu/raster.h",
+      "lineRange": [5, 34],
+      "summary": "光栅化器类，实现了 Bresenham 直线光栅化和三角形包围盒扫描线光栅化算法，支持颜色和 UV 坐标的重心坐标插值。",
+      "tags": ["gpu", "algorithm", "rasterization"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:15-裁剪/gpu/shader.h:Shader",
+      "type": "class",
+      "name": "Shader",
+      "filePath": "15-裁剪/gpu/shader.h",
+      "lineRange": [5, 34],
+      "summary": "着色器基类，定义了顶点着色器和片段着色器的虚函数接口，以及从缓冲区读取顶点属性和向量转 RGBA 的工具方法。",
+      "tags": ["type-definition", "gpu", "shader", "factory"],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:15-裁剪/gpu/shader/defaultShader.h:DefaultShader",
+      "type": "class",
+      "name": "DefaultShader",
+      "filePath": "15-裁剪/gpu/shader/defaultShader.h",
+      "lineRange": [6, 21],
+      "summary": "默认着色器实现类，继承自 Shader，顶点着色器应用 MVP 变换，片段着色器输出插值后的 RGBA 颜色。",
+      "tags": ["gpu", "shader", "rendering"],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:15-裁剪/application/application.h:Application",
+      "type": "class",
+      "name": "Application",
+      "filePath": "15-裁剪/application/application.h",
+      "lineRange": [6, 19],
+      "summary": "窗口应用类，单例模式管理应用实例，提供窗口宽高的获取接口。",
+      "tags": ["singleton", "service"],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:15-裁剪/application/image.h:Image",
+      "type": "class",
+      "name": "Image",
+      "filePath": "15-裁剪/application/image.h",
+      "lineRange": [4, 16],
+      "summary": "图像类，存储图片宽高和像素数据指针，封装 stb_image 的图片加载和内存管理。",
+      "tags": ["data-model", "image-loading"],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:15-裁剪/gpu/bufferObject.h:BufferObject",
+      "type": "class",
+      "name": "BufferObject",
+      "filePath": "15-裁剪/gpu/bufferObject.h",
+      "lineRange": [4, 16],
+      "summary": "缓冲区对象类，管理 GPU 顶点/索引数据的内存存储，支持数据设置和大小查询。",
+      "tags": ["data-model", "gpu"],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:15-裁剪/gpu/vao.h:VertexArrayObject",
+      "type": "class",
+      "name": "VertexArrayObject",
+      "filePath": "15-裁剪/gpu/vao.h",
+      "lineRange": [4, 18],
+      "summary": "顶点数组对象类，维护 binding 到 BindingDescription 的映射，描述顶点属性的布局信息。",
+      "tags": ["data-model", "gpu"],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:15-裁剪/gpu/frameBuffer.h:FrameBuffer",
+      "type": "class",
+      "name": "FrameBuffer",
+      "filePath": "15-裁剪/gpu/frameBuffer.h",
+      "lineRange": [4, 13],
+      "summary": "帧缓冲区类，存储渲染目标的宽高和 RGBA 颜色缓冲区内存。",
+      "tags": ["data-model", "gpu", "rendering"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:15-裁剪/gpu/gpu.cpp:drawElement",
+      "type": "function",
+      "name": "drawElement",
+      "filePath": "15-裁剪/gpu/gpu.cpp",
+      "lineRange": [140, 194],
+      "summary": "GPU 绘制调用的核心函数，执行完整的渲染管线：顶点着色 -> 裁剪 -> 透视除法 -> 屏幕映射 -> 光栅化 -> 片段着色 -> 写入帧缓冲。",
+      "tags": ["gpu", "rendering", "api-handler"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:15-裁剪/gpu/gpu.cpp:vertexShaderStage",
+      "type": "function",
+      "name": "vertexShaderStage",
+      "filePath": "15-裁剪/gpu/gpu.cpp",
+      "lineRange": [196, 213],
+      "summary": "顶点着色阶段，遍历索引缓冲，对每个顶点调用着色器的 vertexShader 函数生成变换后的顶点输出。",
+      "tags": ["gpu", "shader", "rendering"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:15-裁剪/gpu/clipper.cpp:doClipSpace",
+      "type": "function",
+      "name": "doClipSpace",
+      "filePath": "15-裁剪/gpu/clipper.cpp",
+      "lineRange": [4, 47],
+      "summary": "裁剪空间裁剪入口函数，根据绘制模式（三角形/线段）将图元分组后逐个调用 Sutherland-Hodgman 算法裁剪。",
+      "tags": ["gpu", "clipping", "algorithm"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:15-裁剪/gpu/clipper.cpp:sutherlandHodgman",
+      "type": "function",
+      "name": "sutherlandHodgman",
+      "filePath": "15-裁剪/gpu/clipper.cpp",
+      "lineRange": [50, 94],
+      "summary": "Sutherland-Hodgman 多边形裁剪算法实现，依次对7个裁剪平面进行逐面裁剪，输出裁剪后的顶点序列。",
+      "tags": ["gpu", "clipping", "algorithm"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:15-裁剪/gpu/raster.cpp:rasterizeLine",
+      "type": "function",
+      "name": "rasterizeLine",
+      "filePath": "15-裁剪/gpu/raster.cpp",
+      "lineRange": [27, 99],
+      "summary": "Bresenham 直线光栅化算法实现，处理任意方向线段的像素化，并在绘制过程中进行颜色和 UV 的线性插值。",
+      "tags": ["gpu", "rasterization", "algorithm"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:15-裁剪/gpu/raster.cpp:rasterizeTriangle",
+      "type": "function",
+      "name": "rasterizeTriangle",
+      "filePath": "15-裁剪/gpu/raster.cpp",
+      "lineRange": [113, 147],
+      "summary": "三角形光栅化算法实现，通过包围盒遍历和叉积判断实现三角形的逐像素填充，使用重心坐标进行属性插值。",
+      "tags": ["gpu", "rasterization", "algorithm"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:15-裁剪/main.cpp:prepare",
+      "type": "function",
+      "name": "prepare",
+      "filePath": "15-裁剪/main.cpp",
+      "lineRange": [52, 105],
+      "summary": "渲染准备函数，创建着色器、设置透视投影矩阵，配置三角形的顶点位置、颜色和 UV 属性到 VBO/VAO。",
+      "tags": ["entry-point", "initialization", "rendering"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:15-裁剪/main.cpp:main",
+      "type": "function",
+      "name": "main",
+      "filePath": "15-裁剪/main.cpp",
+      "lineRange": [107, 130],
+      "summary": "程序入口函数，初始化 GPU 表面，准备渲染资源，创建 Slint UI 窗口并启动 16ms 间隔的定时渲染循环。",
+      "tags": ["entry-point", "rendering"],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:15-裁剪/application/application.cpp",
+      "target": "file:15-裁剪/application/application.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:15-裁剪/application/application.h",
+      "target": "file:15-裁剪/global/base.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:15-裁剪/application/image.cpp",
+      "target": "file:15-裁剪/application/image.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:15-裁剪/application/image.cpp",
+      "target": "file:15-裁剪/application/stb_image.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:15-裁剪/application/image.h",
+      "target": "file:15-裁剪/global/base.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:15-裁剪/gpu/bufferObject.cpp",
+      "target": "file:15-裁剪/gpu/bufferObject.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:15-裁剪/gpu/bufferObject.h",
+      "target": "file:15-裁剪/global/base.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:15-裁剪/gpu/clipper.cpp",
+      "target": "file:15-裁剪/gpu/clipper.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:15-裁剪/gpu/clipper.cpp",
+      "target": "file:15-裁剪/math/math.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:15-裁剪/gpu/clipper.h",
+      "target": "file:15-裁剪/gpu/dataStructures.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:15-裁剪/gpu/dataStructures.h",
+      "target": "file:15-裁剪/global/base.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:15-裁剪/gpu/dataStructures.h",
+      "target": "file:15-裁剪/math/math.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:15-裁剪/gpu/frameBuffer.cpp",
+      "target": "file:15-裁剪/gpu/frameBuffer.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:15-裁剪/gpu/frameBuffer.h",
+      "target": "file:15-裁剪/global/base.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:15-裁剪/gpu/gpu.cpp",
+      "target": "file:15-裁剪/gpu/clipper.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:15-裁剪/gpu/gpu.cpp",
+      "target": "file:15-裁剪/gpu/gpu.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:15-裁剪/gpu/gpu.cpp",
+      "target": "file:15-裁剪/gpu/raster.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:15-裁剪/gpu/gpu.h",
+      "target": "file:15-裁剪/global/base.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:15-裁剪/gpu/gpu.h",
+      "target": "file:15-裁剪/gpu/bufferObject.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:15-裁剪/gpu/gpu.h",
+      "target": "file:15-裁剪/gpu/dataStructures.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:15-裁剪/gpu/gpu.h",
+      "target": "file:15-裁剪/gpu/frameBuffer.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:15-裁剪/gpu/gpu.h",
+      "target": "file:15-裁剪/gpu/shader.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:15-裁剪/gpu/gpu.h",
+      "target": "file:15-裁剪/gpu/vao.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:15-裁剪/gpu/gpu.h",
+      "target": "file:15-裁剪/math/math.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:15-裁剪/gpu/raster.cpp",
+      "target": "file:15-裁剪/gpu/dataStructures.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:15-裁剪/gpu/raster.cpp",
+      "target": "file:15-裁剪/gpu/raster.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:15-裁剪/gpu/raster.cpp",
+      "target": "file:15-裁剪/math/math.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:15-裁剪/gpu/raster.h",
+      "target": "file:15-裁剪/global/base.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:15-裁剪/gpu/raster.h",
+      "target": "file:15-裁剪/gpu/dataStructures.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:15-裁剪/gpu/shader.cpp",
+      "target": "file:15-裁剪/gpu/shader.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:15-裁剪/gpu/shader.h",
+      "target": "file:15-裁剪/global/base.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:15-裁剪/gpu/shader.h",
+      "target": "file:15-裁剪/gpu/bufferObject.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:15-裁剪/gpu/shader.h",
+      "target": "file:15-裁剪/gpu/dataStructures.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:15-裁剪/gpu/shader/defaultShader.cpp",
+      "target": "file:15-裁剪/gpu/shader/defaultShader.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:15-裁剪/gpu/shader/defaultShader.h",
+      "target": "file:15-裁剪/gpu/shader.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:15-裁剪/gpu/shader/defaultShader.h",
+      "target": "file:15-裁剪/math/math.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:15-裁剪/gpu/vao.cpp",
+      "target": "file:15-裁剪/gpu/vao.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:15-裁剪/gpu/vao.h",
+      "target": "file:15-裁剪/global/base.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:15-裁剪/gpu/vao.h",
+      "target": "file:15-裁剪/gpu/dataStructures.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:15-裁剪/main.cpp",
+      "target": "file:15-裁剪/application/application.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:15-裁剪/main.cpp",
+      "target": "file:15-裁剪/gpu/dataStructures.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:15-裁剪/main.cpp",
+      "target": "file:15-裁剪/gpu/gpu.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:15-裁剪/main.cpp",
+      "target": "file:15-裁剪/gpu/shader/defaultShader.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:15-裁剪/math/math.h",
+      "target": "file:15-裁剪/math/mathFunctions.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:15-裁剪/math/math.h",
+      "target": "file:15-裁剪/math/matrix.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:15-裁剪/math/math.h",
+      "target": "file:15-裁剪/math/vector.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:15-裁剪/math/mathFunctions.h",
+      "target": "file:15-裁剪/global/base.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:15-裁剪/math/mathFunctions.h",
+      "target": "file:15-裁剪/math/matrix.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:15-裁剪/math/mathFunctions.h",
+      "target": "file:15-裁剪/math/vector.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:15-裁剪/math/matrix.h",
+      "target": "file:15-裁剪/math/vector.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:15-裁剪/application/application.h",
+      "target": "class:15-裁剪/application/application.h:Application",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:15-裁剪/application/application.cpp",
+      "target": "class:15-裁剪/application/application.h:Application",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:15-裁剪/application/image.h",
+      "target": "class:15-裁剪/application/image.h:Image",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:15-裁剪/application/image.cpp",
+      "target": "class:15-裁剪/application/image.h:Image",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:15-裁剪/gpu/bufferObject.h",
+      "target": "class:15-裁剪/gpu/bufferObject.h:BufferObject",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:15-裁剪/gpu/clipper.h",
+      "target": "class:15-裁剪/gpu/clipper.h:Clipper",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:15-裁剪/gpu/clipper.cpp",
+      "target": "function:15-裁剪/gpu/clipper.cpp:doClipSpace",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:15-裁剪/gpu/clipper.cpp",
+      "target": "function:15-裁剪/gpu/clipper.cpp:sutherlandHodgman",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:15-裁剪/gpu/frameBuffer.h",
+      "target": "class:15-裁剪/gpu/frameBuffer.h:FrameBuffer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:15-裁剪/gpu/gpu.h",
+      "target": "class:15-裁剪/gpu/gpu.h:GPU",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:15-裁剪/gpu/gpu.cpp",
+      "target": "function:15-裁剪/gpu/gpu.cpp:drawElement",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:15-裁剪/gpu/gpu.cpp",
+      "target": "function:15-裁剪/gpu/gpu.cpp:vertexShaderStage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:15-裁剪/gpu/raster.h",
+      "target": "class:15-裁剪/gpu/raster.h:Raster",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:15-裁剪/gpu/raster.cpp",
+      "target": "function:15-裁剪/gpu/raster.cpp:rasterizeLine",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:15-裁剪/gpu/raster.cpp",
+      "target": "function:15-裁剪/gpu/raster.cpp:rasterizeTriangle",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:15-裁剪/gpu/shader.h",
+      "target": "class:15-裁剪/gpu/shader.h:Shader",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:15-裁剪/gpu/shader/defaultShader.h",
+      "target": "class:15-裁剪/gpu/shader/defaultShader.h:DefaultShader",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:15-裁剪/gpu/vao.h",
+      "target": "class:15-裁剪/gpu/vao.h:VertexArrayObject",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:15-裁剪/main.cpp",
+      "target": "function:15-裁剪/main.cpp:main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:15-裁剪/main.cpp",
+      "target": "function:15-裁剪/main.cpp:prepare",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:15-裁剪/gpu/shader/defaultShader.h:DefaultShader",
+      "target": "class:15-裁剪/gpu/shader.h:Shader",
+      "type": "inherits",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "function:15-裁剪/gpu/gpu.cpp:drawElement",
+      "target": "class:15-裁剪/gpu/clipper.h:Clipper",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:15-裁剪/gpu/gpu.cpp:drawElement",
+      "target": "class:15-裁剪/gpu/raster.h:Raster",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:15-裁剪/main.cpp:main",
+      "target": "function:15-裁剪/main.cpp:prepare",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:15-裁剪/main.cpp:main",
+      "target": "class:15-裁剪/gpu/gpu.h:GPU",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "class:15-裁剪/gpu/gpu.h:GPU",
+      "target": "class:15-裁剪/gpu/shader.h:Shader",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "class:15-裁剪/gpu/gpu.h:GPU",
+      "target": "class:15-裁剪/gpu/bufferObject.h:BufferObject",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "class:15-裁剪/gpu/gpu.h:GPU",
+      "target": "class:15-裁剪/gpu/vao.h:VertexArrayObject",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "class:15-裁剪/gpu/gpu.h:GPU",
+      "target": "class:15-裁剪/gpu/frameBuffer.h:FrameBuffer",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    }
+  ]
+}

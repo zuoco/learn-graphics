@@ -1,0 +1,5379 @@
+{
+  "scriptCompleted": true,
+  "contentDigest": "b85c8e4c866fcbcb10d82870e65b11f913dbdac53dd2a0eea0e452ab416bd996",
+  "files": [
+    {
+      "path": ".agents/skills/.openspec-target",
+      "language": "unknown",
+      "sizeLines": 1,
+      "fileCategory": "code"
+    },
+    {
+      "path": ".agents/skills/openspec-apply-change/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 188,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".agents/skills/openspec-archive-change/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 182,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".agents/skills/openspec-explore/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 308,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".agents/skills/openspec-propose/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 149,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".agents/skills/openspec-sync-specs/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 262,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".claude/settings.local.json",
+      "language": "json",
+      "sizeLines": 19,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".gitattributes",
+      "language": "unknown",
+      "sizeLines": 1,
+      "fileCategory": "code"
+    },
+    {
+      "path": ".ua/.understandignore",
+      "language": "unknown",
+      "sizeLines": 66,
+      "fileCategory": "code"
+    },
+    {
+      "path": ".ua/config.json",
+      "language": "json",
+      "sizeLines": 1,
+      "fileCategory": "config"
+    },
+    {
+      "path": "01-窗口/.zed/debug.json",
+      "language": "json",
+      "sizeLines": 10,
+      "fileCategory": "config"
+    },
+    {
+      "path": "01-窗口/.zed/settings.json",
+      "language": "json",
+      "sizeLines": 16,
+      "fileCategory": "config"
+    },
+    {
+      "path": "01-窗口/.zed/tasks.json",
+      "language": "json",
+      "sizeLines": 88,
+      "fileCategory": "config"
+    },
+    {
+      "path": "01-窗口/CMakeLists.txt",
+      "language": "txt",
+      "sizeLines": 61,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "01-窗口/global/base.h",
+      "language": "c",
+      "sizeLines": 10,
+      "fileCategory": "code"
+    },
+    {
+      "path": "01-窗口/src/application.cpp",
+      "language": "cpp",
+      "sizeLines": 18,
+      "fileCategory": "code"
+    },
+    {
+      "path": "01-窗口/src/application.h",
+      "language": "c",
+      "sizeLines": 28,
+      "fileCategory": "code"
+    },
+    {
+      "path": "01-窗口/src/main.cpp",
+      "language": "cpp",
+      "sizeLines": 18,
+      "fileCategory": "code"
+    },
+    {
+      "path": "01-窗口/ui/main.slint",
+      "language": "slint",
+      "sizeLines": 15,
+      "fileCategory": "code"
+    },
+    {
+      "path": "02-视口/CMakeLists.txt",
+      "language": "txt",
+      "sizeLines": 62,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "02-视口/application/application.cpp",
+      "language": "cpp",
+      "sizeLines": 37,
+      "fileCategory": "code"
+    },
+    {
+      "path": "02-视口/application/application.h",
+      "language": "c",
+      "sizeLines": 32,
+      "fileCategory": "code"
+    },
+    {
+      "path": "02-视口/global/base.h",
+      "language": "c",
+      "sizeLines": 34,
+      "fileCategory": "code"
+    },
+    {
+      "path": "02-视口/gpu/frameBuffer.cpp",
+      "language": "cpp",
+      "sizeLines": 20,
+      "fileCategory": "code"
+    },
+    {
+      "path": "02-视口/gpu/frameBuffer.h",
+      "language": "c",
+      "sizeLines": 17,
+      "fileCategory": "code"
+    },
+    {
+      "path": "02-视口/gpu/gpu.cpp",
+      "language": "cpp",
+      "sizeLines": 28,
+      "fileCategory": "code"
+    },
+    {
+      "path": "02-视口/gpu/gpu.h",
+      "language": "c",
+      "sizeLines": 34,
+      "fileCategory": "code"
+    },
+    {
+      "path": "02-视口/main.cpp",
+      "language": "cpp",
+      "sizeLines": 78,
+      "fileCategory": "code"
+    },
+    {
+      "path": "02-视口/ui/main.slint",
+      "language": "slint",
+      "sizeLines": 29,
+      "fileCategory": "code"
+    },
+    {
+      "path": "03-直线光栅化/CMakeLists.txt",
+      "language": "txt",
+      "sizeLines": 64,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "03-直线光栅化/application/application.cpp",
+      "language": "cpp",
+      "sizeLines": 45,
+      "fileCategory": "code"
+    },
+    {
+      "path": "03-直线光栅化/application/application.h",
+      "language": "c",
+      "sizeLines": 32,
+      "fileCategory": "code"
+    },
+    {
+      "path": "03-直线光栅化/global/base.h",
+      "language": "c",
+      "sizeLines": 39,
+      "fileCategory": "code"
+    },
+    {
+      "path": "03-直线光栅化/gpu/frameBuffer.cpp",
+      "language": "cpp",
+      "sizeLines": 20,
+      "fileCategory": "code"
+    },
+    {
+      "path": "03-直线光栅化/gpu/frameBuffer.h",
+      "language": "c",
+      "sizeLines": 18,
+      "fileCategory": "code"
+    },
+    {
+      "path": "03-直线光栅化/gpu/gpu.cpp",
+      "language": "cpp",
+      "sizeLines": 47,
+      "fileCategory": "code"
+    },
+    {
+      "path": "03-直线光栅化/gpu/gpu.h",
+      "language": "c",
+      "sizeLines": 36,
+      "fileCategory": "code"
+    },
+    {
+      "path": "03-直线光栅化/gpu/raster.cpp",
+      "language": "cpp",
+      "sizeLines": 106,
+      "fileCategory": "code"
+    },
+    {
+      "path": "03-直线光栅化/gpu/raster.h",
+      "language": "c",
+      "sizeLines": 26,
+      "fileCategory": "code"
+    },
+    {
+      "path": "03-直线光栅化/main.cpp",
+      "language": "cpp",
+      "sizeLines": 59,
+      "fileCategory": "code"
+    },
+    {
+      "path": "03-直线光栅化/ui/main.slint",
+      "language": "slint",
+      "sizeLines": 17,
+      "fileCategory": "code"
+    },
+    {
+      "path": "04-向量计算/CMakeLists.txt",
+      "language": "txt",
+      "sizeLines": 72,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "04-向量计算/application/application.cpp",
+      "language": "cpp",
+      "sizeLines": 45,
+      "fileCategory": "code"
+    },
+    {
+      "path": "04-向量计算/application/application.h",
+      "language": "c",
+      "sizeLines": 32,
+      "fileCategory": "code"
+    },
+    {
+      "path": "04-向量计算/global/base.h",
+      "language": "c",
+      "sizeLines": 41,
+      "fileCategory": "code"
+    },
+    {
+      "path": "04-向量计算/gpu/frameBuffer.cpp",
+      "language": "cpp",
+      "sizeLines": 20,
+      "fileCategory": "code"
+    },
+    {
+      "path": "04-向量计算/gpu/frameBuffer.h",
+      "language": "c",
+      "sizeLines": 18,
+      "fileCategory": "code"
+    },
+    {
+      "path": "04-向量计算/gpu/gpu.cpp",
+      "language": "cpp",
+      "sizeLines": 47,
+      "fileCategory": "code"
+    },
+    {
+      "path": "04-向量计算/gpu/gpu.h",
+      "language": "c",
+      "sizeLines": 36,
+      "fileCategory": "code"
+    },
+    {
+      "path": "04-向量计算/gpu/raster.cpp",
+      "language": "cpp",
+      "sizeLines": 103,
+      "fileCategory": "code"
+    },
+    {
+      "path": "04-向量计算/gpu/raster.h",
+      "language": "c",
+      "sizeLines": 19,
+      "fileCategory": "code"
+    },
+    {
+      "path": "04-向量计算/main.cpp",
+      "language": "cpp",
+      "sizeLines": 58,
+      "fileCategory": "code"
+    },
+    {
+      "path": "04-向量计算/math/math.h",
+      "language": "c",
+      "sizeLines": 3,
+      "fileCategory": "code"
+    },
+    {
+      "path": "04-向量计算/math/mathFunctions.h",
+      "language": "c",
+      "sizeLines": 154,
+      "fileCategory": "code"
+    },
+    {
+      "path": "04-向量计算/math/vector.h",
+      "language": "c",
+      "sizeLines": 322,
+      "fileCategory": "code"
+    },
+    {
+      "path": "04-向量计算/testMath.cpp",
+      "language": "cpp",
+      "sizeLines": 29,
+      "fileCategory": "code"
+    },
+    {
+      "path": "04-向量计算/ui/main.slint",
+      "language": "slint",
+      "sizeLines": 17,
+      "fileCategory": "code"
+    },
+    {
+      "path": "05-三角形光栅化-颜色插值/CMakeLists.txt",
+      "language": "txt",
+      "sizeLines": 64,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "05-三角形光栅化-颜色插值/application/application.cpp",
+      "language": "cpp",
+      "sizeLines": 34,
+      "fileCategory": "code"
+    },
+    {
+      "path": "05-三角形光栅化-颜色插值/application/application.h",
+      "language": "c",
+      "sizeLines": 32,
+      "fileCategory": "code"
+    },
+    {
+      "path": "05-三角形光栅化-颜色插值/global/base.h",
+      "language": "c",
+      "sizeLines": 41,
+      "fileCategory": "code"
+    },
+    {
+      "path": "05-三角形光栅化-颜色插值/gpu/frameBuffer.cpp",
+      "language": "cpp",
+      "sizeLines": 20,
+      "fileCategory": "code"
+    },
+    {
+      "path": "05-三角形光栅化-颜色插值/gpu/frameBuffer.h",
+      "language": "c",
+      "sizeLines": 18,
+      "fileCategory": "code"
+    },
+    {
+      "path": "05-三角形光栅化-颜色插值/gpu/gpu.cpp",
+      "language": "cpp",
+      "sizeLines": 57,
+      "fileCategory": "code"
+    },
+    {
+      "path": "05-三角形光栅化-颜色插值/gpu/gpu.h",
+      "language": "c",
+      "sizeLines": 38,
+      "fileCategory": "code"
+    },
+    {
+      "path": "05-三角形光栅化-颜色插值/gpu/raster.cpp",
+      "language": "cpp",
+      "sizeLines": 181,
+      "fileCategory": "code"
+    },
+    {
+      "path": "05-三角形光栅化-颜色插值/gpu/raster.h",
+      "language": "c",
+      "sizeLines": 36,
+      "fileCategory": "code"
+    },
+    {
+      "path": "05-三角形光栅化-颜色插值/main.cpp",
+      "language": "cpp",
+      "sizeLines": 59,
+      "fileCategory": "code"
+    },
+    {
+      "path": "05-三角形光栅化-颜色插值/math/math.h",
+      "language": "c",
+      "sizeLines": 3,
+      "fileCategory": "code"
+    },
+    {
+      "path": "05-三角形光栅化-颜色插值/math/mathFunctions.h",
+      "language": "c",
+      "sizeLines": 156,
+      "fileCategory": "code"
+    },
+    {
+      "path": "05-三角形光栅化-颜色插值/math/vector.h",
+      "language": "c",
+      "sizeLines": 322,
+      "fileCategory": "code"
+    },
+    {
+      "path": "05-三角形光栅化-颜色插值/ui/main.slint",
+      "language": "slint",
+      "sizeLines": 17,
+      "fileCategory": "code"
+    },
+    {
+      "path": "06-混合-透明度/CMakeLists.txt",
+      "language": "txt",
+      "sizeLines": 70,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "06-混合-透明度/application/application.cpp",
+      "language": "cpp",
+      "sizeLines": 45,
+      "fileCategory": "code"
+    },
+    {
+      "path": "06-混合-透明度/application/application.h",
+      "language": "c",
+      "sizeLines": 32,
+      "fileCategory": "code"
+    },
+    {
+      "path": "06-混合-透明度/application/image.cpp",
+      "language": "cpp",
+      "sizeLines": 52,
+      "fileCategory": "code"
+    },
+    {
+      "path": "06-混合-透明度/application/image.h",
+      "language": "c",
+      "sizeLines": 17,
+      "fileCategory": "code"
+    },
+    {
+      "path": "06-混合-透明度/application/stb_image.h",
+      "language": "c",
+      "sizeLines": 7762,
+      "fileCategory": "code"
+    },
+    {
+      "path": "06-混合-透明度/global/base.h",
+      "language": "c",
+      "sizeLines": 41,
+      "fileCategory": "code"
+    },
+    {
+      "path": "06-混合-透明度/gpu/frameBuffer.cpp",
+      "language": "cpp",
+      "sizeLines": 20,
+      "fileCategory": "code"
+    },
+    {
+      "path": "06-混合-透明度/gpu/frameBuffer.h",
+      "language": "c",
+      "sizeLines": 18,
+      "fileCategory": "code"
+    },
+    {
+      "path": "06-混合-透明度/gpu/gpu.cpp",
+      "language": "cpp",
+      "sizeLines": 109,
+      "fileCategory": "code"
+    },
+    {
+      "path": "06-混合-透明度/gpu/gpu.h",
+      "language": "c",
+      "sizeLines": 50,
+      "fileCategory": "code"
+    },
+    {
+      "path": "06-混合-透明度/gpu/raster.cpp",
+      "language": "cpp",
+      "sizeLines": 171,
+      "fileCategory": "code"
+    },
+    {
+      "path": "06-混合-透明度/gpu/raster.h",
+      "language": "c",
+      "sizeLines": 28,
+      "fileCategory": "code"
+    },
+    {
+      "path": "06-混合-透明度/main.cpp",
+      "language": "cpp",
+      "sizeLines": 60,
+      "fileCategory": "code"
+    },
+    {
+      "path": "06-混合-透明度/math/math.h",
+      "language": "c",
+      "sizeLines": 3,
+      "fileCategory": "code"
+    },
+    {
+      "path": "06-混合-透明度/math/mathFunctions.h",
+      "language": "c",
+      "sizeLines": 156,
+      "fileCategory": "code"
+    },
+    {
+      "path": "06-混合-透明度/math/vector.h",
+      "language": "c",
+      "sizeLines": 321,
+      "fileCategory": "code"
+    },
+    {
+      "path": "06-混合-透明度/ui/main.slint",
+      "language": "slint",
+      "sizeLines": 17,
+      "fileCategory": "code"
+    },
+    {
+      "path": "07-纹理/CMakeLists.txt",
+      "language": "txt",
+      "sizeLines": 70,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "07-纹理/application/application.cpp",
+      "language": "cpp",
+      "sizeLines": 63,
+      "fileCategory": "code"
+    },
+    {
+      "path": "07-纹理/application/application.h",
+      "language": "c",
+      "sizeLines": 32,
+      "fileCategory": "code"
+    },
+    {
+      "path": "07-纹理/application/image.cpp",
+      "language": "cpp",
+      "sizeLines": 48,
+      "fileCategory": "code"
+    },
+    {
+      "path": "07-纹理/application/image.h",
+      "language": "c",
+      "sizeLines": 16,
+      "fileCategory": "code"
+    },
+    {
+      "path": "07-纹理/application/stb_image.h",
+      "language": "c",
+      "sizeLines": 7762,
+      "fileCategory": "code"
+    },
+    {
+      "path": "07-纹理/global/base.h",
+      "language": "c",
+      "sizeLines": 44,
+      "fileCategory": "code"
+    },
+    {
+      "path": "07-纹理/gpu/frameBuffer.cpp",
+      "language": "cpp",
+      "sizeLines": 20,
+      "fileCategory": "code"
+    },
+    {
+      "path": "07-纹理/gpu/frameBuffer.h",
+      "language": "c",
+      "sizeLines": 18,
+      "fileCategory": "code"
+    },
+    {
+      "path": "07-纹理/gpu/gpu.cpp",
+      "language": "cpp",
+      "sizeLines": 120,
+      "fileCategory": "code"
+    },
+    {
+      "path": "07-纹理/gpu/gpu.h",
+      "language": "c",
+      "sizeLines": 57,
+      "fileCategory": "code"
+    },
+    {
+      "path": "07-纹理/gpu/raster.cpp",
+      "language": "cpp",
+      "sizeLines": 191,
+      "fileCategory": "code"
+    },
+    {
+      "path": "07-纹理/gpu/raster.h",
+      "language": "c",
+      "sizeLines": 36,
+      "fileCategory": "code"
+    },
+    {
+      "path": "07-纹理/main.cpp",
+      "language": "cpp",
+      "sizeLines": 58,
+      "fileCategory": "code"
+    },
+    {
+      "path": "07-纹理/math/math.h",
+      "language": "c",
+      "sizeLines": 3,
+      "fileCategory": "code"
+    },
+    {
+      "path": "07-纹理/math/mathFunctions.h",
+      "language": "c",
+      "sizeLines": 156,
+      "fileCategory": "code"
+    },
+    {
+      "path": "07-纹理/math/vector.h",
+      "language": "c",
+      "sizeLines": 322,
+      "fileCategory": "code"
+    },
+    {
+      "path": "07-纹理/ui/main.slint",
+      "language": "slint",
+      "sizeLines": 17,
+      "fileCategory": "code"
+    },
+    {
+      "path": "08-最临近插值-双线性插值/CMakeLists.txt",
+      "language": "txt",
+      "sizeLines": 70,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "08-最临近插值-双线性插值/application/application.cpp",
+      "language": "cpp",
+      "sizeLines": 83,
+      "fileCategory": "code"
+    },
+    {
+      "path": "08-最临近插值-双线性插值/application/application.h",
+      "language": "c",
+      "sizeLines": 32,
+      "fileCategory": "code"
+    },
+    {
+      "path": "08-最临近插值-双线性插值/application/image.cpp",
+      "language": "cpp",
+      "sizeLines": 48,
+      "fileCategory": "code"
+    },
+    {
+      "path": "08-最临近插值-双线性插值/application/image.h",
+      "language": "c",
+      "sizeLines": 16,
+      "fileCategory": "code"
+    },
+    {
+      "path": "08-最临近插值-双线性插值/application/stb_image.h",
+      "language": "c",
+      "sizeLines": 7762,
+      "fileCategory": "code"
+    },
+    {
+      "path": "08-最临近插值-双线性插值/global/base.h",
+      "language": "c",
+      "sizeLines": 44,
+      "fileCategory": "code"
+    },
+    {
+      "path": "08-最临近插值-双线性插值/gpu/frameBuffer.cpp",
+      "language": "cpp",
+      "sizeLines": 20,
+      "fileCategory": "code"
+    },
+    {
+      "path": "08-最临近插值-双线性插值/gpu/frameBuffer.h",
+      "language": "c",
+      "sizeLines": 18,
+      "fileCategory": "code"
+    },
+    {
+      "path": "08-最临近插值-双线性插值/gpu/gpu.cpp",
+      "language": "cpp",
+      "sizeLines": 171,
+      "fileCategory": "code"
+    },
+    {
+      "path": "08-最临近插值-双线性插值/gpu/gpu.h",
+      "language": "c",
+      "sizeLines": 64,
+      "fileCategory": "code"
+    },
+    {
+      "path": "08-最临近插值-双线性插值/gpu/raster.cpp",
+      "language": "cpp",
+      "sizeLines": 194,
+      "fileCategory": "code"
+    },
+    {
+      "path": "08-最临近插值-双线性插值/gpu/raster.h",
+      "language": "c",
+      "sizeLines": 36,
+      "fileCategory": "code"
+    },
+    {
+      "path": "08-最临近插值-双线性插值/main.cpp",
+      "language": "cpp",
+      "sizeLines": 58,
+      "fileCategory": "code"
+    },
+    {
+      "path": "08-最临近插值-双线性插值/math/math.h",
+      "language": "c",
+      "sizeLines": 3,
+      "fileCategory": "code"
+    },
+    {
+      "path": "08-最临近插值-双线性插值/math/mathFunctions.h",
+      "language": "c",
+      "sizeLines": 156,
+      "fileCategory": "code"
+    },
+    {
+      "path": "08-最临近插值-双线性插值/math/vector.h",
+      "language": "c",
+      "sizeLines": 322,
+      "fileCategory": "code"
+    },
+    {
+      "path": "08-最临近插值-双线性插值/ui/main.slint",
+      "language": "slint",
+      "sizeLines": 17,
+      "fileCategory": "code"
+    },
+    {
+      "path": "09-纹理寻址/CMakeLists.txt",
+      "language": "txt",
+      "sizeLines": 70,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "09-纹理寻址/application/application.cpp",
+      "language": "cpp",
+      "sizeLines": 97,
+      "fileCategory": "code"
+    },
+    {
+      "path": "09-纹理寻址/application/application.h",
+      "language": "c",
+      "sizeLines": 32,
+      "fileCategory": "code"
+    },
+    {
+      "path": "09-纹理寻址/application/image.cpp",
+      "language": "cpp",
+      "sizeLines": 48,
+      "fileCategory": "code"
+    },
+    {
+      "path": "09-纹理寻址/application/image.h",
+      "language": "c",
+      "sizeLines": 16,
+      "fileCategory": "code"
+    },
+    {
+      "path": "09-纹理寻址/application/stb_image.h",
+      "language": "c",
+      "sizeLines": 7762,
+      "fileCategory": "code"
+    },
+    {
+      "path": "09-纹理寻址/global/base.h",
+      "language": "c",
+      "sizeLines": 48,
+      "fileCategory": "code"
+    },
+    {
+      "path": "09-纹理寻址/gpu/frameBuffer.cpp",
+      "language": "cpp",
+      "sizeLines": 20,
+      "fileCategory": "code"
+    },
+    {
+      "path": "09-纹理寻址/gpu/frameBuffer.h",
+      "language": "c",
+      "sizeLines": 18,
+      "fileCategory": "code"
+    },
+    {
+      "path": "09-纹理寻址/gpu/gpu.cpp",
+      "language": "cpp",
+      "sizeLines": 193,
+      "fileCategory": "code"
+    },
+    {
+      "path": "09-纹理寻址/gpu/gpu.h",
+      "language": "c",
+      "sizeLines": 64,
+      "fileCategory": "code"
+    },
+    {
+      "path": "09-纹理寻址/gpu/raster.cpp",
+      "language": "cpp",
+      "sizeLines": 191,
+      "fileCategory": "code"
+    },
+    {
+      "path": "09-纹理寻址/gpu/raster.h",
+      "language": "c",
+      "sizeLines": 36,
+      "fileCategory": "code"
+    },
+    {
+      "path": "09-纹理寻址/main.cpp",
+      "language": "cpp",
+      "sizeLines": 59,
+      "fileCategory": "code"
+    },
+    {
+      "path": "09-纹理寻址/math/math.h",
+      "language": "c",
+      "sizeLines": 3,
+      "fileCategory": "code"
+    },
+    {
+      "path": "09-纹理寻址/math/mathFunctions.h",
+      "language": "c",
+      "sizeLines": 156,
+      "fileCategory": "code"
+    },
+    {
+      "path": "09-纹理寻址/math/vector.h",
+      "language": "c",
+      "sizeLines": 322,
+      "fileCategory": "code"
+    },
+    {
+      "path": "09-纹理寻址/ui/main.slint",
+      "language": "slint",
+      "sizeLines": 17,
+      "fileCategory": "code"
+    },
+    {
+      "path": "10-矩阵/CMakeLists.txt",
+      "language": "txt",
+      "sizeLines": 76,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "10-矩阵/application/application.cpp",
+      "language": "cpp",
+      "sizeLines": 94,
+      "fileCategory": "code"
+    },
+    {
+      "path": "10-矩阵/application/application.h",
+      "language": "c",
+      "sizeLines": 32,
+      "fileCategory": "code"
+    },
+    {
+      "path": "10-矩阵/application/image.cpp",
+      "language": "cpp",
+      "sizeLines": 48,
+      "fileCategory": "code"
+    },
+    {
+      "path": "10-矩阵/application/image.h",
+      "language": "c",
+      "sizeLines": 16,
+      "fileCategory": "code"
+    },
+    {
+      "path": "10-矩阵/application/stb_image.h",
+      "language": "c",
+      "sizeLines": 7762,
+      "fileCategory": "code"
+    },
+    {
+      "path": "10-矩阵/global/base.h",
+      "language": "c",
+      "sizeLines": 47,
+      "fileCategory": "code"
+    },
+    {
+      "path": "10-矩阵/gpu/frameBuffer.cpp",
+      "language": "cpp",
+      "sizeLines": 20,
+      "fileCategory": "code"
+    },
+    {
+      "path": "10-矩阵/gpu/frameBuffer.h",
+      "language": "c",
+      "sizeLines": 18,
+      "fileCategory": "code"
+    },
+    {
+      "path": "10-矩阵/gpu/gpu.cpp",
+      "language": "cpp",
+      "sizeLines": 193,
+      "fileCategory": "code"
+    },
+    {
+      "path": "10-矩阵/gpu/gpu.h",
+      "language": "c",
+      "sizeLines": 64,
+      "fileCategory": "code"
+    },
+    {
+      "path": "10-矩阵/gpu/raster.cpp",
+      "language": "cpp",
+      "sizeLines": 194,
+      "fileCategory": "code"
+    },
+    {
+      "path": "10-矩阵/gpu/raster.h",
+      "language": "c",
+      "sizeLines": 36,
+      "fileCategory": "code"
+    },
+    {
+      "path": "10-矩阵/main.cpp",
+      "language": "cpp",
+      "sizeLines": 59,
+      "fileCategory": "code"
+    },
+    {
+      "path": "10-矩阵/math/math.h",
+      "language": "c",
+      "sizeLines": 4,
+      "fileCategory": "code"
+    },
+    {
+      "path": "10-矩阵/math/mathFunctions.h",
+      "language": "c",
+      "sizeLines": 335,
+      "fileCategory": "code"
+    },
+    {
+      "path": "10-矩阵/math/matrix.h",
+      "language": "c",
+      "sizeLines": 237,
+      "fileCategory": "code"
+    },
+    {
+      "path": "10-矩阵/math/vector.h",
+      "language": "c",
+      "sizeLines": 322,
+      "fileCategory": "code"
+    },
+    {
+      "path": "10-矩阵/testMatrix.cpp",
+      "language": "cpp",
+      "sizeLines": 20,
+      "fileCategory": "code"
+    },
+    {
+      "path": "10-矩阵/ui/main.slint",
+      "language": "slint",
+      "sizeLines": 17,
+      "fileCategory": "code"
+    },
+    {
+      "path": "11-空间变换/.mimocode/.cron-lock",
+      "language": "unknown",
+      "sizeLines": 0,
+      "fileCategory": "code"
+    },
+    {
+      "path": "11-空间变换/.mimocode/package.json",
+      "language": "json",
+      "sizeLines": 5,
+      "fileCategory": "config"
+    },
+    {
+      "path": "11-空间变换/AGENTS.md",
+      "language": "markdown",
+      "sizeLines": 38,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "11-空间变换/CLAUDE.md",
+      "language": "markdown",
+      "sizeLines": 180,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "11-空间变换/CMakeLists.txt",
+      "language": "txt",
+      "sizeLines": 73,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "11-空间变换/CMakePresets.json",
+      "language": "json",
+      "sizeLines": 61,
+      "fileCategory": "config"
+    },
+    {
+      "path": "11-空间变换/NEW/01透视投影矩阵.md",
+      "language": "markdown",
+      "sizeLines": 215,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "11-空间变换/NEW/02视锥体.md",
+      "language": "markdown",
+      "sizeLines": 83,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "11-空间变换/NEW/03裁剪空间.md",
+      "language": "markdown",
+      "sizeLines": 57,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "11-空间变换/NEW/04透视投影矩阵中的计算与原理.md",
+      "language": "markdown",
+      "sizeLines": 89,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "11-空间变换/application/CMakeLists.txt",
+      "language": "txt",
+      "sizeLines": 6,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "11-空间变换/application/application.cpp",
+      "language": "cpp",
+      "sizeLines": 22,
+      "fileCategory": "code"
+    },
+    {
+      "path": "11-空间变换/application/application.h",
+      "language": "c",
+      "sizeLines": 32,
+      "fileCategory": "code"
+    },
+    {
+      "path": "11-空间变换/application/image.cpp",
+      "language": "cpp",
+      "sizeLines": 49,
+      "fileCategory": "code"
+    },
+    {
+      "path": "11-空间变换/application/image.h",
+      "language": "c",
+      "sizeLines": 15,
+      "fileCategory": "code"
+    },
+    {
+      "path": "11-空间变换/application/stb_image.h",
+      "language": "c",
+      "sizeLines": 7762,
+      "fileCategory": "code"
+    },
+    {
+      "path": "11-空间变换/global/base.h",
+      "language": "c",
+      "sizeLines": 30,
+      "fileCategory": "code"
+    },
+    {
+      "path": "11-空间变换/gpu/CMakeLists.txt",
+      "language": "txt",
+      "sizeLines": 2,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "11-空间变换/gpu/dataStructures.h",
+      "language": "c",
+      "sizeLines": 9,
+      "fileCategory": "code"
+    },
+    {
+      "path": "11-空间变换/gpu/frameBuffer.cpp",
+      "language": "cpp",
+      "sizeLines": 24,
+      "fileCategory": "code"
+    },
+    {
+      "path": "11-空间变换/gpu/frameBuffer.h",
+      "language": "c",
+      "sizeLines": 20,
+      "fileCategory": "code"
+    },
+    {
+      "path": "11-空间变换/gpu/gpu.cpp",
+      "language": "cpp",
+      "sizeLines": 193,
+      "fileCategory": "code"
+    },
+    {
+      "path": "11-空间变换/gpu/gpu.h",
+      "language": "c",
+      "sizeLines": 65,
+      "fileCategory": "code"
+    },
+    {
+      "path": "11-空间变换/gpu/raster.cpp",
+      "language": "cpp",
+      "sizeLines": 195,
+      "fileCategory": "code"
+    },
+    {
+      "path": "11-空间变换/gpu/raster.h",
+      "language": "c",
+      "sizeLines": 36,
+      "fileCategory": "code"
+    },
+    {
+      "path": "11-空间变换/main.cpp",
+      "language": "cpp",
+      "sizeLines": 232,
+      "fileCategory": "code"
+    },
+    {
+      "path": "11-空间变换/math/math.h",
+      "language": "c",
+      "sizeLines": 4,
+      "fileCategory": "code"
+    },
+    {
+      "path": "11-空间变换/math/mathFunctions.h",
+      "language": "c",
+      "sizeLines": 556,
+      "fileCategory": "code"
+    },
+    {
+      "path": "11-空间变换/math/matrix.h",
+      "language": "c",
+      "sizeLines": 221,
+      "fileCategory": "code"
+    },
+    {
+      "path": "11-空间变换/math/vector.h",
+      "language": "c",
+      "sizeLines": 322,
+      "fileCategory": "code"
+    },
+    {
+      "path": "11-空间变换/run.sh",
+      "language": "shell",
+      "sizeLines": 49,
+      "fileCategory": "script"
+    },
+    {
+      "path": "11-空间变换/testMatrix.cpp",
+      "language": "cpp",
+      "sizeLines": 24,
+      "fileCategory": "code"
+    },
+    {
+      "path": "11-空间变换/ui/main.slint",
+      "language": "slint",
+      "sizeLines": 16,
+      "fileCategory": "code"
+    },
+    {
+      "path": "11-空间变换/矩阵变换.md",
+      "language": "markdown",
+      "sizeLines": 68,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "12-顶点对象/.mimocode/.cron-lock",
+      "language": "unknown",
+      "sizeLines": 0,
+      "fileCategory": "code"
+    },
+    {
+      "path": "12-顶点对象/.mimocode/package.json",
+      "language": "json",
+      "sizeLines": 5,
+      "fileCategory": "config"
+    },
+    {
+      "path": "12-顶点对象/AGENTS.md",
+      "language": "markdown",
+      "sizeLines": 310,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "12-顶点对象/CLAUDE.md",
+      "language": "markdown",
+      "sizeLines": 90,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "12-顶点对象/CMakeLists.txt",
+      "language": "txt",
+      "sizeLines": 28,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "12-顶点对象/README.md",
+      "language": "markdown",
+      "sizeLines": 75,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "12-顶点对象/application/CMakeLists.txt",
+      "language": "txt",
+      "sizeLines": 10,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "12-顶点对象/application/application.cpp",
+      "language": "cpp",
+      "sizeLines": 39,
+      "fileCategory": "code"
+    },
+    {
+      "path": "12-顶点对象/application/application.h",
+      "language": "c",
+      "sizeLines": 32,
+      "fileCategory": "code"
+    },
+    {
+      "path": "12-顶点对象/application/image.cpp",
+      "language": "cpp",
+      "sizeLines": 43,
+      "fileCategory": "code"
+    },
+    {
+      "path": "12-顶点对象/application/image.h",
+      "language": "c",
+      "sizeLines": 15,
+      "fileCategory": "code"
+    },
+    {
+      "path": "12-顶点对象/application/stb_image.h",
+      "language": "c",
+      "sizeLines": 7762,
+      "fileCategory": "code"
+    },
+    {
+      "path": "12-顶点对象/build.sh",
+      "language": "shell",
+      "sizeLines": 73,
+      "fileCategory": "script"
+    },
+    {
+      "path": "12-顶点对象/global/base.h",
+      "language": "c",
+      "sizeLines": 38,
+      "fileCategory": "code"
+    },
+    {
+      "path": "12-顶点对象/gpu/CMakeLists.txt",
+      "language": "txt",
+      "sizeLines": 2,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "12-顶点对象/gpu/bufferObject.cpp",
+      "language": "cpp",
+      "sizeLines": 28,
+      "fileCategory": "code"
+    },
+    {
+      "path": "12-顶点对象/gpu/bufferObject.h",
+      "language": "c",
+      "sizeLines": 16,
+      "fileCategory": "code"
+    },
+    {
+      "path": "12-顶点对象/gpu/dataStructures.h",
+      "language": "c",
+      "sizeLines": 23,
+      "fileCategory": "code"
+    },
+    {
+      "path": "12-顶点对象/gpu/frameBuffer.cpp",
+      "language": "cpp",
+      "sizeLines": 23,
+      "fileCategory": "code"
+    },
+    {
+      "path": "12-顶点对象/gpu/frameBuffer.h",
+      "language": "c",
+      "sizeLines": 17,
+      "fileCategory": "code"
+    },
+    {
+      "path": "12-顶点对象/gpu/gpu.cpp",
+      "language": "cpp",
+      "sizeLines": 75,
+      "fileCategory": "code"
+    },
+    {
+      "path": "12-顶点对象/gpu/gpu.h",
+      "language": "c",
+      "sizeLines": 41,
+      "fileCategory": "code"
+    },
+    {
+      "path": "12-顶点对象/gpu/raster.cpp",
+      "language": "cpp",
+      "sizeLines": 161,
+      "fileCategory": "code"
+    },
+    {
+      "path": "12-顶点对象/gpu/raster.h",
+      "language": "c",
+      "sizeLines": 30,
+      "fileCategory": "code"
+    },
+    {
+      "path": "12-顶点对象/gpu/vao.cpp",
+      "language": "cpp",
+      "sizeLines": 20,
+      "fileCategory": "code"
+    },
+    {
+      "path": "12-顶点对象/gpu/vao.h",
+      "language": "c",
+      "sizeLines": 24,
+      "fileCategory": "code"
+    },
+    {
+      "path": "12-顶点对象/main.cpp",
+      "language": "cpp",
+      "sizeLines": 72,
+      "fileCategory": "code"
+    },
+    {
+      "path": "12-顶点对象/math/math.h",
+      "language": "c",
+      "sizeLines": 4,
+      "fileCategory": "code"
+    },
+    {
+      "path": "12-顶点对象/math/mathFunctions.h",
+      "language": "c",
+      "sizeLines": 526,
+      "fileCategory": "code"
+    },
+    {
+      "path": "12-顶点对象/math/matrix.h",
+      "language": "c",
+      "sizeLines": 210,
+      "fileCategory": "code"
+    },
+    {
+      "path": "12-顶点对象/math/vector.h",
+      "language": "c",
+      "sizeLines": 322,
+      "fileCategory": "code"
+    },
+    {
+      "path": "12-顶点对象/ui/app.slint",
+      "language": "slint",
+      "sizeLines": 14,
+      "fileCategory": "code"
+    },
+    {
+      "path": "13-数据重构/.claude/settings.local.json",
+      "language": "json",
+      "sizeLines": 7,
+      "fileCategory": "config"
+    },
+    {
+      "path": "13-数据重构/.mimocode/.cron-lock",
+      "language": "unknown",
+      "sizeLines": 0,
+      "fileCategory": "code"
+    },
+    {
+      "path": "13-数据重构/.mimocode/package.json",
+      "language": "json",
+      "sizeLines": 5,
+      "fileCategory": "config"
+    },
+    {
+      "path": "13-数据重构/AGENTS.md",
+      "language": "markdown",
+      "sizeLines": 61,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "13-数据重构/CLAUDE.md",
+      "language": "markdown",
+      "sizeLines": 58,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "13-数据重构/CMakeLists.txt",
+      "language": "txt",
+      "sizeLines": 23,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "13-数据重构/README.md",
+      "language": "markdown",
+      "sizeLines": 150,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "13-数据重构/app.slint",
+      "language": "slint",
+      "sizeLines": 13,
+      "fileCategory": "code"
+    },
+    {
+      "path": "13-数据重构/application/CMakeLists.txt",
+      "language": "txt",
+      "sizeLines": 6,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "13-数据重构/application/application.cpp",
+      "language": "cpp",
+      "sizeLines": 29,
+      "fileCategory": "code"
+    },
+    {
+      "path": "13-数据重构/application/application.h",
+      "language": "c",
+      "sizeLines": 25,
+      "fileCategory": "code"
+    },
+    {
+      "path": "13-数据重构/application/image.cpp",
+      "language": "cpp",
+      "sizeLines": 40,
+      "fileCategory": "code"
+    },
+    {
+      "path": "13-数据重构/application/image.h",
+      "language": "c",
+      "sizeLines": 15,
+      "fileCategory": "code"
+    },
+    {
+      "path": "13-数据重构/application/stb_image.h",
+      "language": "c",
+      "sizeLines": 7762,
+      "fileCategory": "code"
+    },
+    {
+      "path": "13-数据重构/build.sh",
+      "language": "shell",
+      "sizeLines": 74,
+      "fileCategory": "script"
+    },
+    {
+      "path": "13-数据重构/global/base.h",
+      "language": "c",
+      "sizeLines": 35,
+      "fileCategory": "code"
+    },
+    {
+      "path": "13-数据重构/gpu/CMakeLists.txt",
+      "language": "txt",
+      "sizeLines": 2,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "13-数据重构/gpu/bufferObject.cpp",
+      "language": "cpp",
+      "sizeLines": 28,
+      "fileCategory": "code"
+    },
+    {
+      "path": "13-数据重构/gpu/bufferObject.h",
+      "language": "c",
+      "sizeLines": 16,
+      "fileCategory": "code"
+    },
+    {
+      "path": "13-数据重构/gpu/dataStructures.h",
+      "language": "c",
+      "sizeLines": 25,
+      "fileCategory": "code"
+    },
+    {
+      "path": "13-数据重构/gpu/frameBuffer.cpp",
+      "language": "cpp",
+      "sizeLines": 23,
+      "fileCategory": "code"
+    },
+    {
+      "path": "13-数据重构/gpu/frameBuffer.h",
+      "language": "c",
+      "sizeLines": 17,
+      "fileCategory": "code"
+    },
+    {
+      "path": "13-数据重构/gpu/gpu.cpp",
+      "language": "cpp",
+      "sizeLines": 130,
+      "fileCategory": "code"
+    },
+    {
+      "path": "13-数据重构/gpu/gpu.h",
+      "language": "c",
+      "sizeLines": 79,
+      "fileCategory": "code"
+    },
+    {
+      "path": "13-数据重构/gpu/raster.cpp",
+      "language": "cpp",
+      "sizeLines": 161,
+      "fileCategory": "code"
+    },
+    {
+      "path": "13-数据重构/gpu/raster.h",
+      "language": "c",
+      "sizeLines": 30,
+      "fileCategory": "code"
+    },
+    {
+      "path": "13-数据重构/gpu/vao.cpp",
+      "language": "cpp",
+      "sizeLines": 31,
+      "fileCategory": "code"
+    },
+    {
+      "path": "13-数据重构/gpu/vao.h",
+      "language": "c",
+      "sizeLines": 19,
+      "fileCategory": "code"
+    },
+    {
+      "path": "13-数据重构/main.cpp",
+      "language": "cpp",
+      "sizeLines": 137,
+      "fileCategory": "code"
+    },
+    {
+      "path": "13-数据重构/math/math.h",
+      "language": "c",
+      "sizeLines": 4,
+      "fileCategory": "code"
+    },
+    {
+      "path": "13-数据重构/math/mathFunctions.h",
+      "language": "c",
+      "sizeLines": 526,
+      "fileCategory": "code"
+    },
+    {
+      "path": "13-数据重构/math/matrix.h",
+      "language": "c",
+      "sizeLines": 211,
+      "fileCategory": "code"
+    },
+    {
+      "path": "13-数据重构/math/vector.h",
+      "language": "c",
+      "sizeLines": 322,
+      "fileCategory": "code"
+    },
+    {
+      "path": "13-数据重构/run.sh",
+      "language": "shell",
+      "sizeLines": 22,
+      "fileCategory": "script"
+    },
+    {
+      "path": "14-绘制管线/.claude/settings.local.json",
+      "language": "json",
+      "sizeLines": 14,
+      "fileCategory": "config"
+    },
+    {
+      "path": "14-绘制管线/.claude/skills/openspec-apply-change/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 160,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "14-绘制管线/.claude/skills/openspec-archive-change/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 118,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "14-绘制管线/.claude/skills/openspec-explore/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 290,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "14-绘制管线/.claude/skills/openspec-propose/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 114,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "14-绘制管线/.claude/skills/openspec-sync-specs/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 148,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "14-绘制管线/.ignore",
+      "language": "unknown",
+      "sizeLines": 1,
+      "fileCategory": "code"
+    },
+    {
+      "path": "14-绘制管线/AGENTS.md",
+      "language": "markdown",
+      "sizeLines": 152,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "14-绘制管线/CLAUDE.md",
+      "language": "markdown",
+      "sizeLines": 79,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "14-绘制管线/CMakeLists.txt",
+      "language": "txt",
+      "sizeLines": 31,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "14-绘制管线/README.md",
+      "language": "markdown",
+      "sizeLines": 147,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "14-绘制管线/application/CMakeLists.txt",
+      "language": "txt",
+      "sizeLines": 6,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "14-绘制管线/application/application.cpp",
+      "language": "cpp",
+      "sizeLines": 13,
+      "fileCategory": "code"
+    },
+    {
+      "path": "14-绘制管线/application/application.h",
+      "language": "c",
+      "sizeLines": 19,
+      "fileCategory": "code"
+    },
+    {
+      "path": "14-绘制管线/application/image.cpp",
+      "language": "cpp",
+      "sizeLines": 43,
+      "fileCategory": "code"
+    },
+    {
+      "path": "14-绘制管线/application/image.h",
+      "language": "c",
+      "sizeLines": 15,
+      "fileCategory": "code"
+    },
+    {
+      "path": "14-绘制管线/application/stb_image.h",
+      "language": "c",
+      "sizeLines": 7762,
+      "fileCategory": "code"
+    },
+    {
+      "path": "14-绘制管线/build.sh",
+      "language": "shell",
+      "sizeLines": 76,
+      "fileCategory": "script"
+    },
+    {
+      "path": "14-绘制管线/doc/渲染管线.md",
+      "language": "markdown",
+      "sizeLines": 11,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "14-绘制管线/global/base.h",
+      "language": "c",
+      "sizeLines": 40,
+      "fileCategory": "code"
+    },
+    {
+      "path": "14-绘制管线/gpu/CMakeLists.txt",
+      "language": "txt",
+      "sizeLines": 2,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "14-绘制管线/gpu/bufferObject.cpp",
+      "language": "cpp",
+      "sizeLines": 31,
+      "fileCategory": "code"
+    },
+    {
+      "path": "14-绘制管线/gpu/bufferObject.h",
+      "language": "c",
+      "sizeLines": 17,
+      "fileCategory": "code"
+    },
+    {
+      "path": "14-绘制管线/gpu/dataStructures.h",
+      "language": "c",
+      "sizeLines": 36,
+      "fileCategory": "code"
+    },
+    {
+      "path": "14-绘制管线/gpu/frameBuffer.cpp",
+      "language": "cpp",
+      "sizeLines": 13,
+      "fileCategory": "code"
+    },
+    {
+      "path": "14-绘制管线/gpu/frameBuffer.h",
+      "language": "c",
+      "sizeLines": 17,
+      "fileCategory": "code"
+    },
+    {
+      "path": "14-绘制管线/gpu/gpu.cpp",
+      "language": "cpp",
+      "sizeLines": 259,
+      "fileCategory": "code"
+    },
+    {
+      "path": "14-绘制管线/gpu/gpu.h",
+      "language": "c",
+      "sizeLines": 84,
+      "fileCategory": "code"
+    },
+    {
+      "path": "14-绘制管线/gpu/raster.cpp",
+      "language": "cpp",
+      "sizeLines": 179,
+      "fileCategory": "code"
+    },
+    {
+      "path": "14-绘制管线/gpu/raster.h",
+      "language": "c",
+      "sizeLines": 37,
+      "fileCategory": "code"
+    },
+    {
+      "path": "14-绘制管线/gpu/shader.cpp",
+      "language": "cpp",
+      "sizeLines": 38,
+      "fileCategory": "code"
+    },
+    {
+      "path": "14-绘制管线/gpu/shader.h",
+      "language": "c",
+      "sizeLines": 50,
+      "fileCategory": "code"
+    },
+    {
+      "path": "14-绘制管线/gpu/shader/defaultShader.cpp",
+      "language": "cpp",
+      "sizeLines": 63,
+      "fileCategory": "code"
+    },
+    {
+      "path": "14-绘制管线/gpu/shader/defaultShader.h",
+      "language": "c",
+      "sizeLines": 48,
+      "fileCategory": "code"
+    },
+    {
+      "path": "14-绘制管线/gpu/vao.cpp",
+      "language": "cpp",
+      "sizeLines": 31,
+      "fileCategory": "code"
+    },
+    {
+      "path": "14-绘制管线/gpu/vao.h",
+      "language": "c",
+      "sizeLines": 18,
+      "fileCategory": "code"
+    },
+    {
+      "path": "14-绘制管线/main.cpp",
+      "language": "cpp",
+      "sizeLines": 261,
+      "fileCategory": "code"
+    },
+    {
+      "path": "14-绘制管线/math/math.h",
+      "language": "c",
+      "sizeLines": 4,
+      "fileCategory": "code"
+    },
+    {
+      "path": "14-绘制管线/math/mathFunctions.h",
+      "language": "c",
+      "sizeLines": 526,
+      "fileCategory": "code"
+    },
+    {
+      "path": "14-绘制管线/math/matrix.h",
+      "language": "c",
+      "sizeLines": 209,
+      "fileCategory": "code"
+    },
+    {
+      "path": "14-绘制管线/math/vector.h",
+      "language": "c",
+      "sizeLines": 322,
+      "fileCategory": "code"
+    },
+    {
+      "path": "14-绘制管线/openspec/changes/archive/2026-07-26-document-data-structures/.openspec.yaml",
+      "language": "yaml",
+      "sizeLines": 2,
+      "fileCategory": "config"
+    },
+    {
+      "path": "14-绘制管线/openspec/changes/archive/2026-07-26-document-data-structures/design.md",
+      "language": "markdown",
+      "sizeLines": 30,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "14-绘制管线/openspec/changes/archive/2026-07-26-document-data-structures/proposal.md",
+      "language": "markdown",
+      "sizeLines": 26,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "14-绘制管线/openspec/changes/archive/2026-07-26-document-data-structures/specs/gpu-struct-documentation/spec.md",
+      "language": "markdown",
+      "sizeLines": 45,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "14-绘制管线/openspec/changes/archive/2026-07-26-document-data-structures/tasks.md",
+      "language": "markdown",
+      "sizeLines": 10,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "14-绘制管线/openspec/config.yaml",
+      "language": "yaml",
+      "sizeLines": 20,
+      "fileCategory": "config"
+    },
+    {
+      "path": "14-绘制管线/openspec/specs/gpu-struct-documentation/spec.md",
+      "language": "markdown",
+      "sizeLines": 49,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "14-绘制管线/ui/appwindow.slint",
+      "language": "slint",
+      "sizeLines": 13,
+      "fileCategory": "code"
+    },
+    {
+      "path": "15-裁剪/.claude/settings.local.json",
+      "language": "json",
+      "sizeLines": 7,
+      "fileCategory": "config"
+    },
+    {
+      "path": "15-裁剪/.mimocode/.cron-lock",
+      "language": "unknown",
+      "sizeLines": 0,
+      "fileCategory": "code"
+    },
+    {
+      "path": "15-裁剪/.mimocode/package.json",
+      "language": "json",
+      "sizeLines": 5,
+      "fileCategory": "config"
+    },
+    {
+      "path": "15-裁剪/AGENTS.md",
+      "language": "markdown",
+      "sizeLines": 74,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "15-裁剪/CLAUDE.md",
+      "language": "markdown",
+      "sizeLines": 66,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "15-裁剪/CMakeLists.txt",
+      "language": "txt",
+      "sizeLines": 47,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "15-裁剪/README.md",
+      "language": "markdown",
+      "sizeLines": 4,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "15-裁剪/application/CMakeLists.txt",
+      "language": "txt",
+      "sizeLines": 6,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "15-裁剪/application/application.cpp",
+      "language": "cpp",
+      "sizeLines": 13,
+      "fileCategory": "code"
+    },
+    {
+      "path": "15-裁剪/application/application.h",
+      "language": "c",
+      "sizeLines": 19,
+      "fileCategory": "code"
+    },
+    {
+      "path": "15-裁剪/application/image.cpp",
+      "language": "cpp",
+      "sizeLines": 40,
+      "fileCategory": "code"
+    },
+    {
+      "path": "15-裁剪/application/image.h",
+      "language": "c",
+      "sizeLines": 15,
+      "fileCategory": "code"
+    },
+    {
+      "path": "15-裁剪/application/stb_image.h",
+      "language": "c",
+      "sizeLines": 7762,
+      "fileCategory": "code"
+    },
+    {
+      "path": "15-裁剪/build_and_run.sh",
+      "language": "shell",
+      "sizeLines": 64,
+      "fileCategory": "script"
+    },
+    {
+      "path": "15-裁剪/global/base.h",
+      "language": "c",
+      "sizeLines": 39,
+      "fileCategory": "code"
+    },
+    {
+      "path": "15-裁剪/gpu/CMakeLists.txt",
+      "language": "txt",
+      "sizeLines": 2,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "15-裁剪/gpu/bufferObject.cpp",
+      "language": "cpp",
+      "sizeLines": 31,
+      "fileCategory": "code"
+    },
+    {
+      "path": "15-裁剪/gpu/bufferObject.h",
+      "language": "c",
+      "sizeLines": 16,
+      "fileCategory": "code"
+    },
+    {
+      "path": "15-裁剪/gpu/clipper.cpp",
+      "language": "cpp",
+      "sizeLines": 112,
+      "fileCategory": "code"
+    },
+    {
+      "path": "15-裁剪/gpu/clipper.h",
+      "language": "c",
+      "sizeLines": 67,
+      "fileCategory": "code"
+    },
+    {
+      "path": "15-裁剪/gpu/dataStructures.h",
+      "language": "c",
+      "sizeLines": 22,
+      "fileCategory": "code"
+    },
+    {
+      "path": "15-裁剪/gpu/frameBuffer.cpp",
+      "language": "cpp",
+      "sizeLines": 13,
+      "fileCategory": "code"
+    },
+    {
+      "path": "15-裁剪/gpu/frameBuffer.h",
+      "language": "c",
+      "sizeLines": 13,
+      "fileCategory": "code"
+    },
+    {
+      "path": "15-裁剪/gpu/gpu.cpp",
+      "language": "cpp",
+      "sizeLines": 224,
+      "fileCategory": "code"
+    },
+    {
+      "path": "15-裁剪/gpu/gpu.h",
+      "language": "c",
+      "sizeLines": 73,
+      "fileCategory": "code"
+    },
+    {
+      "path": "15-裁剪/gpu/raster.cpp",
+      "language": "cpp",
+      "sizeLines": 168,
+      "fileCategory": "code"
+    },
+    {
+      "path": "15-裁剪/gpu/raster.h",
+      "language": "c",
+      "sizeLines": 33,
+      "fileCategory": "code"
+    },
+    {
+      "path": "15-裁剪/gpu/shader.cpp",
+      "language": "cpp",
+      "sizeLines": 34,
+      "fileCategory": "code"
+    },
+    {
+      "path": "15-裁剪/gpu/shader.h",
+      "language": "c",
+      "sizeLines": 34,
+      "fileCategory": "code"
+    },
+    {
+      "path": "15-裁剪/gpu/shader/defaultShader.cpp",
+      "language": "cpp",
+      "sizeLines": 33,
+      "fileCategory": "code"
+    },
+    {
+      "path": "15-裁剪/gpu/shader/defaultShader.h",
+      "language": "c",
+      "sizeLines": 21,
+      "fileCategory": "code"
+    },
+    {
+      "path": "15-裁剪/gpu/vao.cpp",
+      "language": "cpp",
+      "sizeLines": 31,
+      "fileCategory": "code"
+    },
+    {
+      "path": "15-裁剪/gpu/vao.h",
+      "language": "c",
+      "sizeLines": 18,
+      "fileCategory": "code"
+    },
+    {
+      "path": "15-裁剪/main.cpp",
+      "language": "cpp",
+      "sizeLines": 130,
+      "fileCategory": "code"
+    },
+    {
+      "path": "15-裁剪/math/math.h",
+      "language": "c",
+      "sizeLines": 4,
+      "fileCategory": "code"
+    },
+    {
+      "path": "15-裁剪/math/mathFunctions.h",
+      "language": "c",
+      "sizeLines": 451,
+      "fileCategory": "code"
+    },
+    {
+      "path": "15-裁剪/math/matrix.h",
+      "language": "c",
+      "sizeLines": 198,
+      "fileCategory": "code"
+    },
+    {
+      "path": "15-裁剪/math/vector.h",
+      "language": "c",
+      "sizeLines": 285,
+      "fileCategory": "code"
+    },
+    {
+      "path": "15-裁剪/ui/appwindow.slint",
+      "language": "slint",
+      "sizeLines": 13,
+      "fileCategory": "code"
+    },
+    {
+      "path": "16-透视校正/.claude/settings.local.json",
+      "language": "json",
+      "sizeLines": 11,
+      "fileCategory": "config"
+    },
+    {
+      "path": "16-透视校正/.mimocode/.cron-lock",
+      "language": "unknown",
+      "sizeLines": 0,
+      "fileCategory": "code"
+    },
+    {
+      "path": "16-透视校正/.mimocode/package.json",
+      "language": "json",
+      "sizeLines": 5,
+      "fileCategory": "config"
+    },
+    {
+      "path": "16-透视校正/.zed/keymap.json",
+      "language": "json",
+      "sizeLines": 9,
+      "fileCategory": "config"
+    },
+    {
+      "path": "16-透视校正/.zed/settings.json",
+      "language": "json",
+      "sizeLines": 20,
+      "fileCategory": "config"
+    },
+    {
+      "path": "16-透视校正/.zed/tasks.json",
+      "language": "json",
+      "sizeLines": 33,
+      "fileCategory": "config"
+    },
+    {
+      "path": "16-透视校正/AGENTS.md",
+      "language": "markdown",
+      "sizeLines": 162,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "16-透视校正/CLAUDE.md",
+      "language": "markdown",
+      "sizeLines": 50,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "16-透视校正/CMakeLists.txt",
+      "language": "txt",
+      "sizeLines": 38,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "16-透视校正/README.md",
+      "language": "markdown",
+      "sizeLines": 0,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "16-透视校正/app.slint",
+      "language": "slint",
+      "sizeLines": 13,
+      "fileCategory": "code"
+    },
+    {
+      "path": "16-透视校正/application/CMakeLists.txt",
+      "language": "txt",
+      "sizeLines": 5,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "16-透视校正/application/application.cpp",
+      "language": "cpp",
+      "sizeLines": 14,
+      "fileCategory": "code"
+    },
+    {
+      "path": "16-透视校正/application/application.h",
+      "language": "c",
+      "sizeLines": 19,
+      "fileCategory": "code"
+    },
+    {
+      "path": "16-透视校正/application/image.cpp",
+      "language": "cpp",
+      "sizeLines": 49,
+      "fileCategory": "code"
+    },
+    {
+      "path": "16-透视校正/application/image.h",
+      "language": "c",
+      "sizeLines": 15,
+      "fileCategory": "code"
+    },
+    {
+      "path": "16-透视校正/application/stb_image.h",
+      "language": "c",
+      "sizeLines": 7762,
+      "fileCategory": "code"
+    },
+    {
+      "path": "16-透视校正/build_and_run.sh",
+      "language": "shell",
+      "sizeLines": 88,
+      "fileCategory": "script"
+    },
+    {
+      "path": "16-透视校正/global/base.h",
+      "language": "c",
+      "sizeLines": 38,
+      "fileCategory": "code"
+    },
+    {
+      "path": "16-透视校正/gpu/CMakeLists.txt",
+      "language": "txt",
+      "sizeLines": 2,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "16-透视校正/gpu/bufferObject.cpp",
+      "language": "cpp",
+      "sizeLines": 32,
+      "fileCategory": "code"
+    },
+    {
+      "path": "16-透视校正/gpu/bufferObject.h",
+      "language": "c",
+      "sizeLines": 17,
+      "fileCategory": "code"
+    },
+    {
+      "path": "16-透视校正/gpu/clipper.cpp",
+      "language": "cpp",
+      "sizeLines": 143,
+      "fileCategory": "code"
+    },
+    {
+      "path": "16-透视校正/gpu/clipper.h",
+      "language": "c",
+      "sizeLines": 13,
+      "fileCategory": "code"
+    },
+    {
+      "path": "16-透视校正/gpu/dataStructures.h",
+      "language": "c",
+      "sizeLines": 33,
+      "fileCategory": "code"
+    },
+    {
+      "path": "16-透视校正/gpu/frameBuffer.cpp",
+      "language": "cpp",
+      "sizeLines": 23,
+      "fileCategory": "code"
+    },
+    {
+      "path": "16-透视校正/gpu/frameBuffer.h",
+      "language": "c",
+      "sizeLines": 17,
+      "fileCategory": "code"
+    },
+    {
+      "path": "16-透视校正/gpu/gpu.cpp",
+      "language": "cpp",
+      "sizeLines": 328,
+      "fileCategory": "code"
+    },
+    {
+      "path": "16-透视校正/gpu/gpu.h",
+      "language": "c",
+      "sizeLines": 90,
+      "fileCategory": "code"
+    },
+    {
+      "path": "16-透视校正/gpu/raster.cpp",
+      "language": "cpp",
+      "sizeLines": 203,
+      "fileCategory": "code"
+    },
+    {
+      "path": "16-透视校正/gpu/raster.h",
+      "language": "c",
+      "sizeLines": 37,
+      "fileCategory": "code"
+    },
+    {
+      "path": "16-透视校正/gpu/shader.cpp",
+      "language": "cpp",
+      "sizeLines": 43,
+      "fileCategory": "code"
+    },
+    {
+      "path": "16-透视校正/gpu/shader.h",
+      "language": "c",
+      "sizeLines": 35,
+      "fileCategory": "code"
+    },
+    {
+      "path": "16-透视校正/gpu/shader/defaultShader.cpp",
+      "language": "cpp",
+      "sizeLines": 57,
+      "fileCategory": "code"
+    },
+    {
+      "path": "16-透视校正/gpu/shader/defaultShader.h",
+      "language": "c",
+      "sizeLines": 46,
+      "fileCategory": "code"
+    },
+    {
+      "path": "16-透视校正/gpu/vao.cpp",
+      "language": "cpp",
+      "sizeLines": 31,
+      "fileCategory": "code"
+    },
+    {
+      "path": "16-透视校正/gpu/vao.h",
+      "language": "c",
+      "sizeLines": 19,
+      "fileCategory": "code"
+    },
+    {
+      "path": "16-透视校正/main.cpp",
+      "language": "cpp",
+      "sizeLines": 180,
+      "fileCategory": "code"
+    },
+    {
+      "path": "16-透视校正/math/math.h",
+      "language": "c",
+      "sizeLines": 4,
+      "fileCategory": "code"
+    },
+    {
+      "path": "16-透视校正/math/mathFunctions.h",
+      "language": "c",
+      "sizeLines": 526,
+      "fileCategory": "code"
+    },
+    {
+      "path": "16-透视校正/math/matrix.h",
+      "language": "c",
+      "sizeLines": 211,
+      "fileCategory": "code"
+    },
+    {
+      "path": "16-透视校正/math/vector.h",
+      "language": "c",
+      "sizeLines": 288,
+      "fileCategory": "code"
+    },
+    {
+      "path": "17-面剔除/CLAUDE.md",
+      "language": "markdown",
+      "sizeLines": 65,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "17-面剔除/CMakeLists.txt",
+      "language": "txt",
+      "sizeLines": 42,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "17-面剔除/README.md",
+      "language": "markdown",
+      "sizeLines": 117,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "17-面剔除/app.slint",
+      "language": "slint",
+      "sizeLines": 13,
+      "fileCategory": "code"
+    },
+    {
+      "path": "17-面剔除/application/CMakeLists.txt",
+      "language": "txt",
+      "sizeLines": 6,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "17-面剔除/application/image.cpp",
+      "language": "cpp",
+      "sizeLines": 42,
+      "fileCategory": "code"
+    },
+    {
+      "path": "17-面剔除/application/image.h",
+      "language": "c",
+      "sizeLines": 15,
+      "fileCategory": "code"
+    },
+    {
+      "path": "17-面剔除/application/stb_image.h",
+      "language": "c",
+      "sizeLines": 7762,
+      "fileCategory": "code"
+    },
+    {
+      "path": "17-面剔除/build_and_run.sh",
+      "language": "shell",
+      "sizeLines": 99,
+      "fileCategory": "script"
+    },
+    {
+      "path": "17-面剔除/global/base.h",
+      "language": "c",
+      "sizeLines": 46,
+      "fileCategory": "code"
+    },
+    {
+      "path": "17-面剔除/gpu/CMakeLists.txt",
+      "language": "txt",
+      "sizeLines": 2,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "17-面剔除/gpu/bufferObject.cpp",
+      "language": "cpp",
+      "sizeLines": 32,
+      "fileCategory": "code"
+    },
+    {
+      "path": "17-面剔除/gpu/bufferObject.h",
+      "language": "c",
+      "sizeLines": 17,
+      "fileCategory": "code"
+    },
+    {
+      "path": "17-面剔除/gpu/clipper.cpp",
+      "language": "cpp",
+      "sizeLines": 187,
+      "fileCategory": "code"
+    },
+    {
+      "path": "17-面剔除/gpu/clipper.h",
+      "language": "c",
+      "sizeLines": 21,
+      "fileCategory": "code"
+    },
+    {
+      "path": "17-面剔除/gpu/dataStructures.h",
+      "language": "c",
+      "sizeLines": 24,
+      "fileCategory": "code"
+    },
+    {
+      "path": "17-面剔除/gpu/frameBuffer.cpp",
+      "language": "cpp",
+      "sizeLines": 23,
+      "fileCategory": "code"
+    },
+    {
+      "path": "17-面剔除/gpu/frameBuffer.h",
+      "language": "c",
+      "sizeLines": 17,
+      "fileCategory": "code"
+    },
+    {
+      "path": "17-面剔除/gpu/gpu.cpp",
+      "language": "cpp",
+      "sizeLines": 358,
+      "fileCategory": "code"
+    },
+    {
+      "path": "17-面剔除/gpu/gpu.h",
+      "language": "c",
+      "sizeLines": 98,
+      "fileCategory": "code"
+    },
+    {
+      "path": "17-面剔除/gpu/raster.cpp",
+      "language": "cpp",
+      "sizeLines": 187,
+      "fileCategory": "code"
+    },
+    {
+      "path": "17-面剔除/gpu/raster.h",
+      "language": "c",
+      "sizeLines": 37,
+      "fileCategory": "code"
+    },
+    {
+      "path": "17-面剔除/gpu/shader.cpp",
+      "language": "cpp",
+      "sizeLines": 39,
+      "fileCategory": "code"
+    },
+    {
+      "path": "17-面剔除/gpu/shader.h",
+      "language": "c",
+      "sizeLines": 41,
+      "fileCategory": "code"
+    },
+    {
+      "path": "17-面剔除/gpu/shader/defaultShader.cpp",
+      "language": "cpp",
+      "sizeLines": 35,
+      "fileCategory": "code"
+    },
+    {
+      "path": "17-面剔除/gpu/shader/defaultShader.h",
+      "language": "c",
+      "sizeLines": 22,
+      "fileCategory": "code"
+    },
+    {
+      "path": "17-面剔除/gpu/vao.cpp",
+      "language": "cpp",
+      "sizeLines": 31,
+      "fileCategory": "code"
+    },
+    {
+      "path": "17-面剔除/gpu/vao.h",
+      "language": "c",
+      "sizeLines": 19,
+      "fileCategory": "code"
+    },
+    {
+      "path": "17-面剔除/main.cpp",
+      "language": "cpp",
+      "sizeLines": 135,
+      "fileCategory": "code"
+    },
+    {
+      "path": "17-面剔除/math/math.h",
+      "language": "c",
+      "sizeLines": 4,
+      "fileCategory": "code"
+    },
+    {
+      "path": "17-面剔除/math/mathFunctions.h",
+      "language": "c",
+      "sizeLines": 526,
+      "fileCategory": "code"
+    },
+    {
+      "path": "17-面剔除/math/matrix.h",
+      "language": "c",
+      "sizeLines": 211,
+      "fileCategory": "code"
+    },
+    {
+      "path": "17-面剔除/math/vector.h",
+      "language": "c",
+      "sizeLines": 322,
+      "fileCategory": "code"
+    },
+    {
+      "path": "18-深度测试/.claude/settings.local.json",
+      "language": "json",
+      "sizeLines": 10,
+      "fileCategory": "config"
+    },
+    {
+      "path": "18-深度测试/CLAUDE.md",
+      "language": "markdown",
+      "sizeLines": 76,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "18-深度测试/CMakeLists.txt",
+      "language": "txt",
+      "sizeLines": 49,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "18-深度测试/README.md",
+      "language": "markdown",
+      "sizeLines": 109,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "18-深度测试/application/CMakeLists.txt",
+      "language": "txt",
+      "sizeLines": 5,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "18-深度测试/application/image.cpp",
+      "language": "cpp",
+      "sizeLines": 43,
+      "fileCategory": "code"
+    },
+    {
+      "path": "18-深度测试/application/image.h",
+      "language": "c",
+      "sizeLines": 15,
+      "fileCategory": "code"
+    },
+    {
+      "path": "18-深度测试/application/stb_image.h",
+      "language": "c",
+      "sizeLines": 7762,
+      "fileCategory": "code"
+    },
+    {
+      "path": "18-深度测试/build.sh",
+      "language": "shell",
+      "sizeLines": 100,
+      "fileCategory": "script"
+    },
+    {
+      "path": "18-深度测试/global/base.h",
+      "language": "c",
+      "sizeLines": 51,
+      "fileCategory": "code"
+    },
+    {
+      "path": "18-深度测试/gpu/CMakeLists.txt",
+      "language": "txt",
+      "sizeLines": 2,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "18-深度测试/gpu/bufferObject.cpp",
+      "language": "cpp",
+      "sizeLines": 31,
+      "fileCategory": "code"
+    },
+    {
+      "path": "18-深度测试/gpu/bufferObject.h",
+      "language": "c",
+      "sizeLines": 17,
+      "fileCategory": "code"
+    },
+    {
+      "path": "18-深度测试/gpu/clipper.cpp",
+      "language": "cpp",
+      "sizeLines": 164,
+      "fileCategory": "code"
+    },
+    {
+      "path": "18-深度测试/gpu/clipper.h",
+      "language": "c",
+      "sizeLines": 22,
+      "fileCategory": "code"
+    },
+    {
+      "path": "18-深度测试/gpu/dataStructures.h",
+      "language": "c",
+      "sizeLines": 23,
+      "fileCategory": "code"
+    },
+    {
+      "path": "18-深度测试/gpu/frameBuffer.cpp",
+      "language": "cpp",
+      "sizeLines": 29,
+      "fileCategory": "code"
+    },
+    {
+      "path": "18-深度测试/gpu/frameBuffer.h",
+      "language": "c",
+      "sizeLines": 15,
+      "fileCategory": "code"
+    },
+    {
+      "path": "18-深度测试/gpu/gpu.cpp",
+      "language": "cpp",
+      "sizeLines": 372,
+      "fileCategory": "code"
+    },
+    {
+      "path": "18-深度测试/gpu/gpu.h",
+      "language": "c",
+      "sizeLines": 96,
+      "fileCategory": "code"
+    },
+    {
+      "path": "18-深度测试/gpu/raster.cpp",
+      "language": "cpp",
+      "sizeLines": 175,
+      "fileCategory": "code"
+    },
+    {
+      "path": "18-深度测试/gpu/raster.h",
+      "language": "c",
+      "sizeLines": 34,
+      "fileCategory": "code"
+    },
+    {
+      "path": "18-深度测试/gpu/shader.cpp",
+      "language": "cpp",
+      "sizeLines": 34,
+      "fileCategory": "code"
+    },
+    {
+      "path": "18-深度测试/gpu/shader.h",
+      "language": "c",
+      "sizeLines": 35,
+      "fileCategory": "code"
+    },
+    {
+      "path": "18-深度测试/gpu/shader/defaultShader.cpp",
+      "language": "cpp",
+      "sizeLines": 32,
+      "fileCategory": "code"
+    },
+    {
+      "path": "18-深度测试/gpu/shader/defaultShader.h",
+      "language": "c",
+      "sizeLines": 23,
+      "fileCategory": "code"
+    },
+    {
+      "path": "18-深度测试/gpu/vao.cpp",
+      "language": "cpp",
+      "sizeLines": 32,
+      "fileCategory": "code"
+    },
+    {
+      "path": "18-深度测试/gpu/vao.h",
+      "language": "c",
+      "sizeLines": 20,
+      "fileCategory": "code"
+    },
+    {
+      "path": "18-深度测试/main.cpp",
+      "language": "cpp",
+      "sizeLines": 182,
+      "fileCategory": "code"
+    },
+    {
+      "path": "18-深度测试/math/math.h",
+      "language": "c",
+      "sizeLines": 4,
+      "fileCategory": "code"
+    },
+    {
+      "path": "18-深度测试/math/mathFunctions.h",
+      "language": "c",
+      "sizeLines": 526,
+      "fileCategory": "code"
+    },
+    {
+      "path": "18-深度测试/math/matrix.h",
+      "language": "c",
+      "sizeLines": 209,
+      "fileCategory": "code"
+    },
+    {
+      "path": "18-深度测试/math/vector.h",
+      "language": "c",
+      "sizeLines": 322,
+      "fileCategory": "code"
+    },
+    {
+      "path": "18-深度测试/ui/app.slint",
+      "language": "slint",
+      "sizeLines": 14,
+      "fileCategory": "code"
+    },
+    {
+      "path": "19-混合/.claude/settings.local.json",
+      "language": "json",
+      "sizeLines": 9,
+      "fileCategory": "config"
+    },
+    {
+      "path": "19-混合/AGENTS.md",
+      "language": "markdown",
+      "sizeLines": 41,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "19-混合/CLAUDE.md",
+      "language": "markdown",
+      "sizeLines": 80,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "19-混合/CMakeLists.txt",
+      "language": "txt",
+      "sizeLines": 46,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "19-混合/README.md",
+      "language": "markdown",
+      "sizeLines": 106,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "19-混合/application/CMakeLists.txt",
+      "language": "txt",
+      "sizeLines": 3,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "19-混合/application/image.cpp",
+      "language": "cpp",
+      "sizeLines": 49,
+      "fileCategory": "code"
+    },
+    {
+      "path": "19-混合/application/image.h",
+      "language": "c",
+      "sizeLines": 15,
+      "fileCategory": "code"
+    },
+    {
+      "path": "19-混合/application/stb_image.h",
+      "language": "c",
+      "sizeLines": 7762,
+      "fileCategory": "code"
+    },
+    {
+      "path": "19-混合/build.sh",
+      "language": "shell",
+      "sizeLines": 99,
+      "fileCategory": "script"
+    },
+    {
+      "path": "19-混合/global/base.h",
+      "language": "c",
+      "sizeLines": 52,
+      "fileCategory": "code"
+    },
+    {
+      "path": "19-混合/gpu/CMakeLists.txt",
+      "language": "txt",
+      "sizeLines": 2,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "19-混合/gpu/bufferObject.cpp",
+      "language": "cpp",
+      "sizeLines": 32,
+      "fileCategory": "code"
+    },
+    {
+      "path": "19-混合/gpu/bufferObject.h",
+      "language": "c",
+      "sizeLines": 17,
+      "fileCategory": "code"
+    },
+    {
+      "path": "19-混合/gpu/clipper.cpp",
+      "language": "cpp",
+      "sizeLines": 179,
+      "fileCategory": "code"
+    },
+    {
+      "path": "19-混合/gpu/clipper.h",
+      "language": "c",
+      "sizeLines": 21,
+      "fileCategory": "code"
+    },
+    {
+      "path": "19-混合/gpu/dataStructures.h",
+      "language": "c",
+      "sizeLines": 24,
+      "fileCategory": "code"
+    },
+    {
+      "path": "19-混合/gpu/frameBuffer.cpp",
+      "language": "cpp",
+      "sizeLines": 29,
+      "fileCategory": "code"
+    },
+    {
+      "path": "19-混合/gpu/frameBuffer.h",
+      "language": "c",
+      "sizeLines": 20,
+      "fileCategory": "code"
+    },
+    {
+      "path": "19-混合/gpu/gpu.cpp",
+      "language": "cpp",
+      "sizeLines": 435,
+      "fileCategory": "code"
+    },
+    {
+      "path": "19-混合/gpu/gpu.h",
+      "language": "c",
+      "sizeLines": 106,
+      "fileCategory": "code"
+    },
+    {
+      "path": "19-混合/gpu/raster.cpp",
+      "language": "cpp",
+      "sizeLines": 187,
+      "fileCategory": "code"
+    },
+    {
+      "path": "19-混合/gpu/raster.h",
+      "language": "c",
+      "sizeLines": 37,
+      "fileCategory": "code"
+    },
+    {
+      "path": "19-混合/gpu/shader.cpp",
+      "language": "cpp",
+      "sizeLines": 38,
+      "fileCategory": "code"
+    },
+    {
+      "path": "19-混合/gpu/shader.h",
+      "language": "c",
+      "sizeLines": 41,
+      "fileCategory": "code"
+    },
+    {
+      "path": "19-混合/gpu/shader/defaultShader.cpp",
+      "language": "cpp",
+      "sizeLines": 35,
+      "fileCategory": "code"
+    },
+    {
+      "path": "19-混合/gpu/shader/defaultShader.h",
+      "language": "c",
+      "sizeLines": 22,
+      "fileCategory": "code"
+    },
+    {
+      "path": "19-混合/gpu/vao.cpp",
+      "language": "cpp",
+      "sizeLines": 31,
+      "fileCategory": "code"
+    },
+    {
+      "path": "19-混合/gpu/vao.h",
+      "language": "c",
+      "sizeLines": 19,
+      "fileCategory": "code"
+    },
+    {
+      "path": "19-混合/main.cpp",
+      "language": "cpp",
+      "sizeLines": 270,
+      "fileCategory": "code"
+    },
+    {
+      "path": "19-混合/math/math.h",
+      "language": "c",
+      "sizeLines": 4,
+      "fileCategory": "code"
+    },
+    {
+      "path": "19-混合/math/mathFunctions.h",
+      "language": "c",
+      "sizeLines": 526,
+      "fileCategory": "code"
+    },
+    {
+      "path": "19-混合/math/matrix.h",
+      "language": "c",
+      "sizeLines": 210,
+      "fileCategory": "code"
+    },
+    {
+      "path": "19-混合/math/vector.h",
+      "language": "c",
+      "sizeLines": 322,
+      "fileCategory": "code"
+    },
+    {
+      "path": "19-混合/ui.slint",
+      "language": "slint",
+      "sizeLines": 14,
+      "fileCategory": "code"
+    },
+    {
+      "path": "20-高级纹理/AGENTS.md",
+      "language": "markdown",
+      "sizeLines": 48,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "20-高级纹理/CMakeLists.txt",
+      "language": "txt",
+      "sizeLines": 32,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "20-高级纹理/README.md",
+      "language": "markdown",
+      "sizeLines": 60,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "20-高级纹理/application/CMakeLists.txt",
+      "language": "txt",
+      "sizeLines": 10,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "20-高级纹理/application/application.cpp",
+      "language": "cpp",
+      "sizeLines": 24,
+      "fileCategory": "code"
+    },
+    {
+      "path": "20-高级纹理/application/application.h",
+      "language": "c",
+      "sizeLines": 24,
+      "fileCategory": "code"
+    },
+    {
+      "path": "20-高级纹理/application/image.cpp",
+      "language": "cpp",
+      "sizeLines": 54,
+      "fileCategory": "code"
+    },
+    {
+      "path": "20-高级纹理/application/image.h",
+      "language": "c",
+      "sizeLines": 15,
+      "fileCategory": "code"
+    },
+    {
+      "path": "20-高级纹理/application/stb_image.h",
+      "language": "c",
+      "sizeLines": 7762,
+      "fileCategory": "code"
+    },
+    {
+      "path": "20-高级纹理/build.sh",
+      "language": "shell",
+      "sizeLines": 49,
+      "fileCategory": "script"
+    },
+    {
+      "path": "20-高级纹理/global/base.h",
+      "language": "c",
+      "sizeLines": 63,
+      "fileCategory": "code"
+    },
+    {
+      "path": "20-高级纹理/gpu/CMakeLists.txt",
+      "language": "txt",
+      "sizeLines": 2,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "20-高级纹理/gpu/bufferObject.cpp",
+      "language": "cpp",
+      "sizeLines": 32,
+      "fileCategory": "code"
+    },
+    {
+      "path": "20-高级纹理/gpu/bufferObject.h",
+      "language": "c",
+      "sizeLines": 17,
+      "fileCategory": "code"
+    },
+    {
+      "path": "20-高级纹理/gpu/clipper.cpp",
+      "language": "cpp",
+      "sizeLines": 179,
+      "fileCategory": "code"
+    },
+    {
+      "path": "20-高级纹理/gpu/clipper.h",
+      "language": "c",
+      "sizeLines": 21,
+      "fileCategory": "code"
+    },
+    {
+      "path": "20-高级纹理/gpu/dataStructures.h",
+      "language": "c",
+      "sizeLines": 24,
+      "fileCategory": "code"
+    },
+    {
+      "path": "20-高级纹理/gpu/frameBuffer.cpp",
+      "language": "cpp",
+      "sizeLines": 29,
+      "fileCategory": "code"
+    },
+    {
+      "path": "20-高级纹理/gpu/frameBuffer.h",
+      "language": "c",
+      "sizeLines": 18,
+      "fileCategory": "code"
+    },
+    {
+      "path": "20-高级纹理/gpu/gpu.cpp",
+      "language": "cpp",
+      "sizeLines": 491,
+      "fileCategory": "code"
+    },
+    {
+      "path": "20-高级纹理/gpu/gpu.h",
+      "language": "c",
+      "sizeLines": 127,
+      "fileCategory": "code"
+    },
+    {
+      "path": "20-高级纹理/gpu/raster.cpp",
+      "language": "cpp",
+      "sizeLines": 187,
+      "fileCategory": "code"
+    },
+    {
+      "path": "20-高级纹理/gpu/raster.h",
+      "language": "c",
+      "sizeLines": 37,
+      "fileCategory": "code"
+    },
+    {
+      "path": "20-高级纹理/gpu/shader.cpp",
+      "language": "cpp",
+      "sizeLines": 38,
+      "fileCategory": "code"
+    },
+    {
+      "path": "20-高级纹理/gpu/shader.h",
+      "language": "c",
+      "sizeLines": 42,
+      "fileCategory": "code"
+    },
+    {
+      "path": "20-高级纹理/gpu/shader/defaultShader.cpp",
+      "language": "cpp",
+      "sizeLines": 35,
+      "fileCategory": "code"
+    },
+    {
+      "path": "20-高级纹理/gpu/shader/defaultShader.h",
+      "language": "c",
+      "sizeLines": 22,
+      "fileCategory": "code"
+    },
+    {
+      "path": "20-高级纹理/gpu/shader/textureShader.cpp",
+      "language": "cpp",
+      "sizeLines": 41,
+      "fileCategory": "code"
+    },
+    {
+      "path": "20-高级纹理/gpu/shader/textureShader.h",
+      "language": "c",
+      "sizeLines": 24,
+      "fileCategory": "code"
+    },
+    {
+      "path": "20-高级纹理/gpu/texture.cpp",
+      "language": "cpp",
+      "sizeLines": 132,
+      "fileCategory": "code"
+    },
+    {
+      "path": "20-高级纹理/gpu/texture.h",
+      "language": "c",
+      "sizeLines": 64,
+      "fileCategory": "code"
+    },
+    {
+      "path": "20-高级纹理/gpu/vao.cpp",
+      "language": "cpp",
+      "sizeLines": 31,
+      "fileCategory": "code"
+    },
+    {
+      "path": "20-高级纹理/gpu/vao.h",
+      "language": "c",
+      "sizeLines": 19,
+      "fileCategory": "code"
+    },
+    {
+      "path": "20-高级纹理/main.cpp",
+      "language": "cpp",
+      "sizeLines": 225,
+      "fileCategory": "code"
+    },
+    {
+      "path": "20-高级纹理/math/math.h",
+      "language": "c",
+      "sizeLines": 4,
+      "fileCategory": "code"
+    },
+    {
+      "path": "20-高级纹理/math/mathFunctions.h",
+      "language": "c",
+      "sizeLines": 526,
+      "fileCategory": "code"
+    },
+    {
+      "path": "20-高级纹理/math/matrix.h",
+      "language": "c",
+      "sizeLines": 209,
+      "fileCategory": "code"
+    },
+    {
+      "path": "20-高级纹理/math/vector.h",
+      "language": "c",
+      "sizeLines": 322,
+      "fileCategory": "code"
+    },
+    {
+      "path": "20-高级纹理/ui/app.slint",
+      "language": "slint",
+      "sizeLines": 14,
+      "fileCategory": "code"
+    },
+    {
+      "path": "21-相机/AGENTS.md",
+      "language": "markdown",
+      "sizeLines": 44,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "21-相机/CMakeLists.txt",
+      "language": "txt",
+      "sizeLines": 29,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "21-相机/application/CMakeLists.txt",
+      "language": "txt",
+      "sizeLines": 6,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "21-相机/application/camera.cpp",
+      "language": "cpp",
+      "sizeLines": 145,
+      "fileCategory": "code"
+    },
+    {
+      "path": "21-相机/application/camera.h",
+      "language": "c",
+      "sizeLines": 128,
+      "fileCategory": "code"
+    },
+    {
+      "path": "21-相机/application/image.cpp",
+      "language": "cpp",
+      "sizeLines": 49,
+      "fileCategory": "code"
+    },
+    {
+      "path": "21-相机/application/image.h",
+      "language": "c",
+      "sizeLines": 15,
+      "fileCategory": "code"
+    },
+    {
+      "path": "21-相机/application/stb_image.h",
+      "language": "c",
+      "sizeLines": 7762,
+      "fileCategory": "code"
+    },
+    {
+      "path": "21-相机/build.sh",
+      "language": "shell",
+      "sizeLines": 97,
+      "fileCategory": "script"
+    },
+    {
+      "path": "21-相机/global/base.h",
+      "language": "c",
+      "sizeLines": 67,
+      "fileCategory": "code"
+    },
+    {
+      "path": "21-相机/gpu/CMakeLists.txt",
+      "language": "txt",
+      "sizeLines": 2,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "21-相机/gpu/bufferObject.cpp",
+      "language": "cpp",
+      "sizeLines": 32,
+      "fileCategory": "code"
+    },
+    {
+      "path": "21-相机/gpu/bufferObject.h",
+      "language": "c",
+      "sizeLines": 17,
+      "fileCategory": "code"
+    },
+    {
+      "path": "21-相机/gpu/clipper.cpp",
+      "language": "cpp",
+      "sizeLines": 180,
+      "fileCategory": "code"
+    },
+    {
+      "path": "21-相机/gpu/clipper.h",
+      "language": "c",
+      "sizeLines": 22,
+      "fileCategory": "code"
+    },
+    {
+      "path": "21-相机/gpu/dataStructures.h",
+      "language": "c",
+      "sizeLines": 25,
+      "fileCategory": "code"
+    },
+    {
+      "path": "21-相机/gpu/frameBuffer.cpp",
+      "language": "cpp",
+      "sizeLines": 29,
+      "fileCategory": "code"
+    },
+    {
+      "path": "21-相机/gpu/frameBuffer.h",
+      "language": "c",
+      "sizeLines": 21,
+      "fileCategory": "code"
+    },
+    {
+      "path": "21-相机/gpu/gpu.cpp",
+      "language": "cpp",
+      "sizeLines": 488,
+      "fileCategory": "code"
+    },
+    {
+      "path": "21-相机/gpu/gpu.h",
+      "language": "c",
+      "sizeLines": 123,
+      "fileCategory": "code"
+    },
+    {
+      "path": "21-相机/gpu/raster.cpp",
+      "language": "cpp",
+      "sizeLines": 188,
+      "fileCategory": "code"
+    },
+    {
+      "path": "21-相机/gpu/raster.h",
+      "language": "c",
+      "sizeLines": 37,
+      "fileCategory": "code"
+    },
+    {
+      "path": "21-相机/gpu/shader.cpp",
+      "language": "cpp",
+      "sizeLines": 38,
+      "fileCategory": "code"
+    },
+    {
+      "path": "21-相机/gpu/shader.h",
+      "language": "c",
+      "sizeLines": 42,
+      "fileCategory": "code"
+    },
+    {
+      "path": "21-相机/gpu/shader/defaultShader.cpp",
+      "language": "cpp",
+      "sizeLines": 35,
+      "fileCategory": "code"
+    },
+    {
+      "path": "21-相机/gpu/shader/defaultShader.h",
+      "language": "c",
+      "sizeLines": 22,
+      "fileCategory": "code"
+    },
+    {
+      "path": "21-相机/gpu/shader/textureShader.cpp",
+      "language": "cpp",
+      "sizeLines": 41,
+      "fileCategory": "code"
+    },
+    {
+      "path": "21-相机/gpu/shader/textureShader.h",
+      "language": "c",
+      "sizeLines": 24,
+      "fileCategory": "code"
+    },
+    {
+      "path": "21-相机/gpu/texture.cpp",
+      "language": "cpp",
+      "sizeLines": 123,
+      "fileCategory": "code"
+    },
+    {
+      "path": "21-相机/gpu/texture.h",
+      "language": "c",
+      "sizeLines": 27,
+      "fileCategory": "code"
+    },
+    {
+      "path": "21-相机/gpu/vao.cpp",
+      "language": "cpp",
+      "sizeLines": 31,
+      "fileCategory": "code"
+    },
+    {
+      "path": "21-相机/gpu/vao.h",
+      "language": "c",
+      "sizeLines": 19,
+      "fileCategory": "code"
+    },
+    {
+      "path": "21-相机/main.cpp",
+      "language": "cpp",
+      "sizeLines": 172,
+      "fileCategory": "code"
+    },
+    {
+      "path": "21-相机/math/math.h",
+      "language": "c",
+      "sizeLines": 4,
+      "fileCategory": "code"
+    },
+    {
+      "path": "21-相机/math/mathFunctions.h",
+      "language": "c",
+      "sizeLines": 555,
+      "fileCategory": "code"
+    },
+    {
+      "path": "21-相机/math/matrix.h",
+      "language": "c",
+      "sizeLines": 211,
+      "fileCategory": "code"
+    },
+    {
+      "path": "21-相机/math/vector.h",
+      "language": "c",
+      "sizeLines": 326,
+      "fileCategory": "code"
+    },
+    {
+      "path": "21-相机/ui.slint",
+      "language": "slint",
+      "sizeLines": 14,
+      "fileCategory": "code"
+    },
+    {
+      "path": "22-鼠标操作/.agents/skills/.openspec-target",
+      "language": "unknown",
+      "sizeLines": 1,
+      "fileCategory": "code"
+    },
+    {
+      "path": "22-鼠标操作/.agents/skills/openspec-apply-change/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 188,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "22-鼠标操作/.agents/skills/openspec-archive-change/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 182,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "22-鼠标操作/.agents/skills/openspec-explore/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 308,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "22-鼠标操作/.agents/skills/openspec-propose/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 149,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "22-鼠标操作/.agents/skills/openspec-sync-specs/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 262,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "22-鼠标操作/AGENTS.md",
+      "language": "markdown",
+      "sizeLines": 44,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "22-鼠标操作/CMakeLists.txt",
+      "language": "txt",
+      "sizeLines": 38,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "22-鼠标操作/README.md",
+      "language": "markdown",
+      "sizeLines": 51,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "22-鼠标操作/application/CMakeLists.txt",
+      "language": "txt",
+      "sizeLines": 6,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "22-鼠标操作/application/camera.cpp",
+      "language": "cpp",
+      "sizeLines": 163,
+      "fileCategory": "code"
+    },
+    {
+      "path": "22-鼠标操作/application/camera.h",
+      "language": "c",
+      "sizeLines": 137,
+      "fileCategory": "code"
+    },
+    {
+      "path": "22-鼠标操作/application/image.cpp",
+      "language": "cpp",
+      "sizeLines": 49,
+      "fileCategory": "code"
+    },
+    {
+      "path": "22-鼠标操作/application/image.h",
+      "language": "c",
+      "sizeLines": 15,
+      "fileCategory": "code"
+    },
+    {
+      "path": "22-鼠标操作/application/stb_image.h",
+      "language": "c",
+      "sizeLines": 7762,
+      "fileCategory": "code"
+    },
+    {
+      "path": "22-鼠标操作/build.sh",
+      "language": "shell",
+      "sizeLines": 80,
+      "fileCategory": "script"
+    },
+    {
+      "path": "22-鼠标操作/global/base.h",
+      "language": "c",
+      "sizeLines": 67,
+      "fileCategory": "code"
+    },
+    {
+      "path": "22-鼠标操作/gpu/CMakeLists.txt",
+      "language": "txt",
+      "sizeLines": 3,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "22-鼠标操作/gpu/bufferObject.cpp",
+      "language": "cpp",
+      "sizeLines": 32,
+      "fileCategory": "code"
+    },
+    {
+      "path": "22-鼠标操作/gpu/bufferObject.h",
+      "language": "c",
+      "sizeLines": 17,
+      "fileCategory": "code"
+    },
+    {
+      "path": "22-鼠标操作/gpu/clipper.cpp",
+      "language": "cpp",
+      "sizeLines": 180,
+      "fileCategory": "code"
+    },
+    {
+      "path": "22-鼠标操作/gpu/clipper.h",
+      "language": "c",
+      "sizeLines": 22,
+      "fileCategory": "code"
+    },
+    {
+      "path": "22-鼠标操作/gpu/dataStructures.h",
+      "language": "c",
+      "sizeLines": 25,
+      "fileCategory": "code"
+    },
+    {
+      "path": "22-鼠标操作/gpu/frameBuffer.cpp",
+      "language": "cpp",
+      "sizeLines": 29,
+      "fileCategory": "code"
+    },
+    {
+      "path": "22-鼠标操作/gpu/frameBuffer.h",
+      "language": "c",
+      "sizeLines": 21,
+      "fileCategory": "code"
+    },
+    {
+      "path": "22-鼠标操作/gpu/gpu.cpp",
+      "language": "cpp",
+      "sizeLines": 488,
+      "fileCategory": "code"
+    },
+    {
+      "path": "22-鼠标操作/gpu/gpu.h",
+      "language": "c",
+      "sizeLines": 123,
+      "fileCategory": "code"
+    },
+    {
+      "path": "22-鼠标操作/gpu/raster.cpp",
+      "language": "cpp",
+      "sizeLines": 188,
+      "fileCategory": "code"
+    },
+    {
+      "path": "22-鼠标操作/gpu/raster.h",
+      "language": "c",
+      "sizeLines": 37,
+      "fileCategory": "code"
+    },
+    {
+      "path": "22-鼠标操作/gpu/shader.cpp",
+      "language": "cpp",
+      "sizeLines": 38,
+      "fileCategory": "code"
+    },
+    {
+      "path": "22-鼠标操作/gpu/shader.h",
+      "language": "c",
+      "sizeLines": 42,
+      "fileCategory": "code"
+    },
+    {
+      "path": "22-鼠标操作/gpu/shader/defaultShader.cpp",
+      "language": "cpp",
+      "sizeLines": 35,
+      "fileCategory": "code"
+    },
+    {
+      "path": "22-鼠标操作/gpu/shader/defaultShader.h",
+      "language": "c",
+      "sizeLines": 22,
+      "fileCategory": "code"
+    },
+    {
+      "path": "22-鼠标操作/gpu/shader/textureShader.cpp",
+      "language": "cpp",
+      "sizeLines": 41,
+      "fileCategory": "code"
+    },
+    {
+      "path": "22-鼠标操作/gpu/shader/textureShader.h",
+      "language": "c",
+      "sizeLines": 24,
+      "fileCategory": "code"
+    },
+    {
+      "path": "22-鼠标操作/gpu/texture.cpp",
+      "language": "cpp",
+      "sizeLines": 123,
+      "fileCategory": "code"
+    },
+    {
+      "path": "22-鼠标操作/gpu/texture.h",
+      "language": "c",
+      "sizeLines": 27,
+      "fileCategory": "code"
+    },
+    {
+      "path": "22-鼠标操作/gpu/vao.cpp",
+      "language": "cpp",
+      "sizeLines": 31,
+      "fileCategory": "code"
+    },
+    {
+      "path": "22-鼠标操作/gpu/vao.h",
+      "language": "c",
+      "sizeLines": 19,
+      "fileCategory": "code"
+    },
+    {
+      "path": "22-鼠标操作/main.cpp",
+      "language": "cpp",
+      "sizeLines": 155,
+      "fileCategory": "code"
+    },
+    {
+      "path": "22-鼠标操作/math/math.h",
+      "language": "c",
+      "sizeLines": 6,
+      "fileCategory": "code"
+    },
+    {
+      "path": "22-鼠标操作/math/mathFunctions.h",
+      "language": "c",
+      "sizeLines": 573,
+      "fileCategory": "code"
+    },
+    {
+      "path": "22-鼠标操作/math/matrix.h",
+      "language": "c",
+      "sizeLines": 211,
+      "fileCategory": "code"
+    },
+    {
+      "path": "22-鼠标操作/math/quaternion.h",
+      "language": "c",
+      "sizeLines": 70,
+      "fileCategory": "code"
+    },
+    {
+      "path": "22-鼠标操作/math/vector.h",
+      "language": "c",
+      "sizeLines": 326,
+      "fileCategory": "code"
+    },
+    {
+      "path": "22-鼠标操作/openspec/changes/add-mouse-interaction/.openspec.yaml",
+      "language": "yaml",
+      "sizeLines": 2,
+      "fileCategory": "config"
+    },
+    {
+      "path": "22-鼠标操作/openspec/changes/add-mouse-interaction/design.md",
+      "language": "markdown",
+      "sizeLines": 162,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "22-鼠标操作/openspec/changes/add-mouse-interaction/proposal.md",
+      "language": "markdown",
+      "sizeLines": 53,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "22-鼠标操作/openspec/changes/add-mouse-interaction/specs/mouse-interaction/spec.md",
+      "language": "markdown",
+      "sizeLines": 126,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "22-鼠标操作/openspec/changes/add-mouse-interaction/tasks.md",
+      "language": "markdown",
+      "sizeLines": 56,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "22-鼠标操作/openspec/changes/convert-ui-to-qml/.openspec.yaml",
+      "language": "yaml",
+      "sizeLines": 2,
+      "fileCategory": "config"
+    },
+    {
+      "path": "22-鼠标操作/openspec/changes/convert-ui-to-qml/design.md",
+      "language": "markdown",
+      "sizeLines": 87,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "22-鼠标操作/openspec/changes/convert-ui-to-qml/proposal.md",
+      "language": "markdown",
+      "sizeLines": 31,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "22-鼠标操作/openspec/changes/convert-ui-to-qml/specs/qml-ui/spec.md",
+      "language": "markdown",
+      "sizeLines": 76,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "22-鼠标操作/openspec/changes/convert-ui-to-qml/tasks.md",
+      "language": "markdown",
+      "sizeLines": 37,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "22-鼠标操作/openspec/changes/move-interactions-to-camera/.openspec.yaml",
+      "language": "yaml",
+      "sizeLines": 2,
+      "fileCategory": "config"
+    },
+    {
+      "path": "22-鼠标操作/openspec/changes/move-interactions-to-camera/design.md",
+      "language": "markdown",
+      "sizeLines": 92,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "22-鼠标操作/openspec/changes/move-interactions-to-camera/proposal.md",
+      "language": "markdown",
+      "sizeLines": 31,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "22-鼠标操作/openspec/changes/move-interactions-to-camera/specs/mouse-interaction/spec.md",
+      "language": "markdown",
+      "sizeLines": 102,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "22-鼠标操作/openspec/changes/move-interactions-to-camera/tasks.md",
+      "language": "markdown",
+      "sizeLines": 39,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "22-鼠标操作/openspec/config.yaml",
+      "language": "yaml",
+      "sizeLines": 32,
+      "fileCategory": "config"
+    },
+    {
+      "path": "22-鼠标操作/ui/main.qml",
+      "language": "qml",
+      "sizeLines": 101,
+      "fileCategory": "code"
+    },
+    {
+      "path": "22-鼠标操作/ui/qmldir",
+      "language": "unknown",
+      "sizeLines": 1,
+      "fileCategory": "code"
+    },
+    {
+      "path": "22-鼠标操作/ui/rendererbridge.cpp",
+      "language": "cpp",
+      "sizeLines": 110,
+      "fileCategory": "code"
+    },
+    {
+      "path": "22-鼠标操作/ui/rendererbridge.h",
+      "language": "c",
+      "sizeLines": 60,
+      "fileCategory": "code"
+    },
+    {
+      "path": "23-光照/AGENTS.md",
+      "language": "markdown",
+      "sizeLines": 64,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "23-光照/CMakeLists.txt",
+      "language": "txt",
+      "sizeLines": 15,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "23-光照/README.md",
+      "language": "markdown",
+      "sizeLines": 30,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "23-光照/build.sh",
+      "language": "shell",
+      "sizeLines": 161,
+      "fileCategory": "script"
+    },
+    {
+      "path": "23-光照/src/CMakeLists.txt",
+      "language": "txt",
+      "sizeLines": 62,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "23-光照/src/application/CMakeLists.txt",
+      "language": "txt",
+      "sizeLines": 18,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "23-光照/src/application/application.cpp",
+      "language": "cpp",
+      "sizeLines": 53,
+      "fileCategory": "code"
+    },
+    {
+      "path": "23-光照/src/application/application.h",
+      "language": "c",
+      "sizeLines": 35,
+      "fileCategory": "code"
+    },
+    {
+      "path": "23-光照/src/application/camera.cpp",
+      "language": "cpp",
+      "sizeLines": 139,
+      "fileCategory": "code"
+    },
+    {
+      "path": "23-光照/src/application/camera.h",
+      "language": "c",
+      "sizeLines": 62,
+      "fileCategory": "code"
+    },
+    {
+      "path": "23-光照/src/application/image.cpp",
+      "language": "cpp",
+      "sizeLines": 56,
+      "fileCategory": "code"
+    },
+    {
+      "path": "23-光照/src/application/image.h",
+      "language": "c",
+      "sizeLines": 15,
+      "fileCategory": "code"
+    },
+    {
+      "path": "23-光照/src/application/stb_image.h",
+      "language": "c",
+      "sizeLines": 7762,
+      "fileCategory": "code"
+    },
+    {
+      "path": "23-光照/src/global/base.h",
+      "language": "c",
+      "sizeLines": 68,
+      "fileCategory": "code"
+    },
+    {
+      "path": "23-光照/src/gpu/CMakeLists.txt",
+      "language": "txt",
+      "sizeLines": 42,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "23-光照/src/gpu/bufferObject.cpp",
+      "language": "cpp",
+      "sizeLines": 32,
+      "fileCategory": "code"
+    },
+    {
+      "path": "23-光照/src/gpu/bufferObject.h",
+      "language": "c",
+      "sizeLines": 17,
+      "fileCategory": "code"
+    },
+    {
+      "path": "23-光照/src/gpu/clipper.cpp",
+      "language": "cpp",
+      "sizeLines": 180,
+      "fileCategory": "code"
+    },
+    {
+      "path": "23-光照/src/gpu/clipper.h",
+      "language": "c",
+      "sizeLines": 21,
+      "fileCategory": "code"
+    },
+    {
+      "path": "23-光照/src/gpu/dataStructures.h",
+      "language": "c",
+      "sizeLines": 57,
+      "fileCategory": "code"
+    },
+    {
+      "path": "23-光照/src/gpu/frameBuffer.cpp",
+      "language": "cpp",
+      "sizeLines": 29,
+      "fileCategory": "code"
+    },
+    {
+      "path": "23-光照/src/gpu/frameBuffer.h",
+      "language": "c",
+      "sizeLines": 18,
+      "fileCategory": "code"
+    },
+    {
+      "path": "23-光照/src/gpu/gpu.cpp",
+      "language": "cpp",
+      "sizeLines": 497,
+      "fileCategory": "code"
+    },
+    {
+      "path": "23-光照/src/gpu/gpu.h",
+      "language": "c",
+      "sizeLines": 111,
+      "fileCategory": "code"
+    },
+    {
+      "path": "23-光照/src/gpu/raster.cpp",
+      "language": "cpp",
+      "sizeLines": 192,
+      "fileCategory": "code"
+    },
+    {
+      "path": "23-光照/src/gpu/raster.h",
+      "language": "c",
+      "sizeLines": 37,
+      "fileCategory": "code"
+    },
+    {
+      "path": "23-光照/src/gpu/shader.cpp",
+      "language": "cpp",
+      "sizeLines": 39,
+      "fileCategory": "code"
+    },
+    {
+      "path": "23-光照/src/gpu/shader.h",
+      "language": "c",
+      "sizeLines": 49,
+      "fileCategory": "code"
+    },
+    {
+      "path": "23-光照/src/gpu/shader/defaultShader.cpp",
+      "language": "cpp",
+      "sizeLines": 35,
+      "fileCategory": "code"
+    },
+    {
+      "path": "23-光照/src/gpu/shader/defaultShader.h",
+      "language": "c",
+      "sizeLines": 22,
+      "fileCategory": "code"
+    },
+    {
+      "path": "23-光照/src/gpu/shader/lightShader.cpp",
+      "language": "cpp",
+      "sizeLines": 94,
+      "fileCategory": "code"
+    },
+    {
+      "path": "23-光照/src/gpu/shader/lightShader.h",
+      "language": "c",
+      "sizeLines": 45,
+      "fileCategory": "code"
+    },
+    {
+      "path": "23-光照/src/gpu/shader/textureShader.cpp",
+      "language": "cpp",
+      "sizeLines": 41,
+      "fileCategory": "code"
+    },
+    {
+      "path": "23-光照/src/gpu/shader/textureShader.h",
+      "language": "c",
+      "sizeLines": 24,
+      "fileCategory": "code"
+    },
+    {
+      "path": "23-光照/src/gpu/texture.cpp",
+      "language": "cpp",
+      "sizeLines": 129,
+      "fileCategory": "code"
+    },
+    {
+      "path": "23-光照/src/gpu/texture.h",
+      "language": "c",
+      "sizeLines": 27,
+      "fileCategory": "code"
+    },
+    {
+      "path": "23-光照/src/gpu/vao.cpp",
+      "language": "cpp",
+      "sizeLines": 31,
+      "fileCategory": "code"
+    },
+    {
+      "path": "23-光照/src/gpu/vao.h",
+      "language": "c",
+      "sizeLines": 19,
+      "fileCategory": "code"
+    },
+    {
+      "path": "23-光照/src/main.cpp",
+      "language": "cpp",
+      "sizeLines": 277,
+      "fileCategory": "code"
+    },
+    {
+      "path": "23-光照/src/math/math.h",
+      "language": "c",
+      "sizeLines": 4,
+      "fileCategory": "code"
+    },
+    {
+      "path": "23-光照/src/math/mathFunctions.h",
+      "language": "c",
+      "sizeLines": 554,
+      "fileCategory": "code"
+    },
+    {
+      "path": "23-光照/src/math/matrix.h",
+      "language": "c",
+      "sizeLines": 211,
+      "fileCategory": "code"
+    },
+    {
+      "path": "23-光照/src/math/vector.h",
+      "language": "c",
+      "sizeLines": 327,
+      "fileCategory": "code"
+    },
+    {
+      "path": "23-光照/src/ui/Main.qml",
+      "language": "qml",
+      "sizeLines": 89,
+      "fileCategory": "code"
+    },
+    {
+      "path": "23-光照/src/ui/frameview.cpp",
+      "language": "cpp",
+      "sizeLines": 40,
+      "fileCategory": "code"
+    },
+    {
+      "path": "23-光照/src/ui/frameview.h",
+      "language": "c",
+      "sizeLines": 34,
+      "fileCategory": "code"
+    },
+    {
+      "path": "23-光照/src/ui/rendererbridge.cpp",
+      "language": "cpp",
+      "sizeLines": 173,
+      "fileCategory": "code"
+    },
+    {
+      "path": "23-光照/src/ui/rendererbridge.h",
+      "language": "c",
+      "sizeLines": 98,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/.claude/settings.local.json",
+      "language": "json",
+      "sizeLines": 13,
+      "fileCategory": "config"
+    },
+    {
+      "path": "24-模型/AGENTS.md",
+      "language": "markdown",
+      "sizeLines": 34,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "24-模型/CLAUDE.md",
+      "language": "markdown",
+      "sizeLines": 44,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "24-模型/CMakeLists.txt",
+      "language": "txt",
+      "sizeLines": 67,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "24-模型/CMakeSettings.json",
+      "language": "json",
+      "sizeLines": 37,
+      "fileCategory": "config"
+    },
+    {
+      "path": "24-模型/README.md",
+      "language": "markdown",
+      "sizeLines": 30,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "24-模型/application/CMakeLists.txt",
+      "language": "txt",
+      "sizeLines": 10,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "24-模型/application/application.cpp",
+      "language": "cpp",
+      "sizeLines": 48,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/application/application.h",
+      "language": "c",
+      "sizeLines": 26,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/application/camera.cpp",
+      "language": "cpp",
+      "sizeLines": 118,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/application/camera.h",
+      "language": "c",
+      "sizeLines": 61,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/application/image.cpp",
+      "language": "cpp",
+      "sizeLines": 97,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/application/image.h",
+      "language": "c",
+      "sizeLines": 22,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/application/model.cpp",
+      "language": "cpp",
+      "sizeLines": 384,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/application/model.h",
+      "language": "c",
+      "sizeLines": 152,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/application/stb_image.h",
+      "language": "c",
+      "sizeLines": 7762,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/assets/model/Fist Fight B.fbx",
+      "language": "fbx",
+      "sizeLines": 54122,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/assets/model/bag/backpack.mtl",
+      "language": "mtl",
+      "sizeLines": 16,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/assets/model/bag/backpack.obj",
+      "language": "obj",
+      "sizeLines": 199481,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/assets/model/bag/source_attribution.txt",
+      "language": "txt",
+      "sizeLines": 2,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "24-模型/assets/model/dinosaur/source/Rampaging T-Rex.glb",
+      "language": "glb",
+      "sizeLines": 78824,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/build.sh",
+      "language": "shell",
+      "sizeLines": 161,
+      "fileCategory": "script"
+    },
+    {
+      "path": "24-模型/global/base.h",
+      "language": "c",
+      "sizeLines": 67,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/gpu/CMakeLists.txt",
+      "language": "txt",
+      "sizeLines": 3,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "24-模型/gpu/bufferObject.cpp",
+      "language": "cpp",
+      "sizeLines": 32,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/gpu/bufferObject.h",
+      "language": "c",
+      "sizeLines": 17,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/gpu/clipper.cpp",
+      "language": "cpp",
+      "sizeLines": 187,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/gpu/clipper.h",
+      "language": "c",
+      "sizeLines": 21,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/gpu/dataStructures.h",
+      "language": "c",
+      "sizeLines": 26,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/gpu/frameBuffer.cpp",
+      "language": "cpp",
+      "sizeLines": 29,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/gpu/frameBuffer.h",
+      "language": "c",
+      "sizeLines": 19,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/gpu/gpu.cpp",
+      "language": "cpp",
+      "sizeLines": 490,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/gpu/gpu.h",
+      "language": "c",
+      "sizeLines": 124,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/gpu/raster.cpp",
+      "language": "cpp",
+      "sizeLines": 192,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/gpu/raster.h",
+      "language": "c",
+      "sizeLines": 37,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/gpu/shader.cpp",
+      "language": "cpp",
+      "sizeLines": 39,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/gpu/shader.h",
+      "language": "c",
+      "sizeLines": 56,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/gpu/shader/defaultShader.cpp",
+      "language": "cpp",
+      "sizeLines": 35,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/gpu/shader/defaultShader.h",
+      "language": "c",
+      "sizeLines": 17,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/gpu/shader/lightShader.cpp",
+      "language": "cpp",
+      "sizeLines": 64,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/gpu/shader/lightShader.h",
+      "language": "c",
+      "sizeLines": 31,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/gpu/shader/textureShader.cpp",
+      "language": "cpp",
+      "sizeLines": 41,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/gpu/shader/textureShader.h",
+      "language": "c",
+      "sizeLines": 19,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/gpu/texture.cpp",
+      "language": "cpp",
+      "sizeLines": 136,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/gpu/texture.h",
+      "language": "c",
+      "sizeLines": 28,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/gpu/vao.cpp",
+      "language": "cpp",
+      "sizeLines": 31,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/gpu/vao.h",
+      "language": "c",
+      "sizeLines": 19,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/main.cpp",
+      "language": "cpp",
+      "sizeLines": 167,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/math/math.h",
+      "language": "c",
+      "sizeLines": 4,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/math/mathFunctions.h",
+      "language": "c",
+      "sizeLines": 556,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/math/matrix.h",
+      "language": "c",
+      "sizeLines": 211,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/math/vector.h",
+      "language": "c",
+      "sizeLines": 327,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/bin/assimp/assimp-vc143-mtd.dll",
+      "language": "dll",
+      "sizeLines": 56486,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/Base64.hpp",
+      "language": "cpp",
+      "sizeLines": 90,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/BaseImporter.h",
+      "language": "c",
+      "sizeLines": 396,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/Bitmap.h",
+      "language": "c",
+      "sizeLines": 133,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/BlobIOSystem.h",
+      "language": "c",
+      "sizeLines": 323,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/ByteSwapper.h",
+      "language": "c",
+      "sizeLines": 292,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/ColladaMetaData.h",
+      "language": "c",
+      "sizeLines": 56,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/Compiler/poppack1.h",
+      "language": "c",
+      "sizeLines": 22,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/Compiler/pstdint.h",
+      "language": "c",
+      "sizeLines": 912,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/Compiler/pushpack1.h",
+      "language": "c",
+      "sizeLines": 43,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/CreateAnimMesh.h",
+      "language": "c",
+      "sizeLines": 77,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/DefaultIOStream.h",
+      "language": "c",
+      "sizeLines": 139,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/DefaultIOSystem.h",
+      "language": "c",
+      "sizeLines": 99,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/DefaultLogger.hpp",
+      "language": "cpp",
+      "sizeLines": 193,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/Exceptional.h",
+      "language": "c",
+      "sizeLines": 182,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/Exporter.hpp",
+      "language": "cpp",
+      "sizeLines": 509,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/GenericProperty.h",
+      "language": "c",
+      "sizeLines": 133,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/GltfMaterial.h",
+      "language": "c",
+      "sizeLines": 74,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/Hash.h",
+      "language": "c",
+      "sizeLines": 122,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/IOStream.hpp",
+      "language": "cpp",
+      "sizeLines": 142,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/IOStreamBuffer.h",
+      "language": "c",
+      "sizeLines": 352,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/IOSystem.hpp",
+      "language": "cpp",
+      "sizeLines": 342,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/Importer.hpp",
+      "language": "cpp",
+      "sizeLines": 685,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/LineSplitter.h",
+      "language": "c",
+      "sizeLines": 273,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/LogAux.h",
+      "language": "c",
+      "sizeLines": 117,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/LogStream.hpp",
+      "language": "cpp",
+      "sizeLines": 108,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/Logger.hpp",
+      "language": "cpp",
+      "sizeLines": 303,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/MathFunctions.h",
+      "language": "c",
+      "sizeLines": 105,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/MemoryIOWrapper.h",
+      "language": "c",
+      "sizeLines": 250,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/NullLogger.hpp",
+      "language": "cpp",
+      "sizeLines": 109,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/ObjMaterial.h",
+      "language": "c",
+      "sizeLines": 84,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/ParsingUtils.h",
+      "language": "c",
+      "sizeLines": 272,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/Profiler.h",
+      "language": "c",
+      "sizeLines": 103,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/ProgressHandler.hpp",
+      "language": "cpp",
+      "sizeLines": 150,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/RemoveComments.h",
+      "language": "c",
+      "sizeLines": 93,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/SGSpatialSort.h",
+      "language": "c",
+      "sizeLines": 155,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/SceneCombiner.h",
+      "language": "c",
+      "sizeLines": 389,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/SkeletonMeshBuilder.h",
+      "language": "c",
+      "sizeLines": 128,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/SmallVector.h",
+      "language": "c",
+      "sizeLines": 164,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/SmoothingGroups.h",
+      "language": "c",
+      "sizeLines": 114,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/SmoothingGroups.inl",
+      "language": "inl",
+      "sizeLines": 141,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/SpatialSort.h",
+      "language": "c",
+      "sizeLines": 190,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/StandardShapes.h",
+      "language": "c",
+      "sizeLines": 206,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/StreamReader.h",
+      "language": "c",
+      "sizeLines": 344,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/StreamWriter.h",
+      "language": "c",
+      "sizeLines": 307,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/StringComparison.h",
+      "language": "c",
+      "sizeLines": 224,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/StringUtils.h",
+      "language": "c",
+      "sizeLines": 279,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/Subdivision.h",
+      "language": "c",
+      "sizeLines": 131,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/TinyFormatter.h",
+      "language": "c",
+      "sizeLines": 181,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/Vertex.h",
+      "language": "c",
+      "sizeLines": 299,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/XMLTools.h",
+      "language": "c",
+      "sizeLines": 88,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/XmlParser.h",
+      "language": "c",
+      "sizeLines": 573,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/ZipArchiveIOSystem.h",
+      "language": "c",
+      "sizeLines": 94,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/aabb.h",
+      "language": "c",
+      "sizeLines": 81,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/ai_assert.h",
+      "language": "c",
+      "sizeLines": 74,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/anim.h",
+      "language": "c",
+      "sizeLines": 554,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/camera.h",
+      "language": "c",
+      "sizeLines": 234,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/cexport.h",
+      "language": "c",
+      "sizeLines": 273,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/cfileio.h",
+      "language": "c",
+      "sizeLines": 141,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/cimport.h",
+      "language": "c",
+      "sizeLines": 1235,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/color4.h",
+      "language": "c",
+      "sizeLines": 101,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/color4.inl",
+      "language": "inl",
+      "sizeLines": 249,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/commonMetaData.h",
+      "language": "c",
+      "sizeLines": 69,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/config.h",
+      "language": "c",
+      "sizeLines": 1110,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/defs.h",
+      "language": "c",
+      "sizeLines": 336,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/fast_atof.h",
+      "language": "c",
+      "sizeLines": 385,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/importerdesc.h",
+      "language": "c",
+      "sizeLines": 154,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/light.h",
+      "language": "c",
+      "sizeLines": 258,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/material.h",
+      "language": "c",
+      "sizeLines": 1681,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/material.inl",
+      "language": "inl",
+      "sizeLines": 402,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/matrix3x3.h",
+      "language": "c",
+      "sizeLines": 178,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/matrix3x3.inl",
+      "language": "inl",
+      "sizeLines": 359,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/matrix4x4.h",
+      "language": "c",
+      "sizeLines": 276,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/matrix4x4.inl",
+      "language": "inl",
+      "sizeLines": 677,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/mesh.h",
+      "language": "c",
+      "sizeLines": 1042,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/metadata.h",
+      "language": "c",
+      "sizeLines": 535,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/pbrmaterial.h",
+      "language": "c",
+      "sizeLines": 89,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/postprocess.h",
+      "language": "c",
+      "sizeLines": 708,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/qnan.h",
+      "language": "c",
+      "sizeLines": 162,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/quaternion.h",
+      "language": "c",
+      "sizeLines": 143,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/quaternion.inl",
+      "language": "inl",
+      "sizeLines": 311,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/scene.h",
+      "language": "c",
+      "sizeLines": 456,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/texture.h",
+      "language": "c",
+      "sizeLines": 222,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/types.h",
+      "language": "c",
+      "sizeLines": 538,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/vector2.h",
+      "language": "c",
+      "sizeLines": 109,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/vector2.inl",
+      "language": "inl",
+      "sizeLines": 248,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/vector3.h",
+      "language": "c",
+      "sizeLines": 167,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/vector3.inl",
+      "language": "inl",
+      "sizeLines": 284,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/include/assimp/version.h",
+      "language": "c",
+      "sizeLines": 122,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/lib/assimp/assimp-vc143-mtd.lib",
+      "language": "lib",
+      "sizeLines": 1547,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/thirdParty/lib/assimp/zlibstaticd.lib",
+      "language": "lib",
+      "sizeLines": 1573,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/ui/Main.qml",
+      "language": "qml",
+      "sizeLines": 89,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/ui/frameview.cpp",
+      "language": "cpp",
+      "sizeLines": 40,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/ui/frameview.h",
+      "language": "c",
+      "sizeLines": 34,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/ui/rendererbridge.cpp",
+      "language": "cpp",
+      "sizeLines": 171,
+      "fileCategory": "code"
+    },
+    {
+      "path": "24-模型/ui/rendererbridge.h",
+      "language": "c",
+      "sizeLines": 72,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AGENTS.md",
+      "language": "markdown",
+      "sizeLines": 41,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "README.md",
+      "language": "markdown",
+      "sizeLines": 186,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "openspec/config.yaml",
+      "language": "yaml",
+      "sizeLines": 32,
+      "fileCategory": "config"
+    },
+    {
+      "path": "slint/bin/slint-compiler",
+      "language": "unknown",
+      "sizeLines": 1004050,
+      "fileCategory": "code"
+    },
+    {
+      "path": "slint/include/slint/private/slint_brush.h",
+      "language": "c",
+      "sizeLines": 388,
+      "fileCategory": "code"
+    },
+    {
+      "path": "slint/include/slint/private/slint_brush_internal.h",
+      "language": "c",
+      "sizeLines": 227,
+      "fileCategory": "code"
+    },
+    {
+      "path": "slint/include/slint/private/slint_builtin_structs.h",
+      "language": "c",
+      "sizeLines": 50,
+      "fileCategory": "code"
+    },
+    {
+      "path": "slint/include/slint/private/slint_builtin_structs_internal.h",
+      "language": "c",
+      "sizeLines": 131,
+      "fileCategory": "code"
+    },
+    {
+      "path": "slint/include/slint/private/slint_callbacks.h",
+      "language": "c",
+      "sizeLines": 112,
+      "fileCategory": "code"
+    },
+    {
+      "path": "slint/include/slint/private/slint_color.h",
+      "language": "c",
+      "sizeLines": 323,
+      "fileCategory": "code"
+    },
+    {
+      "path": "slint/include/slint/private/slint_color_internal.h",
+      "language": "c",
+      "sizeLines": 76,
+      "fileCategory": "code"
+    },
+    {
+      "path": "slint/include/slint/private/slint_config.h",
+      "language": "c",
+      "sizeLines": 32,
+      "fileCategory": "code"
+    },
+    {
+      "path": "slint/include/slint/private/slint_enums.h",
+      "language": "c",
+      "sizeLines": 328,
+      "fileCategory": "code"
+    },
+    {
+      "path": "slint/include/slint/private/slint_enums_internal.h",
+      "language": "c",
+      "sizeLines": 454,
+      "fileCategory": "code"
+    },
+    {
+      "path": "slint/include/slint/private/slint_events_internal.h",
+      "language": "c",
+      "sizeLines": 423,
+      "fileCategory": "code"
+    },
+    {
+      "path": "slint/include/slint/private/slint_generated_public.h",
+      "language": "c",
+      "sizeLines": 115,
+      "fileCategory": "code"
+    },
+    {
+      "path": "slint/include/slint/private/slint_image.h",
+      "language": "c",
+      "sizeLines": 299,
+      "fileCategory": "code"
+    },
+    {
+      "path": "slint/include/slint/private/slint_image_internal.h",
+      "language": "c",
+      "sizeLines": 1056,
+      "fileCategory": "code"
+    },
+    {
+      "path": "slint/include/slint/private/slint_internal.h",
+      "language": "c",
+      "sizeLines": 2103,
+      "fileCategory": "code"
+    },
+    {
+      "path": "slint/include/slint/private/slint_interpreter_generated_public.h",
+      "language": "c",
+      "sizeLines": 74,
+      "fileCategory": "code"
+    },
+    {
+      "path": "slint/include/slint/private/slint_interpreter_internal.h",
+      "language": "c",
+      "sizeLines": 372,
+      "fileCategory": "code"
+    },
+    {
+      "path": "slint/include/slint/private/slint_item_tree.h",
+      "language": "c",
+      "sizeLines": 118,
+      "fileCategory": "code"
+    },
+    {
+      "path": "slint/include/slint/private/slint_keys.h",
+      "language": "c",
+      "sizeLines": 86,
+      "fileCategory": "code"
+    },
+    {
+      "path": "slint/include/slint/private/slint_keys_internal.h",
+      "language": "c",
+      "sizeLines": 81,
+      "fileCategory": "code"
+    },
+    {
+      "path": "slint/include/slint/private/slint_live_preview.h",
+      "language": "c",
+      "sizeLines": 401,
+      "fileCategory": "code"
+    },
+    {
+      "path": "slint/include/slint/private/slint_models.h",
+      "language": "c",
+      "sizeLines": 1249,
+      "fileCategory": "code"
+    },
+    {
+      "path": "slint/include/slint/private/slint_pathdata.h",
+      "language": "c",
+      "sizeLines": 68,
+      "fileCategory": "code"
+    },
+    {
+      "path": "slint/include/slint/private/slint_pathdata_internal.h",
+      "language": "c",
+      "sizeLines": 549,
+      "fileCategory": "code"
+    },
+    {
+      "path": "slint/include/slint/private/slint_platform_internal.h",
+      "language": "c",
+      "sizeLines": 300,
+      "fileCategory": "code"
+    },
+    {
+      "path": "slint/include/slint/private/slint_point.h",
+      "language": "c",
+      "sizeLines": 48,
+      "fileCategory": "code"
+    },
+    {
+      "path": "slint/include/slint/private/slint_properties.h",
+      "language": "c",
+      "sizeLines": 454,
+      "fileCategory": "code"
+    },
+    {
+      "path": "slint/include/slint/private/slint_properties_internal.h",
+      "language": "c",
+      "sizeLines": 264,
+      "fileCategory": "code"
+    },
+    {
+      "path": "slint/include/slint/private/slint_qt_internal.h",
+      "language": "c",
+      "sizeLines": 1883,
+      "fileCategory": "code"
+    },
+    {
+      "path": "slint/include/slint/private/slint_sharedvector.h",
+      "language": "c",
+      "sizeLines": 249,
+      "fileCategory": "code"
+    },
+    {
+      "path": "slint/include/slint/private/slint_sharedvector_internal.h",
+      "language": "c",
+      "sizeLines": 32,
+      "fileCategory": "code"
+    },
+    {
+      "path": "slint/include/slint/private/slint_size.h",
+      "language": "c",
+      "sizeLines": 44,
+      "fileCategory": "code"
+    },
+    {
+      "path": "slint/include/slint/private/slint_string.h",
+      "language": "c",
+      "sizeLines": 292,
+      "fileCategory": "code"
+    },
+    {
+      "path": "slint/include/slint/private/slint_string_internal.h",
+      "language": "c",
+      "sizeLines": 98,
+      "fileCategory": "code"
+    },
+    {
+      "path": "slint/include/slint/private/slint_testing_internal.h",
+      "language": "c",
+      "sizeLines": 70,
+      "fileCategory": "code"
+    },
+    {
+      "path": "slint/include/slint/private/slint_tests_helpers.h",
+      "language": "c",
+      "sizeLines": 88,
+      "fileCategory": "code"
+    },
+    {
+      "path": "slint/include/slint/private/slint_timer.h",
+      "language": "c",
+      "sizeLines": 131,
+      "fileCategory": "code"
+    },
+    {
+      "path": "slint/include/slint/private/slint_timer_internal.h",
+      "language": "c",
+      "sizeLines": 61,
+      "fileCategory": "code"
+    },
+    {
+      "path": "slint/include/slint/private/slint_window.h",
+      "language": "c",
+      "sizeLines": 778,
+      "fileCategory": "code"
+    },
+    {
+      "path": "slint/include/slint/private/vtable.h",
+      "language": "c",
+      "sizeLines": 270,
+      "fileCategory": "code"
+    },
+    {
+      "path": "slint/include/slint/slint-interpreter.h",
+      "language": "c",
+      "sizeLines": 1084,
+      "fileCategory": "code"
+    },
+    {
+      "path": "slint/include/slint/slint-platform.h",
+      "language": "c",
+      "sizeLines": 1021,
+      "fileCategory": "code"
+    },
+    {
+      "path": "slint/include/slint/slint-stm32.h",
+      "language": "c",
+      "sizeLines": 195,
+      "fileCategory": "code"
+    },
+    {
+      "path": "slint/include/slint/slint-testing.h",
+      "language": "c",
+      "sizeLines": 545,
+      "fileCategory": "code"
+    },
+    {
+      "path": "slint/include/slint/slint.h",
+      "language": "c",
+      "sizeLines": 733,
+      "fileCategory": "code"
+    },
+    {
+      "path": "slint/include/slint/slint_interpreter.h",
+      "language": "c",
+      "sizeLines": 7,
+      "fileCategory": "code"
+    },
+    {
+      "path": "slint/lib/cmake/Slint/SlintConfig.cmake",
+      "language": "cmake",
+      "sizeLines": 90,
+      "fileCategory": "code"
+    },
+    {
+      "path": "slint/lib/cmake/Slint/SlintConfigVersion.cmake",
+      "language": "cmake",
+      "sizeLines": 65,
+      "fileCategory": "code"
+    },
+    {
+      "path": "slint/lib/cmake/Slint/SlintMacro.cmake",
+      "language": "cmake",
+      "sizeLines": 105,
+      "fileCategory": "code"
+    },
+    {
+      "path": "slint/lib/cmake/Slint/SlintTargets.cmake",
+      "language": "cmake",
+      "sizeLines": 117,
+      "fileCategory": "code"
+    },
+    {
+      "path": "slint/lib/libslint_cpp.a",
+      "language": "a",
+      "sizeLines": 15087578,
+      "fileCategory": "code"
+    },
+    {
+      "path": "依赖安装.md",
+      "language": "markdown",
+      "sizeLines": 6,
+      "fileCategory": "docs"
+    }
+  ],
+  "totalFiles": 890,
+  "filteredByIgnore": 0,
+  "estimatedComplexity": "very-large",
+  "stats": {
+    "filesScanned": 890,
+    "byCategory": {
+      "code": 717,
+      "docs": 129,
+      "config": 29,
+      "script": 15
+    },
+    "byLanguage": {
+      "unknown": 12,
+      "markdown": 75,
+      "json": 22,
+      "txt": 54,
+      "c": 438,
+      "cpp": 223,
+      "slint": 21,
+      "shell": 15,
+      "yaml": 7,
+      "qml": 3,
+      "fbx": 1,
+      "mtl": 1,
+      "obj": 1,
+      "glb": 1,
+      "dll": 1,
+      "inl": 8,
+      "lib": 2,
+      "cmake": 4,
+      "a": 1
+    }
+  }
+}

@@ -1,0 +1,218 @@
+{
+  "batchIndex": 10,
+  "files": [
+    {
+      "path": "12-顶点对象/application/application.cpp",
+      "language": "cpp",
+      "sizeLines": 39,
+      "fileCategory": "code"
+    },
+    {
+      "path": "12-顶点对象/application/application.h",
+      "language": "c",
+      "sizeLines": 32,
+      "fileCategory": "code"
+    },
+    {
+      "path": "12-顶点对象/application/image.cpp",
+      "language": "cpp",
+      "sizeLines": 43,
+      "fileCategory": "code"
+    },
+    {
+      "path": "12-顶点对象/application/image.h",
+      "language": "c",
+      "sizeLines": 15,
+      "fileCategory": "code"
+    },
+    {
+      "path": "12-顶点对象/application/stb_image.h",
+      "language": "c",
+      "sizeLines": 7762,
+      "fileCategory": "code"
+    },
+    {
+      "path": "12-顶点对象/global/base.h",
+      "language": "c",
+      "sizeLines": 38,
+      "fileCategory": "code"
+    },
+    {
+      "path": "12-顶点对象/gpu/bufferObject.cpp",
+      "language": "cpp",
+      "sizeLines": 28,
+      "fileCategory": "code"
+    },
+    {
+      "path": "12-顶点对象/gpu/bufferObject.h",
+      "language": "c",
+      "sizeLines": 16,
+      "fileCategory": "code"
+    },
+    {
+      "path": "12-顶点对象/gpu/dataStructures.h",
+      "language": "c",
+      "sizeLines": 23,
+      "fileCategory": "code"
+    },
+    {
+      "path": "12-顶点对象/gpu/frameBuffer.cpp",
+      "language": "cpp",
+      "sizeLines": 23,
+      "fileCategory": "code"
+    },
+    {
+      "path": "12-顶点对象/gpu/frameBuffer.h",
+      "language": "c",
+      "sizeLines": 17,
+      "fileCategory": "code"
+    },
+    {
+      "path": "12-顶点对象/gpu/gpu.cpp",
+      "language": "cpp",
+      "sizeLines": 75,
+      "fileCategory": "code"
+    },
+    {
+      "path": "12-顶点对象/gpu/gpu.h",
+      "language": "c",
+      "sizeLines": 41,
+      "fileCategory": "code"
+    },
+    {
+      "path": "12-顶点对象/gpu/raster.cpp",
+      "language": "cpp",
+      "sizeLines": 161,
+      "fileCategory": "code"
+    },
+    {
+      "path": "12-顶点对象/gpu/raster.h",
+      "language": "c",
+      "sizeLines": 30,
+      "fileCategory": "code"
+    },
+    {
+      "path": "12-顶点对象/gpu/vao.cpp",
+      "language": "cpp",
+      "sizeLines": 20,
+      "fileCategory": "code"
+    },
+    {
+      "path": "12-顶点对象/gpu/vao.h",
+      "language": "c",
+      "sizeLines": 24,
+      "fileCategory": "code"
+    },
+    {
+      "path": "12-顶点对象/main.cpp",
+      "language": "cpp",
+      "sizeLines": 72,
+      "fileCategory": "code"
+    },
+    {
+      "path": "12-顶点对象/math/math.h",
+      "language": "c",
+      "sizeLines": 4,
+      "fileCategory": "code"
+    },
+    {
+      "path": "12-顶点对象/math/mathFunctions.h",
+      "language": "c",
+      "sizeLines": 526,
+      "fileCategory": "code"
+    },
+    {
+      "path": "12-顶点对象/math/matrix.h",
+      "language": "c",
+      "sizeLines": 210,
+      "fileCategory": "code"
+    },
+    {
+      "path": "12-顶点对象/math/vector.h",
+      "language": "c",
+      "sizeLines": 322,
+      "fileCategory": "code"
+    }
+  ],
+  "batchImportData": {
+    "12-顶点对象/application/application.cpp": [
+      "12-顶点对象/application/application.h"
+    ],
+    "12-顶点对象/application/application.h": [
+      "12-顶点对象/global/base.h"
+    ],
+    "12-顶点对象/application/image.cpp": [
+      "12-顶点对象/application/image.h",
+      "12-顶点对象/application/stb_image.h"
+    ],
+    "12-顶点对象/application/image.h": [
+      "12-顶点对象/global/base.h"
+    ],
+    "12-顶点对象/application/stb_image.h": [],
+    "12-顶点对象/global/base.h": [],
+    "12-顶点对象/gpu/bufferObject.cpp": [
+      "12-顶点对象/gpu/bufferObject.h"
+    ],
+    "12-顶点对象/gpu/bufferObject.h": [
+      "12-顶点对象/global/base.h"
+    ],
+    "12-顶点对象/gpu/dataStructures.h": [
+      "12-顶点对象/global/base.h",
+      "12-顶点对象/math/math.h"
+    ],
+    "12-顶点对象/gpu/frameBuffer.cpp": [
+      "12-顶点对象/gpu/frameBuffer.h"
+    ],
+    "12-顶点对象/gpu/frameBuffer.h": [
+      "12-顶点对象/global/base.h"
+    ],
+    "12-顶点对象/gpu/gpu.cpp": [
+      "12-顶点对象/gpu/gpu.h",
+      "12-顶点对象/gpu/raster.h"
+    ],
+    "12-顶点对象/gpu/gpu.h": [
+      "12-顶点对象/global/base.h",
+      "12-顶点对象/gpu/bufferObject.h",
+      "12-顶点对象/gpu/dataStructures.h",
+      "12-顶点对象/gpu/frameBuffer.h",
+      "12-顶点对象/gpu/vao.h",
+      "12-顶点对象/math/math.h"
+    ],
+    "12-顶点对象/gpu/raster.cpp": [
+      "12-顶点对象/gpu/dataStructures.h",
+      "12-顶点对象/gpu/raster.h",
+      "12-顶点对象/math/math.h"
+    ],
+    "12-顶点对象/gpu/raster.h": [
+      "12-顶点对象/global/base.h",
+      "12-顶点对象/gpu/dataStructures.h"
+    ],
+    "12-顶点对象/gpu/vao.cpp": [
+      "12-顶点对象/gpu/vao.h"
+    ],
+    "12-顶点对象/gpu/vao.h": [
+      "12-顶点对象/global/base.h",
+      "12-顶点对象/gpu/dataStructures.h"
+    ],
+    "12-顶点对象/main.cpp": [
+      "12-顶点对象/application/application.h",
+      "12-顶点对象/gpu/dataStructures.h",
+      "12-顶点对象/gpu/gpu.h"
+    ],
+    "12-顶点对象/math/math.h": [
+      "12-顶点对象/math/mathFunctions.h",
+      "12-顶点对象/math/matrix.h",
+      "12-顶点对象/math/vector.h"
+    ],
+    "12-顶点对象/math/mathFunctions.h": [
+      "12-顶点对象/global/base.h",
+      "12-顶点对象/math/matrix.h",
+      "12-顶点对象/math/vector.h"
+    ],
+    "12-顶点对象/math/matrix.h": [
+      "12-顶点对象/math/vector.h"
+    ],
+    "12-顶点对象/math/vector.h": []
+  },
+  "neighborMap": {}
+}

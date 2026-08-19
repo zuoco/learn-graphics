@@ -1,0 +1,108 @@
+{
+  "projectRoot": "/home/zcli/learn/learn-graphics-slint",
+  "batchFiles": [
+    {"path": "24-模型/application/application.cpp", "language": "cpp", "sizeLines": 48, "fileCategory": "code"},
+    {"path": "24-模型/application/application.h", "language": "c", "sizeLines": 26, "fileCategory": "code"},
+    {"path": "24-模型/application/camera.cpp", "language": "cpp", "sizeLines": 118, "fileCategory": "code"},
+    {"path": "24-模型/application/camera.h", "language": "c", "sizeLines": 61, "fileCategory": "code"},
+    {"path": "24-模型/application/image.cpp", "language": "cpp", "sizeLines": 97, "fileCategory": "code"},
+    {"path": "24-模型/application/image.h", "language": "c", "sizeLines": 22, "fileCategory": "code"},
+    {"path": "24-模型/application/model.cpp", "language": "cpp", "sizeLines": 384, "fileCategory": "code"},
+    {"path": "24-模型/application/model.h", "language": "c", "sizeLines": 152, "fileCategory": "code"},
+    {"path": "24-模型/application/stb_image.h", "language": "c", "sizeLines": 7762, "fileCategory": "code"},
+    {"path": "24-模型/global/base.h", "language": "c", "sizeLines": 67, "fileCategory": "code"},
+    {"path": "24-模型/gpu/bufferObject.cpp", "language": "cpp", "sizeLines": 32, "fileCategory": "code"},
+    {"path": "24-模型/gpu/bufferObject.h", "language": "c", "sizeLines": 17, "fileCategory": "code"},
+    {"path": "24-模型/gpu/clipper.cpp", "language": "cpp", "sizeLines": 187, "fileCategory": "code"},
+    {"path": "24-模型/gpu/clipper.h", "language": "c", "sizeLines": 21, "fileCategory": "code"},
+    {"path": "24-模型/gpu/dataStructures.h", "language": "c", "sizeLines": 26, "fileCategory": "code"},
+    {"path": "24-模型/gpu/frameBuffer.cpp", "language": "cpp", "sizeLines": 29, "fileCategory": "code"},
+    {"path": "24-模型/gpu/frameBuffer.h", "language": "c", "sizeLines": 19, "fileCategory": "code"},
+    {"path": "24-模型/gpu/gpu.cpp", "language": "cpp", "sizeLines": 490, "fileCategory": "code"},
+    {"path": "24-模型/gpu/gpu.h", "language": "c", "sizeLines": 124, "fileCategory": "code"},
+    {"path": "24-模型/gpu/raster.cpp", "language": "cpp", "sizeLines": 192, "fileCategory": "code"},
+    {"path": "24-模型/gpu/raster.h", "language": "c", "sizeLines": 37, "fileCategory": "code"}
+  ],
+  "batchImportData": {
+    "24-模型/application/application.cpp": [
+      "24-模型/application/application.h"
+    ],
+    "24-模型/application/application.h": [
+      "24-模型/application/camera.h",
+      "24-模型/global/base.h"
+    ],
+    "24-模型/application/camera.cpp": [
+      "24-模型/application/camera.h"
+    ],
+    "24-模型/application/camera.h": [
+      "24-模型/global/base.h",
+      "24-模型/math/math.h"
+    ],
+    "24-模型/application/image.cpp": [
+      "24-模型/application/image.h",
+      "24-模型/application/stb_image.h"
+    ],
+    "24-模型/application/image.h": [
+      "24-模型/global/base.h"
+    ],
+    "24-模型/application/model.cpp": [
+      "24-模型/application/model.h",
+      "24-模型/gpu/gpu.h"
+    ],
+    "24-模型/application/model.h": [
+      "24-模型/application/image.h",
+      "24-模型/global/base.h",
+      "24-模型/gpu/shader/lightShader.h",
+      "24-模型/math/math.h"
+    ],
+    "24-模型/application/stb_image.h": [],
+    "24-模型/global/base.h": [],
+    "24-模型/gpu/bufferObject.cpp": [
+      "24-模型/gpu/bufferObject.h"
+    ],
+    "24-模型/gpu/bufferObject.h": [
+      "24-模型/global/base.h"
+    ],
+    "24-模型/gpu/clipper.cpp": [
+      "24-模型/gpu/clipper.h",
+      "24-模型/math/math.h"
+    ],
+    "24-模型/gpu/clipper.h": [
+      "24-模型/gpu/dataStructures.h"
+    ],
+    "24-模型/gpu/dataStructures.h": [
+      "24-模型/global/base.h",
+      "24-模型/math/math.h"
+    ],
+    "24-模型/gpu/frameBuffer.cpp": [
+      "24-模型/gpu/frameBuffer.h"
+    ],
+    "24-模型/gpu/frameBuffer.h": [
+      "24-模型/global/base.h"
+    ],
+    "24-模型/gpu/gpu.cpp": [
+      "24-模型/gpu/clipper.h",
+      "24-模型/gpu/gpu.h",
+      "24-模型/gpu/raster.h"
+    ],
+    "24-模型/gpu/gpu.h": [
+      "24-模型/global/base.h",
+      "24-模型/gpu/bufferObject.h",
+      "24-模型/gpu/dataStructures.h",
+      "24-模型/gpu/frameBuffer.h",
+      "24-模型/gpu/shader.h",
+      "24-模型/gpu/texture.h",
+      "24-模型/gpu/vao.h",
+      "24-模型/math/math.h"
+    ],
+    "24-模型/gpu/raster.cpp": [
+      "24-模型/gpu/dataStructures.h",
+      "24-模型/gpu/raster.h",
+      "24-模型/math/math.h"
+    ],
+    "24-模型/gpu/raster.h": [
+      "24-模型/global/base.h",
+      "24-模型/gpu/dataStructures.h"
+    ]
+  }
+}

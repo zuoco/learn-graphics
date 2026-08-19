@@ -1,0 +1,690 @@
+{
+  "nodes": [
+    {
+      "id": "file:21-相机/application/camera.cpp",
+      "type": "file",
+      "name": "camera.cpp",
+      "filePath": "21-相机/application/camera.cpp",
+      "summary": "Camera 类的实现文件，包含构造函数、鼠标/键盘事件处理、俯仰角/偏航角计算以及视图矩阵更新逻辑。",
+      "tags": [
+        "camera",
+        "event-handler",
+        "input-processing",
+        "view-matrix"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:21-相机/application/camera.cpp:onRMouseDown",
+      "type": "function",
+      "name": "onRMouseDown",
+      "filePath": "21-相机/application/camera.cpp",
+      "lineRange": [
+        11,
+        15
+      ],
+      "summary": "onRMouseDown 函数实现。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:21-相机/application/camera.cpp:onRMouseUp",
+      "type": "function",
+      "name": "onRMouseUp",
+      "filePath": "21-相机/application/camera.cpp",
+      "lineRange": [
+        17,
+        19
+      ],
+      "summary": "onRMouseUp 函数实现。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:21-相机/application/camera.cpp:onMouseMove",
+      "type": "function",
+      "name": "onMouseMove",
+      "filePath": "21-相机/application/camera.cpp",
+      "lineRange": [
+        23,
+        46
+      ],
+      "summary": "鼠标移动事件处理，根据鼠标位移计算俯仰角和偏航角变化量。",
+      "tags": [
+        "event-handler",
+        "mouse-input",
+        "camera-control"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:21-相机/application/camera.cpp:onKeyDown",
+      "type": "function",
+      "name": "onKeyDown",
+      "filePath": "21-相机/application/camera.cpp",
+      "lineRange": [
+        48,
+        65
+      ],
+      "summary": "键盘按下事件处理，更新相机移动状态（WASD 方向键）。",
+      "tags": [
+        "event-handler",
+        "keyboard-input",
+        "camera-control"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:21-相机/application/camera.cpp:onKeyUp",
+      "type": "function",
+      "name": "onKeyUp",
+      "filePath": "21-相机/application/camera.cpp",
+      "lineRange": [
+        67,
+        84
+      ],
+      "summary": "键盘释放事件处理，清除对应方向的移动状态。",
+      "tags": [
+        "event-handler",
+        "keyboard-input"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:21-相机/application/camera.cpp:pitch",
+      "type": "function",
+      "name": "pitch",
+      "filePath": "21-相机/application/camera.cpp",
+      "lineRange": [
+        86,
+        104
+      ],
+      "summary": "计算俯仰角旋转，更新相机前方向量和上方向量。",
+      "tags": [
+        "camera",
+        "rotation",
+        "3d-math"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:21-相机/application/camera.cpp:yaw",
+      "type": "function",
+      "name": "yaw",
+      "filePath": "21-相机/application/camera.cpp",
+      "lineRange": [
+        106,
+        114
+      ],
+      "summary": "计算偏航角旋转，更新相机前方向量。",
+      "tags": [
+        "camera",
+        "rotation",
+        "3d-math"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:21-相机/application/camera.cpp:update",
+      "type": "function",
+      "name": "update",
+      "filePath": "21-相机/application/camera.cpp",
+      "lineRange": [
+        116,
+        145
+      ],
+      "summary": "更新相机状态，根据移动方向和速度计算新位置，重新生成 LookAt 视图矩阵。",
+      "tags": [
+        "camera",
+        "view-matrix",
+        "look-at"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:21-相机/application/camera.h",
+      "type": "file",
+      "name": "camera.h",
+      "filePath": "21-相机/application/camera.h",
+      "summary": "Camera 类声明，封装了第一人称相机的视图矩阵和投影矩阵，支持鼠标旋转和键盘移动控制。",
+      "tags": [
+        "camera",
+        "data-model",
+        "type-definition",
+        "3d-math"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:21-相机/application/camera.h:Camera",
+      "type": "class",
+      "name": "Camera",
+      "filePath": "21-相机/application/camera.h",
+      "lineRange": [
+        14,
+        128
+      ],
+      "summary": "第一人称相机类，管理视图矩阵和投影矩阵，支持鼠标旋转（pitch/yaw）和 WASD 键盘移动。",
+      "tags": [
+        "camera",
+        "3d-math",
+        "input-handler",
+        "view-matrix"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:21-相机/application/image.cpp",
+      "type": "file",
+      "name": "image.cpp",
+      "filePath": "21-相机/application/image.cpp",
+      "summary": "Image 类的实现，负责图像数据的内存拷贝和销毁，使用 stb_image 加载图片文件。",
+      "tags": [
+        "image",
+        "data-model",
+        "resource-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:21-相机/application/image.cpp:destroyImage",
+      "type": "function",
+      "name": "destroyImage",
+      "filePath": "21-相机/application/image.cpp",
+      "lineRange": [
+        45,
+        49
+      ],
+      "summary": "destroyImage 函数实现。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:21-相机/application/image.h",
+      "type": "file",
+      "name": "image.h",
+      "filePath": "21-相机/application/image.h",
+      "summary": "Image 类声明，封装图像的宽高和像素数据指针。",
+      "tags": [
+        "image",
+        "type-definition",
+        "data-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:21-相机/application/stb_image.h",
+      "type": "file",
+      "name": "stb_image.h",
+      "filePath": "21-相机/application/stb_image.h",
+      "summary": "第三方单头文件图像加载库 stb_image，支持 JPEG、PNG、BMP、GIF 等多种格式的解码。",
+      "tags": [
+        "third-party",
+        "image-loading",
+        "single-header",
+        "utility"
+      ],
+      "complexity": "complex",
+      "languageNotes": "单头文件库（single-header library），通过 STB_IMAGE_IMPLEMENTATION 宏控制实现部分的编译。"
+    },
+    {
+      "id": "file:21-相机/global/base.h",
+      "type": "file",
+      "name": "base.h",
+      "filePath": "21-相机/global/base.h",
+      "summary": "全局基础定义头文件，包含 RGBA 颜色结构体、数学常量（PI、DEG2RAD）、缓冲区类型和渲染状态宏定义。",
+      "tags": [
+        "global-config",
+        "type-definition",
+        "constants",
+        "base-types"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:21-相机/gpu/bufferObject.cpp",
+      "type": "file",
+      "name": "bufferObject.cpp",
+      "filePath": "21-相机/gpu/bufferObject.cpp",
+      "summary": "BufferObject 实现，管理 GPU 缓冲区对象的内存分配和数据拷贝。",
+      "tags": [
+        "gpu",
+        "buffer",
+        "memory-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:21-相机/gpu/bufferObject.cpp:setBufferData",
+      "type": "function",
+      "name": "setBufferData",
+      "filePath": "21-相机/gpu/bufferObject.cpp",
+      "lineRange": [
+        12,
+        24
+      ],
+      "summary": "设置缓冲区数据，分配内存并拷贝输入数据。",
+      "tags": [
+        "buffer",
+        "memory-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:21-相机/gpu/bufferObject.cpp:getSize",
+      "type": "function",
+      "name": "getSize",
+      "filePath": "21-相机/gpu/bufferObject.cpp",
+      "lineRange": [
+        30,
+        32
+      ],
+      "summary": "getSize 函数实现。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:21-相机/gpu/bufferObject.h",
+      "type": "file",
+      "name": "bufferObject.h",
+      "filePath": "21-相机/gpu/bufferObject.h",
+      "summary": "BufferObject 类声明，模拟 OpenGL 的缓冲区对象（VBO/EBO），存储顶点或索引数据。",
+      "tags": [
+        "gpu",
+        "buffer",
+        "type-definition",
+        "opengl-simulation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:21-相机/gpu/bufferObject.h:BufferObject",
+      "type": "class",
+      "name": "BufferObject",
+      "filePath": "21-相机/gpu/bufferObject.h",
+      "lineRange": [
+        4,
+        18
+      ],
+      "summary": "GPU 缓冲区对象类，模拟 OpenGL 的 VBO/EBO，管理内存分配和数据拷贝。",
+      "tags": [
+        "gpu",
+        "buffer",
+        "opengl-simulation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:21-相机/gpu/clipper.cpp",
+      "type": "file",
+      "name": "clipper.cpp",
+      "filePath": "21-相机/gpu/clipper.cpp",
+      "summary": "裁剪器实现，包含 Sutherland-Hodgman 多边形裁剪算法和背面剔除逻辑，用于图元装配阶段。",
+      "tags": [
+        "gpu",
+        "clipping",
+        "rasterization",
+        "sutherland-hodgman"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:21-相机/gpu/clipper.cpp:doClipSpace",
+      "type": "function",
+      "name": "doClipSpace",
+      "filePath": "21-相机/gpu/clipper.cpp",
+      "lineRange": [
+        5,
+        50
+      ],
+      "summary": "对图元列表执行裁剪空间裁剪，使用 Sutherland-Hodgman 算法处理每个图元。",
+      "tags": [
+        "clipping",
+        "sutherland-hodgman",
+        "pipeline-stage"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:21-相机/gpu/clipper.cpp:sutherlandHodgman",
+      "type": "function",
+      "name": "sutherlandHodgman",
+      "filePath": "21-相机/gpu/clipper.cpp",
+      "lineRange": [
+        53,
+        125
+      ],
+      "summary": "Sutherland-Hodgman 多边形裁剪算法实现，对单个图元逐平面裁剪。",
+      "tags": [
+        "clipping",
+        "algorithm",
+        "sutherland-hodgman"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:21-相机/gpu/clipper.cpp:inside",
+      "type": "function",
+      "name": "inside",
+      "filePath": "21-相机/gpu/clipper.cpp",
+      "lineRange": [
+        127,
+        129
+      ],
+      "summary": "inside 函数实现。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:21-相机/gpu/clipper.cpp:intersect",
+      "type": "function",
+      "name": "intersect",
+      "filePath": "21-相机/gpu/clipper.cpp",
+      "lineRange": [
+        132,
+        144
+      ],
+      "summary": "intersect 函数实现。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:21-相机/gpu/clipper.cpp:cullFace",
+      "type": "function",
+      "name": "cullFace",
+      "filePath": "21-相机/gpu/clipper.cpp",
+      "lineRange": [
+        146,
+        180
+      ],
+      "summary": "背面剔除判断，根据三角形朝向和剔除模式决定是否丢弃图元。",
+      "tags": [
+        "clipping",
+        "back-face-culling"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:21-相机/gpu/clipper.h",
+      "type": "file",
+      "name": "clipper.h",
+      "filePath": "21-相机/gpu/clipper.h",
+      "summary": "Clipper 类声明，提供裁剪空间裁剪和面剔除功能的接口。",
+      "tags": [
+        "gpu",
+        "clipping",
+        "type-definition"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:21-相机/gpu/clipper.h:Clipper",
+      "type": "class",
+      "name": "Clipper",
+      "filePath": "21-相机/gpu/clipper.h",
+      "lineRange": [
+        5,
+        23
+      ],
+      "summary": "裁剪器类，实现 Sutherland-Hodgman 裁剪算法和背面剔除。",
+      "tags": [
+        "gpu",
+        "clipping",
+        "sutherland-hodgman"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:21-相机/gpu/dataStructures.h",
+      "type": "file",
+      "name": "dataStructures.h",
+      "filePath": "21-相机/gpu/dataStructures.h",
+      "summary": "GPU 数据结构定义，包含顶点属性绑定描述（BindingDescription）、顶点着色器输出（VsOutput）和片段着色器输出（FsOutput）。",
+      "tags": [
+        "gpu",
+        "data-model",
+        "type-definition",
+        "pipeline-data"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:21-相机/application/camera.cpp",
+      "target": "file:21-相机/application/camera.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:21-相机/application/camera.cpp",
+      "target": "function:21-相机/application/camera.cpp:onRMouseDown",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:21-相机/application/camera.cpp",
+      "target": "function:21-相机/application/camera.cpp:onRMouseUp",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:21-相机/application/camera.cpp",
+      "target": "function:21-相机/application/camera.cpp:onMouseMove",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:21-相机/application/camera.cpp",
+      "target": "function:21-相机/application/camera.cpp:onKeyDown",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:21-相机/application/camera.cpp",
+      "target": "function:21-相机/application/camera.cpp:onKeyUp",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:21-相机/application/camera.cpp",
+      "target": "function:21-相机/application/camera.cpp:pitch",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:21-相机/application/camera.cpp",
+      "target": "function:21-相机/application/camera.cpp:yaw",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:21-相机/application/camera.cpp",
+      "target": "function:21-相机/application/camera.cpp:update",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:21-相机/application/camera.h",
+      "target": "file:21-相机/global/base.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:21-相机/application/camera.h",
+      "target": "file:21-相机/math/math.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:21-相机/application/camera.h",
+      "target": "class:21-相机/application/camera.h:Camera",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:21-相机/application/image.cpp",
+      "target": "file:21-相机/application/image.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:21-相机/application/image.cpp",
+      "target": "file:21-相机/application/stb_image.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:21-相机/application/image.cpp",
+      "target": "function:21-相机/application/image.cpp:destroyImage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:21-相机/application/image.h",
+      "target": "file:21-相机/global/base.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:21-相机/gpu/bufferObject.cpp",
+      "target": "file:21-相机/gpu/bufferObject.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:21-相机/gpu/bufferObject.cpp",
+      "target": "function:21-相机/gpu/bufferObject.cpp:setBufferData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:21-相机/gpu/bufferObject.cpp",
+      "target": "function:21-相机/gpu/bufferObject.cpp:getSize",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:21-相机/gpu/bufferObject.h",
+      "target": "file:21-相机/global/base.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:21-相机/gpu/bufferObject.h",
+      "target": "class:21-相机/gpu/bufferObject.h:BufferObject",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:21-相机/gpu/clipper.cpp",
+      "target": "file:21-相机/gpu/clipper.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:21-相机/gpu/clipper.cpp",
+      "target": "file:21-相机/math/math.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:21-相机/gpu/clipper.cpp",
+      "target": "function:21-相机/gpu/clipper.cpp:doClipSpace",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:21-相机/gpu/clipper.cpp",
+      "target": "function:21-相机/gpu/clipper.cpp:sutherlandHodgman",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:21-相机/gpu/clipper.cpp",
+      "target": "function:21-相机/gpu/clipper.cpp:inside",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:21-相机/gpu/clipper.cpp",
+      "target": "function:21-相机/gpu/clipper.cpp:intersect",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:21-相机/gpu/clipper.cpp",
+      "target": "function:21-相机/gpu/clipper.cpp:cullFace",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:21-相机/gpu/clipper.h",
+      "target": "file:21-相机/gpu/dataStructures.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:21-相机/gpu/clipper.h",
+      "target": "class:21-相机/gpu/clipper.h:Clipper",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:21-相机/gpu/dataStructures.h",
+      "target": "file:21-相机/global/base.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:21-相机/gpu/dataStructures.h",
+      "target": "file:21-相机/math/math.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    }
+  ]
+}

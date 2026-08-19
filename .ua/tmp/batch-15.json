@@ -1,0 +1,604 @@
+{
+  "batchIndex": 15,
+  "files": [
+    {
+      "path": "23-光照/src/gpu/shader.h",
+      "language": "c",
+      "sizeLines": 49,
+      "fileCategory": "code"
+    },
+    {
+      "path": "23-光照/src/gpu/shader/defaultShader.cpp",
+      "language": "cpp",
+      "sizeLines": 35,
+      "fileCategory": "code"
+    },
+    {
+      "path": "23-光照/src/gpu/shader/defaultShader.h",
+      "language": "c",
+      "sizeLines": 22,
+      "fileCategory": "code"
+    },
+    {
+      "path": "23-光照/src/gpu/shader/lightShader.cpp",
+      "language": "cpp",
+      "sizeLines": 94,
+      "fileCategory": "code"
+    },
+    {
+      "path": "23-光照/src/gpu/shader/lightShader.h",
+      "language": "c",
+      "sizeLines": 45,
+      "fileCategory": "code"
+    },
+    {
+      "path": "23-光照/src/gpu/shader/textureShader.cpp",
+      "language": "cpp",
+      "sizeLines": 41,
+      "fileCategory": "code"
+    },
+    {
+      "path": "23-光照/src/gpu/shader/textureShader.h",
+      "language": "c",
+      "sizeLines": 24,
+      "fileCategory": "code"
+    },
+    {
+      "path": "23-光照/src/gpu/texture.cpp",
+      "language": "cpp",
+      "sizeLines": 129,
+      "fileCategory": "code"
+    },
+    {
+      "path": "23-光照/src/gpu/texture.h",
+      "language": "c",
+      "sizeLines": 27,
+      "fileCategory": "code"
+    },
+    {
+      "path": "23-光照/src/gpu/vao.cpp",
+      "language": "cpp",
+      "sizeLines": 31,
+      "fileCategory": "code"
+    },
+    {
+      "path": "23-光照/src/gpu/vao.h",
+      "language": "c",
+      "sizeLines": 19,
+      "fileCategory": "code"
+    },
+    {
+      "path": "23-光照/src/main.cpp",
+      "language": "cpp",
+      "sizeLines": 277,
+      "fileCategory": "code"
+    },
+    {
+      "path": "23-光照/src/math/math.h",
+      "language": "c",
+      "sizeLines": 4,
+      "fileCategory": "code"
+    },
+    {
+      "path": "23-光照/src/math/mathFunctions.h",
+      "language": "c",
+      "sizeLines": 554,
+      "fileCategory": "code"
+    },
+    {
+      "path": "23-光照/src/math/matrix.h",
+      "language": "c",
+      "sizeLines": 211,
+      "fileCategory": "code"
+    },
+    {
+      "path": "23-光照/src/math/vector.h",
+      "language": "c",
+      "sizeLines": 327,
+      "fileCategory": "code"
+    },
+    {
+      "path": "23-光照/src/ui/frameview.cpp",
+      "language": "cpp",
+      "sizeLines": 40,
+      "fileCategory": "code"
+    },
+    {
+      "path": "23-光照/src/ui/frameview.h",
+      "language": "c",
+      "sizeLines": 34,
+      "fileCategory": "code"
+    },
+    {
+      "path": "23-光照/src/ui/rendererbridge.cpp",
+      "language": "cpp",
+      "sizeLines": 173,
+      "fileCategory": "code"
+    },
+    {
+      "path": "23-光照/src/ui/rendererbridge.h",
+      "language": "c",
+      "sizeLines": 98,
+      "fileCategory": "code"
+    }
+  ],
+  "batchImportData": {
+    "23-光照/src/gpu/shader.h": [
+      "23-光照/src/global/base.h",
+      "23-光照/src/gpu/bufferObject.h",
+      "23-光照/src/gpu/dataStructures.h",
+      "23-光照/src/gpu/texture.h"
+    ],
+    "23-光照/src/gpu/shader/defaultShader.cpp": [
+      "23-光照/src/gpu/shader/defaultShader.h"
+    ],
+    "23-光照/src/gpu/shader/defaultShader.h": [
+      "23-光照/src/gpu/shader.h",
+      "23-光照/src/math/math.h"
+    ],
+    "23-光照/src/gpu/shader/lightShader.cpp": [
+      "23-光照/src/gpu/shader/lightShader.h"
+    ],
+    "23-光照/src/gpu/shader/lightShader.h": [
+      "23-光照/src/gpu/shader.h",
+      "23-光照/src/math/math.h"
+    ],
+    "23-光照/src/gpu/shader/textureShader.cpp": [
+      "23-光照/src/gpu/shader/textureShader.h"
+    ],
+    "23-光照/src/gpu/shader/textureShader.h": [
+      "23-光照/src/gpu/shader.h",
+      "23-光照/src/math/math.h"
+    ],
+    "23-光照/src/gpu/texture.cpp": [
+      "23-光照/src/gpu/texture.h",
+      "23-光照/src/math/math.h"
+    ],
+    "23-光照/src/gpu/texture.h": [
+      "23-光照/src/global/base.h",
+      "23-光照/src/math/math.h"
+    ],
+    "23-光照/src/gpu/vao.cpp": [
+      "23-光照/src/gpu/vao.h"
+    ],
+    "23-光照/src/gpu/vao.h": [
+      "23-光照/src/global/base.h",
+      "23-光照/src/gpu/dataStructures.h"
+    ],
+    "23-光照/src/main.cpp": [
+      "23-光照/src/application/application.h",
+      "23-光照/src/application/camera.h",
+      "23-光照/src/application/image.h",
+      "23-光照/src/gpu/dataStructures.h",
+      "23-光照/src/gpu/gpu.h",
+      "23-光照/src/gpu/shader/lightShader.h",
+      "23-光照/src/ui/rendererbridge.h"
+    ],
+    "23-光照/src/math/math.h": [
+      "23-光照/src/math/mathFunctions.h",
+      "23-光照/src/math/matrix.h",
+      "23-光照/src/math/vector.h"
+    ],
+    "23-光照/src/math/mathFunctions.h": [
+      "23-光照/src/global/base.h",
+      "23-光照/src/math/matrix.h",
+      "23-光照/src/math/vector.h"
+    ],
+    "23-光照/src/math/matrix.h": [
+      "23-光照/src/math/vector.h"
+    ],
+    "23-光照/src/math/vector.h": [],
+    "23-光照/src/ui/frameview.cpp": [
+      "23-光照/src/ui/frameview.h"
+    ],
+    "23-光照/src/ui/frameview.h": [],
+    "23-光照/src/ui/rendererbridge.cpp": [
+      "23-光照/src/application/application.h",
+      "23-光照/src/global/base.h",
+      "23-光照/src/gpu/frameBuffer.h",
+      "23-光照/src/gpu/gpu.h",
+      "23-光照/src/ui/frameview.h",
+      "23-光照/src/ui/rendererbridge.h"
+    ],
+    "23-光照/src/ui/rendererbridge.h": []
+  },
+  "neighborMap": {
+    "23-光照/src/gpu/shader.h": [
+      {
+        "path": "23-光照/src/global/base.h",
+        "batchIndex": 14,
+        "symbols": [
+          "RGBA",
+          "RGBA"
+        ]
+      },
+      {
+        "path": "23-光照/src/gpu/bufferObject.h",
+        "batchIndex": 14,
+        "symbols": [
+          "BufferObject",
+          "setBufferData",
+          "getSize",
+          "BufferObject"
+        ]
+      },
+      {
+        "path": "23-光照/src/gpu/dataStructures.h",
+        "batchIndex": 14,
+        "symbols": [
+          "BindingDescription",
+          "VsOutput",
+          "FsOutput"
+        ]
+      },
+      {
+        "path": "23-光照/src/gpu/gpu.h",
+        "batchIndex": 14,
+        "symbols": [
+          "initSurface",
+          "clear",
+          "printVAO",
+          "genBuffer",
+          "deleteBuffer",
+          "bindBuffer",
+          "bufferData",
+          "genVertexArray",
+          "deleteVertexArray",
+          "bindVertexArray",
+          "vertexAttributePointer",
+          "useProgram",
+          "enable",
+          "disable",
+          "frontFace",
+          "cullFace",
+          "depthFunc",
+          "depthWrite",
+          "genTexture",
+          "deleteTexture",
+          "bindTexture",
+          "texImage2D",
+          "texParameter",
+          "drawElement",
+          "GPU"
+        ]
+      },
+      {
+        "path": "23-光照/src/gpu/shader.cpp",
+        "batchIndex": 14,
+        "symbols": [
+          "getVector"
+        ]
+      }
+    ],
+    "23-光照/src/gpu/texture.h": [
+      {
+        "path": "23-光照/src/global/base.h",
+        "batchIndex": 14,
+        "symbols": [
+          "RGBA",
+          "RGBA"
+        ]
+      },
+      {
+        "path": "23-光照/src/gpu/gpu.h",
+        "batchIndex": 14,
+        "symbols": [
+          "initSurface",
+          "clear",
+          "printVAO",
+          "genBuffer",
+          "deleteBuffer",
+          "bindBuffer",
+          "bufferData",
+          "genVertexArray",
+          "deleteVertexArray",
+          "bindVertexArray",
+          "vertexAttributePointer",
+          "useProgram",
+          "enable",
+          "disable",
+          "frontFace",
+          "cullFace",
+          "depthFunc",
+          "depthWrite",
+          "genTexture",
+          "deleteTexture",
+          "bindTexture",
+          "texImage2D",
+          "texParameter",
+          "drawElement",
+          "GPU"
+        ]
+      }
+    ],
+    "23-光照/src/gpu/vao.h": [
+      {
+        "path": "23-光照/src/global/base.h",
+        "batchIndex": 14,
+        "symbols": [
+          "RGBA",
+          "RGBA"
+        ]
+      },
+      {
+        "path": "23-光照/src/gpu/dataStructures.h",
+        "batchIndex": 14,
+        "symbols": [
+          "BindingDescription",
+          "VsOutput",
+          "FsOutput"
+        ]
+      },
+      {
+        "path": "23-光照/src/gpu/gpu.h",
+        "batchIndex": 14,
+        "symbols": [
+          "initSurface",
+          "clear",
+          "printVAO",
+          "genBuffer",
+          "deleteBuffer",
+          "bindBuffer",
+          "bufferData",
+          "genVertexArray",
+          "deleteVertexArray",
+          "bindVertexArray",
+          "vertexAttributePointer",
+          "useProgram",
+          "enable",
+          "disable",
+          "frontFace",
+          "cullFace",
+          "depthFunc",
+          "depthWrite",
+          "genTexture",
+          "deleteTexture",
+          "bindTexture",
+          "texImage2D",
+          "texParameter",
+          "drawElement",
+          "GPU"
+        ]
+      }
+    ],
+    "23-光照/src/main.cpp": [
+      {
+        "path": "23-光照/src/application/application.h",
+        "batchIndex": 14,
+        "symbols": [
+          "initApplication",
+          "onKeyDown",
+          "onKeyUp",
+          "onRMouseDown",
+          "onRMouseUp",
+          "onMouseMove",
+          "getWidth",
+          "getHeight",
+          "setCamera",
+          "Application"
+        ]
+      },
+      {
+        "path": "23-光照/src/application/camera.h",
+        "batchIndex": 14,
+        "symbols": [
+          "onRMouseDown",
+          "onRMouseUp",
+          "onMouseMove",
+          "onKeyDown",
+          "onKeyUp",
+          "update",
+          "getViewMatrix",
+          "getProjectionMatrix",
+          "setSpeed",
+          "Camera"
+        ]
+      },
+      {
+        "path": "23-光照/src/application/image.h",
+        "batchIndex": 14,
+        "symbols": [
+          "destroyImage",
+          "Image"
+        ]
+      },
+      {
+        "path": "23-光照/src/gpu/dataStructures.h",
+        "batchIndex": 14,
+        "symbols": [
+          "BindingDescription",
+          "VsOutput",
+          "FsOutput"
+        ]
+      },
+      {
+        "path": "23-光照/src/gpu/gpu.h",
+        "batchIndex": 14,
+        "symbols": [
+          "initSurface",
+          "clear",
+          "printVAO",
+          "genBuffer",
+          "deleteBuffer",
+          "bindBuffer",
+          "bufferData",
+          "genVertexArray",
+          "deleteVertexArray",
+          "bindVertexArray",
+          "vertexAttributePointer",
+          "useProgram",
+          "enable",
+          "disable",
+          "frontFace",
+          "cullFace",
+          "depthFunc",
+          "depthWrite",
+          "genTexture",
+          "deleteTexture",
+          "bindTexture",
+          "texImage2D",
+          "texParameter",
+          "drawElement",
+          "GPU"
+        ]
+      }
+    ],
+    "23-光照/src/math/math.h": [
+      {
+        "path": "23-光照/src/application/camera.h",
+        "batchIndex": 14,
+        "symbols": [
+          "onRMouseDown",
+          "onRMouseUp",
+          "onMouseMove",
+          "onKeyDown",
+          "onKeyUp",
+          "update",
+          "getViewMatrix",
+          "getProjectionMatrix",
+          "setSpeed",
+          "Camera"
+        ]
+      },
+      {
+        "path": "23-光照/src/gpu/clipper.cpp",
+        "batchIndex": 14,
+        "symbols": [
+          "doClipSpace",
+          "sutherlandHodgman",
+          "inside",
+          "intersect",
+          "cullFace"
+        ]
+      },
+      {
+        "path": "23-光照/src/gpu/dataStructures.h",
+        "batchIndex": 14,
+        "symbols": [
+          "BindingDescription",
+          "VsOutput",
+          "FsOutput"
+        ]
+      },
+      {
+        "path": "23-光照/src/gpu/gpu.h",
+        "batchIndex": 14,
+        "symbols": [
+          "initSurface",
+          "clear",
+          "printVAO",
+          "genBuffer",
+          "deleteBuffer",
+          "bindBuffer",
+          "bufferData",
+          "genVertexArray",
+          "deleteVertexArray",
+          "bindVertexArray",
+          "vertexAttributePointer",
+          "useProgram",
+          "enable",
+          "disable",
+          "frontFace",
+          "cullFace",
+          "depthFunc",
+          "depthWrite",
+          "genTexture",
+          "deleteTexture",
+          "bindTexture",
+          "texImage2D",
+          "texParameter",
+          "drawElement",
+          "GPU"
+        ]
+      },
+      {
+        "path": "23-光照/src/gpu/raster.cpp",
+        "batchIndex": 14,
+        "symbols": [
+          "Raster",
+          "~Raster",
+          "rasterize",
+          "rasterizeLine",
+          "interpolantLine",
+          "rasterizeTriangle",
+          "interpolantTriangle"
+        ]
+      }
+    ],
+    "23-光照/src/math/mathFunctions.h": [
+      {
+        "path": "23-光照/src/global/base.h",
+        "batchIndex": 14,
+        "symbols": [
+          "RGBA",
+          "RGBA"
+        ]
+      }
+    ],
+    "23-光照/src/ui/rendererbridge.cpp": [
+      {
+        "path": "23-光照/src/application/application.h",
+        "batchIndex": 14,
+        "symbols": [
+          "initApplication",
+          "onKeyDown",
+          "onKeyUp",
+          "onRMouseDown",
+          "onRMouseUp",
+          "onMouseMove",
+          "getWidth",
+          "getHeight",
+          "setCamera",
+          "Application"
+        ]
+      },
+      {
+        "path": "23-光照/src/global/base.h",
+        "batchIndex": 14,
+        "symbols": [
+          "RGBA",
+          "RGBA"
+        ]
+      },
+      {
+        "path": "23-光照/src/gpu/frameBuffer.h",
+        "batchIndex": 14,
+        "symbols": [
+          "FrameBuffer",
+          "FrameBuffer"
+        ]
+      },
+      {
+        "path": "23-光照/src/gpu/gpu.h",
+        "batchIndex": 14,
+        "symbols": [
+          "initSurface",
+          "clear",
+          "printVAO",
+          "genBuffer",
+          "deleteBuffer",
+          "bindBuffer",
+          "bufferData",
+          "genVertexArray",
+          "deleteVertexArray",
+          "bindVertexArray",
+          "vertexAttributePointer",
+          "useProgram",
+          "enable",
+          "disable",
+          "frontFace",
+          "cullFace",
+          "depthFunc",
+          "depthWrite",
+          "genTexture",
+          "deleteTexture",
+          "bindTexture",
+          "texImage2D",
+          "texParameter",
+          "drawElement",
+          "GPU"
+        ]
+      }
+    ]
+  }
+}

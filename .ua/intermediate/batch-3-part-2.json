@@ -1,0 +1,1402 @@
+{
+  "nodes": [
+    {
+      "id": "file:21-相机/gpu/frameBuffer.cpp",
+      "type": "file",
+      "name": "frameBuffer.cpp",
+      "filePath": "21-相机/gpu/frameBuffer.cpp",
+      "summary": "FrameBuffer 实现，初始化颜色缓冲区和深度缓冲区的内存空间。",
+      "tags": [
+        "gpu",
+        "framebuffer",
+        "memory-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:21-相机/gpu/frameBuffer.cpp:FrameBuffer",
+      "type": "function",
+      "name": "FrameBuffer",
+      "filePath": "21-相机/gpu/frameBuffer.cpp",
+      "lineRange": [
+        3,
+        19
+      ],
+      "summary": "FrameBuffer 函数实现。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:21-相机/gpu/frameBuffer.h",
+      "type": "file",
+      "name": "frameBuffer.h",
+      "filePath": "21-相机/gpu/frameBuffer.h",
+      "summary": "FrameBuffer 类声明，模拟 OpenGL 的帧缓冲区，包含颜色缓冲和深度缓冲。",
+      "tags": [
+        "gpu",
+        "framebuffer",
+        "type-definition",
+        "opengl-simulation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:21-相机/gpu/gpu.cpp",
+      "type": "file",
+      "name": "gpu.cpp",
+      "filePath": "21-相机/gpu/gpu.cpp",
+      "summary": "GPU 核心实现文件（488行），包含完整的软件渲染管线：缓冲区管理、顶点着色、透视除法、屏幕映射、裁剪、光栅化、深度测试和混合。",
+      "tags": [
+        "gpu",
+        "rendering-pipeline",
+        "core-engine",
+        "software-rendering"
+      ],
+      "complexity": "complex",
+      "languageNotes": "实现了完整的 OpenGL 风格渲染管线，drawElement 函数（125行）是渲染管线的核心入口。"
+    },
+    {
+      "id": "function:21-相机/gpu/gpu.cpp:initSurface",
+      "type": "function",
+      "name": "initSurface",
+      "filePath": "21-相机/gpu/gpu.cpp",
+      "lineRange": [
+        37,
+        40
+      ],
+      "summary": "initSurface 函数实现。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:21-相机/gpu/gpu.cpp:clear",
+      "type": "function",
+      "name": "clear",
+      "filePath": "21-相机/gpu/gpu.cpp",
+      "lineRange": [
+        42,
+        46
+      ],
+      "summary": "clear 函数实现。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:21-相机/gpu/gpu.cpp:printVAO",
+      "type": "function",
+      "name": "printVAO",
+      "filePath": "21-相机/gpu/gpu.cpp",
+      "lineRange": [
+        48,
+        53
+      ],
+      "summary": "printVAO 函数实现。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:21-相机/gpu/gpu.cpp:genBuffer",
+      "type": "function",
+      "name": "genBuffer",
+      "filePath": "21-相机/gpu/gpu.cpp",
+      "lineRange": [
+        55,
+        60
+      ],
+      "summary": "genBuffer 函数实现。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:21-相机/gpu/gpu.cpp:deleteBuffer",
+      "type": "function",
+      "name": "deleteBuffer",
+      "filePath": "21-相机/gpu/gpu.cpp",
+      "lineRange": [
+        62,
+        72
+      ],
+      "summary": "deleteBuffer 函数实现。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:21-相机/gpu/gpu.cpp:bindBuffer",
+      "type": "function",
+      "name": "bindBuffer",
+      "filePath": "21-相机/gpu/gpu.cpp",
+      "lineRange": [
+        74,
+        81
+      ],
+      "summary": "bindBuffer 函数实现。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:21-相机/gpu/gpu.cpp:bufferData",
+      "type": "function",
+      "name": "bufferData",
+      "filePath": "21-相机/gpu/gpu.cpp",
+      "lineRange": [
+        83,
+        102
+      ],
+      "summary": "bufferData 函数实现。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:21-相机/gpu/gpu.cpp:genVertexArray",
+      "type": "function",
+      "name": "genVertexArray",
+      "filePath": "21-相机/gpu/gpu.cpp",
+      "lineRange": [
+        104,
+        109
+      ],
+      "summary": "genVertexArray 函数实现。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:21-相机/gpu/gpu.cpp:deleteVertexArray",
+      "type": "function",
+      "name": "deleteVertexArray",
+      "filePath": "21-相机/gpu/gpu.cpp",
+      "lineRange": [
+        111,
+        121
+      ],
+      "summary": "deleteVertexArray 函数实现。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:21-相机/gpu/gpu.cpp:bindVertexArray",
+      "type": "function",
+      "name": "bindVertexArray",
+      "filePath": "21-相机/gpu/gpu.cpp",
+      "lineRange": [
+        123,
+        125
+      ],
+      "summary": "bindVertexArray 函数实现。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:21-相机/gpu/gpu.cpp:vertexAttributePointer",
+      "type": "function",
+      "name": "vertexAttributePointer",
+      "filePath": "21-相机/gpu/gpu.cpp",
+      "lineRange": [
+        127,
+        140
+      ],
+      "summary": "vertexAttributePointer 函数实现。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:21-相机/gpu/gpu.cpp:useProgram",
+      "type": "function",
+      "name": "useProgram",
+      "filePath": "21-相机/gpu/gpu.cpp",
+      "lineRange": [
+        142,
+        144
+      ],
+      "summary": "useProgram 函数实现。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:21-相机/gpu/gpu.cpp:enable",
+      "type": "function",
+      "name": "enable",
+      "filePath": "21-相机/gpu/gpu.cpp",
+      "lineRange": [
+        146,
+        161
+      ],
+      "summary": "enable 函数实现。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:21-相机/gpu/gpu.cpp:disable",
+      "type": "function",
+      "name": "disable",
+      "filePath": "21-相机/gpu/gpu.cpp",
+      "lineRange": [
+        163,
+        178
+      ],
+      "summary": "disable 函数实现。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:21-相机/gpu/gpu.cpp:frontFace",
+      "type": "function",
+      "name": "frontFace",
+      "filePath": "21-相机/gpu/gpu.cpp",
+      "lineRange": [
+        180,
+        182
+      ],
+      "summary": "frontFace 函数实现。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:21-相机/gpu/gpu.cpp:cullFace",
+      "type": "function",
+      "name": "cullFace",
+      "filePath": "21-相机/gpu/gpu.cpp",
+      "lineRange": [
+        184,
+        186
+      ],
+      "summary": "背面剔除判断，根据三角形朝向和剔除模式决定是否丢弃图元。",
+      "tags": [
+        "clipping",
+        "back-face-culling"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:21-相机/gpu/gpu.cpp:depthFunc",
+      "type": "function",
+      "name": "depthFunc",
+      "filePath": "21-相机/gpu/gpu.cpp",
+      "lineRange": [
+        188,
+        190
+      ],
+      "summary": "depthFunc 函数实现。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:21-相机/gpu/gpu.cpp:genTexture",
+      "type": "function",
+      "name": "genTexture",
+      "filePath": "21-相机/gpu/gpu.cpp",
+      "lineRange": [
+        192,
+        197
+      ],
+      "summary": "genTexture 函数实现。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:21-相机/gpu/gpu.cpp:deleteTexture",
+      "type": "function",
+      "name": "deleteTexture",
+      "filePath": "21-相机/gpu/gpu.cpp",
+      "lineRange": [
+        199,
+        209
+      ],
+      "summary": "deleteTexture 函数实现。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:21-相机/gpu/gpu.cpp:bindTexture",
+      "type": "function",
+      "name": "bindTexture",
+      "filePath": "21-相机/gpu/gpu.cpp",
+      "lineRange": [
+        211,
+        213
+      ],
+      "summary": "bindTexture 函数实现。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:21-相机/gpu/gpu.cpp:texImage2D",
+      "type": "function",
+      "name": "texImage2D",
+      "filePath": "21-相机/gpu/gpu.cpp",
+      "lineRange": [
+        215,
+        226
+      ],
+      "summary": "texImage2D 函数实现。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:21-相机/gpu/gpu.cpp:texParameter",
+      "type": "function",
+      "name": "texParameter",
+      "filePath": "21-相机/gpu/gpu.cpp",
+      "lineRange": [
+        228,
+        239
+      ],
+      "summary": "texParameter 函数实现。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:21-相机/gpu/gpu.cpp:drawElement",
+      "type": "function",
+      "name": "drawElement",
+      "filePath": "21-相机/gpu/gpu.cpp",
+      "lineRange": [
+        241,
+        365
+      ],
+      "summary": "核心渲染函数（125行），执行完整的渲染管线：顶点着色、透视除法、屏幕映射、裁剪、光栅化、片段着色、深度测试和混合。",
+      "tags": [
+        "rendering-pipeline",
+        "core-engine",
+        "draw-call"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:21-相机/gpu/gpu.cpp:vertexShaderStage",
+      "type": "function",
+      "name": "vertexShaderStage",
+      "filePath": "21-相机/gpu/gpu.cpp",
+      "lineRange": [
+        367,
+        385
+      ],
+      "summary": "顶点着色阶段，遍历索引缓冲区执行顶点着色器，生成裁剪空间坐标。",
+      "tags": [
+        "gpu",
+        "vertex-shader",
+        "pipeline-stage"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:21-相机/gpu/gpu.cpp:perspectiveDivision",
+      "type": "function",
+      "name": "perspectiveDivision",
+      "filePath": "21-相机/gpu/gpu.cpp",
+      "lineRange": [
+        387,
+        397
+      ],
+      "summary": "透视除法，将裁剪空间坐标除以 w 分量转换为 NDC 坐标。",
+      "tags": [
+        "gpu",
+        "perspective-division",
+        "pipeline-stage"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:21-相机/gpu/gpu.cpp:perspectiveRecover",
+      "type": "function",
+      "name": "perspectiveRecover",
+      "filePath": "21-相机/gpu/gpu.cpp",
+      "lineRange": [
+        399,
+        402
+      ],
+      "summary": "perspectiveRecover 函数实现。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:21-相机/gpu/gpu.cpp:screenMapping",
+      "type": "function",
+      "name": "screenMapping",
+      "filePath": "21-相机/gpu/gpu.cpp",
+      "lineRange": [
+        404,
+        406
+      ],
+      "summary": "屏幕映射，将 NDC 坐标转换为屏幕像素坐标。",
+      "tags": [
+        "gpu",
+        "screen-mapping",
+        "pipeline-stage"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:21-相机/gpu/gpu.cpp:trim",
+      "type": "function",
+      "name": "trim",
+      "filePath": "21-相机/gpu/gpu.cpp",
+      "lineRange": [
+        408,
+        433
+      ],
+      "summary": "图元装配和裁剪前处理，对顶点着色器输出进行整理。",
+      "tags": [
+        "gpu",
+        "primitive-assembly",
+        "pipeline-stage"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:21-相机/gpu/gpu.cpp:depthTest",
+      "type": "function",
+      "name": "depthTest",
+      "filePath": "21-相机/gpu/gpu.cpp",
+      "lineRange": [
+        435,
+        467
+      ],
+      "summary": "深度测试实现，比较当前片段深度与帧缓冲区深度值，支持 LESS 和 GREATER 模式。",
+      "tags": [
+        "gpu",
+        "depth-test",
+        "pipeline-stage"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:21-相机/gpu/gpu.cpp:depthWrite",
+      "type": "function",
+      "name": "depthWrite",
+      "filePath": "21-相机/gpu/gpu.cpp",
+      "lineRange": [
+        469,
+        471
+      ],
+      "summary": "depthWrite 函数实现。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:21-相机/gpu/gpu.cpp:blend",
+      "type": "function",
+      "name": "blend",
+      "filePath": "21-相机/gpu/gpu.cpp",
+      "lineRange": [
+        473,
+        488
+      ],
+      "summary": "Alpha 混合实现，将片段颜色与帧缓冲区已有颜色进行混合。",
+      "tags": [
+        "gpu",
+        "blending",
+        "alpha"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:21-相机/gpu/gpu.h",
+      "type": "file",
+      "name": "gpu.h",
+      "filePath": "21-相机/gpu/gpu.h",
+      "summary": "GPU 类声明（单例模式），模拟 OpenGL 的 GPU 状态机，管理缓冲区、VAO、纹理、着色器和渲染状态。",
+      "tags": [
+        "gpu",
+        "singleton",
+        "type-definition",
+        "state-machine",
+        "opengl-simulation"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:21-相机/gpu/gpu.h:GPU",
+      "type": "class",
+      "name": "GPU",
+      "filePath": "21-相机/gpu/gpu.h",
+      "lineRange": [
+        17,
+        124
+      ],
+      "summary": "GPU 单例类（488行实现），模拟完整的 OpenGL 渲染管线，管理缓冲区、VAO、纹理、着色器和渲染状态。",
+      "tags": [
+        "gpu",
+        "singleton",
+        "rendering-pipeline",
+        "state-machine"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:21-相机/gpu/raster.cpp",
+      "type": "file",
+      "name": "raster.cpp",
+      "filePath": "21-相机/gpu/raster.cpp",
+      "summary": "光栅化器实现，包含直线光栅化（Bresenham 算法）和三角形光栅化（扫描线+重心坐标插值）。",
+      "tags": [
+        "gpu",
+        "rasterization",
+        "bresenham",
+        "triangle-fill"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:21-相机/gpu/raster.cpp:rasterize",
+      "type": "function",
+      "name": "rasterize",
+      "filePath": "21-相机/gpu/raster.cpp",
+      "lineRange": [
+        9,
+        25
+      ],
+      "summary": "光栅化入口，根据绘制模式（线段/三角形）分发到对应的光栅化函数。",
+      "tags": [
+        "rasterization",
+        "dispatch"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:21-相机/gpu/raster.cpp:rasterizeLine",
+      "type": "function",
+      "name": "rasterizeLine",
+      "filePath": "21-相机/gpu/raster.cpp",
+      "lineRange": [
+        27,
+        104
+      ],
+      "summary": "直线光栅化实现（Bresenham 算法），生成线段上的像素坐标和插值属性。",
+      "tags": [
+        "rasterization",
+        "bresenham",
+        "line-drawing"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:21-相机/gpu/raster.cpp:interpolantLine",
+      "type": "function",
+      "name": "interpolantLine",
+      "filePath": "21-相机/gpu/raster.cpp",
+      "lineRange": [
+        106,
+        121
+      ],
+      "summary": "interpolantLine 函数实现。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:21-相机/gpu/raster.cpp:rasterizeTriangle",
+      "type": "function",
+      "name": "rasterizeTriangle",
+      "filePath": "21-相机/gpu/raster.cpp",
+      "lineRange": [
+        123,
+        157
+      ],
+      "summary": "三角形光栅化实现，使用包围盒遍历和重心坐标判断像素是否在三角形内。",
+      "tags": [
+        "rasterization",
+        "triangle-fill",
+        "barycentric"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:21-相机/gpu/raster.cpp:interpolantTriangle",
+      "type": "function",
+      "name": "interpolantTriangle",
+      "filePath": "21-相机/gpu/raster.cpp",
+      "lineRange": [
+        159,
+        188
+      ],
+      "summary": "三角形属性插值，使用重心坐标对顶点颜色、UV、深度等属性进行插值计算。",
+      "tags": [
+        "rasterization",
+        "interpolation",
+        "barycentric"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:21-相机/gpu/raster.h",
+      "type": "file",
+      "name": "raster.h",
+      "filePath": "21-相机/gpu/raster.h",
+      "summary": "Raster 类声明，提供直线和三角形光栅化接口以及属性插值功能。",
+      "tags": [
+        "gpu",
+        "rasterization",
+        "type-definition"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:21-相机/gpu/raster.h:Raster",
+      "type": "class",
+      "name": "Raster",
+      "filePath": "21-相机/gpu/raster.h",
+      "lineRange": [
+        9,
+        38
+      ],
+      "summary": "光栅化器类，实现直线和三角形的光栅化及属性插值。",
+      "tags": [
+        "gpu",
+        "rasterization",
+        "interpolation"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:21-相机/gpu/shader.cpp",
+      "type": "file",
+      "name": "shader.cpp",
+      "filePath": "21-相机/gpu/shader.cpp",
+      "summary": "着色器基类的工具函数实现，提供 getVector 方法从缓冲区映射中按属性位置提取顶点数据。",
+      "tags": [
+        "gpu",
+        "shader",
+        "utility",
+        "vertex-processing"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:21-相机/gpu/shader.cpp:getVector",
+      "type": "function",
+      "name": "getVector",
+      "filePath": "21-相机/gpu/shader.cpp",
+      "lineRange": [
+        3,
+        38
+      ],
+      "summary": "从缓冲区映射中按属性位置提取指定索引的顶点向量数据。",
+      "tags": [
+        "shader",
+        "utility",
+        "vertex-data"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:21-相机/gpu/shader.h",
+      "type": "file",
+      "name": "shader.h",
+      "filePath": "21-相机/gpu/shader.h",
+      "summary": "Shader 抽象基类声明，定义顶点着色器和片段着色器的虚函数接口，模拟 OpenGL 的着色器程序。",
+      "tags": [
+        "gpu",
+        "shader",
+        "type-definition",
+        "abstract-base",
+        "opengl-simulation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:21-相机/gpu/shader.h:Shader",
+      "type": "class",
+      "name": "Shader",
+      "filePath": "21-相机/gpu/shader.h",
+      "lineRange": [
+        7,
+        42
+      ],
+      "summary": "着色器抽象基类，定义 vertexShader 和 fragmentShader 虚函数接口。",
+      "tags": [
+        "gpu",
+        "shader",
+        "abstract-base"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:21-相机/gpu/shader/defaultShader.cpp",
+      "type": "file",
+      "name": "defaultShader.cpp",
+      "filePath": "21-相机/gpu/shader/defaultShader.cpp",
+      "summary": "默认着色器实现，顶点着色器执行 MVP 变换，片段着色器直接输出顶点颜色。",
+      "tags": [
+        "gpu",
+        "shader",
+        "vertex-shader",
+        "fragment-shader"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:21-相机/gpu/shader/defaultShader.cpp:vertexShader",
+      "type": "function",
+      "name": "vertexShader",
+      "filePath": "21-相机/gpu/shader/defaultShader.cpp",
+      "lineRange": [
+        7,
+        28
+      ],
+      "summary": "默认顶点着色器，执行模型-视图-投影矩阵变换，输出裁剪空间坐标和颜色。",
+      "tags": [
+        "shader",
+        "vertex-shader",
+        "mvp-transform"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:21-相机/gpu/shader/defaultShader.cpp:fragmentShader",
+      "type": "function",
+      "name": "fragmentShader",
+      "filePath": "21-相机/gpu/shader/defaultShader.cpp",
+      "lineRange": [
+        30,
+        35
+      ],
+      "summary": "默认片段着色器，直接将插值后的颜色写入片段输出。",
+      "tags": [
+        "shader",
+        "fragment-shader"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:21-相机/gpu/shader/defaultShader.h",
+      "type": "file",
+      "name": "defaultShader.h",
+      "filePath": "21-相机/gpu/shader/defaultShader.h",
+      "summary": "DefaultShader 类声明，继承自 Shader，实现基础的 MVP 变换和颜色插值着色。",
+      "tags": [
+        "gpu",
+        "shader",
+        "type-definition",
+        "mvp-transform"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:21-相机/gpu/shader/defaultShader.h:DefaultShader",
+      "type": "class",
+      "name": "DefaultShader",
+      "filePath": "21-相机/gpu/shader/defaultShader.h",
+      "lineRange": [
+        5,
+        23
+      ],
+      "summary": "默认着色器，执行 MVP 矩阵变换的顶点着色和直接颜色输出的片段着色。",
+      "tags": [
+        "gpu",
+        "shader",
+        "mvp-transform"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:21-相机/gpu/shader/textureShader.cpp",
+      "type": "file",
+      "name": "textureShader.cpp",
+      "filePath": "21-相机/gpu/shader/textureShader.cpp",
+      "summary": "纹理着色器实现，顶点着色器执行 MVP 变换并传递 UV 坐标，片段着色器从纹理采样颜色。",
+      "tags": [
+        "gpu",
+        "shader",
+        "texture",
+        "fragment-shader"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:21-相机/gpu/shader/textureShader.cpp:vertexShader",
+      "type": "function",
+      "name": "vertexShader",
+      "filePath": "21-相机/gpu/shader/textureShader.cpp",
+      "lineRange": [
+        7,
+        28
+      ],
+      "summary": "纹理顶点着色器，执行 MVP 变换并传递纹理坐标到片段着色器。",
+      "tags": [
+        "shader",
+        "vertex-shader",
+        "texture"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:21-相机/gpu/shader/textureShader.cpp:fragmentShader",
+      "type": "function",
+      "name": "fragmentShader",
+      "filePath": "21-相机/gpu/shader/textureShader.cpp",
+      "lineRange": [
+        30,
+        42
+      ],
+      "summary": "纹理片段着色器，从纹理采样颜色并与顶点颜色混合输出。",
+      "tags": [
+        "shader",
+        "fragment-shader",
+        "texture-sampling"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:21-相机/gpu/frameBuffer.cpp",
+      "target": "file:21-相机/gpu/frameBuffer.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:21-相机/gpu/frameBuffer.cpp",
+      "target": "function:21-相机/gpu/frameBuffer.cpp:FrameBuffer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:21-相机/gpu/frameBuffer.h",
+      "target": "file:21-相机/global/base.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:21-相机/gpu/gpu.cpp",
+      "target": "file:21-相机/gpu/clipper.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:21-相机/gpu/gpu.cpp",
+      "target": "file:21-相机/gpu/gpu.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:21-相机/gpu/gpu.cpp",
+      "target": "file:21-相机/gpu/raster.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:21-相机/gpu/gpu.cpp",
+      "target": "function:21-相机/gpu/gpu.cpp:initSurface",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:21-相机/gpu/gpu.cpp",
+      "target": "function:21-相机/gpu/gpu.cpp:clear",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:21-相机/gpu/gpu.cpp",
+      "target": "function:21-相机/gpu/gpu.cpp:printVAO",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:21-相机/gpu/gpu.cpp",
+      "target": "function:21-相机/gpu/gpu.cpp:genBuffer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:21-相机/gpu/gpu.cpp",
+      "target": "function:21-相机/gpu/gpu.cpp:deleteBuffer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:21-相机/gpu/gpu.cpp",
+      "target": "function:21-相机/gpu/gpu.cpp:bindBuffer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:21-相机/gpu/gpu.cpp",
+      "target": "function:21-相机/gpu/gpu.cpp:bufferData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:21-相机/gpu/gpu.cpp",
+      "target": "function:21-相机/gpu/gpu.cpp:genVertexArray",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:21-相机/gpu/gpu.cpp",
+      "target": "function:21-相机/gpu/gpu.cpp:deleteVertexArray",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:21-相机/gpu/gpu.cpp",
+      "target": "function:21-相机/gpu/gpu.cpp:bindVertexArray",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:21-相机/gpu/gpu.cpp",
+      "target": "function:21-相机/gpu/gpu.cpp:vertexAttributePointer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:21-相机/gpu/gpu.cpp",
+      "target": "function:21-相机/gpu/gpu.cpp:useProgram",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:21-相机/gpu/gpu.cpp",
+      "target": "function:21-相机/gpu/gpu.cpp:enable",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:21-相机/gpu/gpu.cpp",
+      "target": "function:21-相机/gpu/gpu.cpp:disable",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:21-相机/gpu/gpu.cpp",
+      "target": "function:21-相机/gpu/gpu.cpp:frontFace",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:21-相机/gpu/gpu.cpp",
+      "target": "function:21-相机/gpu/gpu.cpp:cullFace",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:21-相机/gpu/gpu.cpp",
+      "target": "function:21-相机/gpu/gpu.cpp:depthFunc",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:21-相机/gpu/gpu.cpp",
+      "target": "function:21-相机/gpu/gpu.cpp:genTexture",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:21-相机/gpu/gpu.cpp",
+      "target": "function:21-相机/gpu/gpu.cpp:deleteTexture",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:21-相机/gpu/gpu.cpp",
+      "target": "function:21-相机/gpu/gpu.cpp:bindTexture",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:21-相机/gpu/gpu.cpp",
+      "target": "function:21-相机/gpu/gpu.cpp:texImage2D",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:21-相机/gpu/gpu.cpp",
+      "target": "function:21-相机/gpu/gpu.cpp:texParameter",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:21-相机/gpu/gpu.cpp",
+      "target": "function:21-相机/gpu/gpu.cpp:drawElement",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:21-相机/gpu/gpu.cpp",
+      "target": "function:21-相机/gpu/gpu.cpp:vertexShaderStage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:21-相机/gpu/gpu.cpp",
+      "target": "function:21-相机/gpu/gpu.cpp:perspectiveDivision",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:21-相机/gpu/gpu.cpp",
+      "target": "function:21-相机/gpu/gpu.cpp:perspectiveRecover",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:21-相机/gpu/gpu.cpp",
+      "target": "function:21-相机/gpu/gpu.cpp:screenMapping",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:21-相机/gpu/gpu.cpp",
+      "target": "function:21-相机/gpu/gpu.cpp:trim",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:21-相机/gpu/gpu.cpp",
+      "target": "function:21-相机/gpu/gpu.cpp:depthTest",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:21-相机/gpu/gpu.cpp",
+      "target": "function:21-相机/gpu/gpu.cpp:depthWrite",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:21-相机/gpu/gpu.cpp",
+      "target": "function:21-相机/gpu/gpu.cpp:blend",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:21-相机/gpu/gpu.h",
+      "target": "file:21-相机/global/base.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:21-相机/gpu/gpu.h",
+      "target": "file:21-相机/gpu/bufferObject.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:21-相机/gpu/gpu.h",
+      "target": "file:21-相机/gpu/dataStructures.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:21-相机/gpu/gpu.h",
+      "target": "file:21-相机/gpu/frameBuffer.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:21-相机/gpu/gpu.h",
+      "target": "file:21-相机/gpu/shader.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:21-相机/gpu/gpu.h",
+      "target": "file:21-相机/gpu/texture.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:21-相机/gpu/gpu.h",
+      "target": "file:21-相机/gpu/vao.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:21-相机/gpu/gpu.h",
+      "target": "file:21-相机/math/math.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:21-相机/gpu/gpu.h",
+      "target": "class:21-相机/gpu/gpu.h:GPU",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:21-相机/gpu/raster.cpp",
+      "target": "file:21-相机/gpu/dataStructures.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:21-相机/gpu/raster.cpp",
+      "target": "file:21-相机/gpu/raster.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:21-相机/gpu/raster.cpp",
+      "target": "file:21-相机/math/math.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:21-相机/gpu/raster.cpp",
+      "target": "function:21-相机/gpu/raster.cpp:rasterize",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:21-相机/gpu/raster.cpp",
+      "target": "function:21-相机/gpu/raster.cpp:rasterizeLine",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:21-相机/gpu/raster.cpp",
+      "target": "function:21-相机/gpu/raster.cpp:interpolantLine",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:21-相机/gpu/raster.cpp",
+      "target": "function:21-相机/gpu/raster.cpp:rasterizeTriangle",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:21-相机/gpu/raster.cpp",
+      "target": "function:21-相机/gpu/raster.cpp:interpolantTriangle",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:21-相机/gpu/raster.h",
+      "target": "file:21-相机/global/base.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:21-相机/gpu/raster.h",
+      "target": "file:21-相机/gpu/dataStructures.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:21-相机/gpu/raster.h",
+      "target": "class:21-相机/gpu/raster.h:Raster",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:21-相机/gpu/shader.cpp",
+      "target": "file:21-相机/gpu/shader.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:21-相机/gpu/shader.cpp",
+      "target": "function:21-相机/gpu/shader.cpp:getVector",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:21-相机/gpu/shader.h",
+      "target": "file:21-相机/global/base.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:21-相机/gpu/shader.h",
+      "target": "file:21-相机/gpu/bufferObject.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:21-相机/gpu/shader.h",
+      "target": "file:21-相机/gpu/dataStructures.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:21-相机/gpu/shader.h",
+      "target": "file:21-相机/gpu/texture.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:21-相机/gpu/shader.h",
+      "target": "class:21-相机/gpu/shader.h:Shader",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:21-相机/gpu/shader/defaultShader.cpp",
+      "target": "file:21-相机/gpu/shader/defaultShader.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:21-相机/gpu/shader/defaultShader.cpp",
+      "target": "function:21-相机/gpu/shader/defaultShader.cpp:vertexShader",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:21-相机/gpu/shader/defaultShader.cpp",
+      "target": "function:21-相机/gpu/shader/defaultShader.cpp:fragmentShader",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:21-相机/gpu/shader/defaultShader.h",
+      "target": "file:21-相机/gpu/shader.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:21-相机/gpu/shader/defaultShader.h",
+      "target": "file:21-相机/math/math.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:21-相机/gpu/shader/defaultShader.h",
+      "target": "class:21-相机/gpu/shader/defaultShader.h:DefaultShader",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:21-相机/gpu/shader/textureShader.cpp",
+      "target": "file:21-相机/gpu/shader/textureShader.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:21-相机/gpu/shader/textureShader.cpp",
+      "target": "function:21-相机/gpu/shader/textureShader.cpp:vertexShader",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:21-相机/gpu/shader/textureShader.cpp",
+      "target": "function:21-相机/gpu/shader/textureShader.cpp:fragmentShader",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    }
+  ]
+}

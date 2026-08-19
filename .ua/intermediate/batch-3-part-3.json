@@ -1,0 +1,598 @@
+{
+  "nodes": [
+    {
+      "id": "file:21-相机/gpu/shader/textureShader.h",
+      "type": "file",
+      "name": "textureShader.h",
+      "filePath": "21-相机/gpu/shader/textureShader.h",
+      "summary": "TextureShader 类声明，继承自 Shader，在默认着色器基础上增加纹理采样能力。",
+      "tags": [
+        "gpu",
+        "shader",
+        "type-definition",
+        "texture-sampling"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:21-相机/gpu/shader/textureShader.h:TextureShader",
+      "type": "class",
+      "name": "TextureShader",
+      "filePath": "21-相机/gpu/shader/textureShader.h",
+      "lineRange": [
+        5,
+        25
+      ],
+      "summary": "纹理着色器，在 MVP 变换基础上增加纹理坐标传递和纹理采样。",
+      "tags": [
+        "gpu",
+        "shader",
+        "texture-sampling"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:21-相机/gpu/texture.cpp",
+      "type": "file",
+      "name": "texture.cpp",
+      "filePath": "21-相机/gpu/texture.cpp",
+      "summary": "纹理实现，包含纹理数据设置、UV 坐标采样（支持最近邻和双线性过滤）以及环绕模式处理。",
+      "tags": [
+        "gpu",
+        "texture",
+        "sampling",
+        "filtering"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:21-相机/gpu/texture.cpp:setBufferData",
+      "type": "function",
+      "name": "setBufferData",
+      "filePath": "21-相机/gpu/texture.cpp",
+      "lineRange": [
+        12,
+        29
+      ],
+      "summary": "设置纹理数据，分配内存并拷贝像素数据。",
+      "tags": [
+        "texture",
+        "memory-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:21-相机/gpu/texture.cpp:getColor",
+      "type": "function",
+      "name": "getColor",
+      "filePath": "21-相机/gpu/texture.cpp",
+      "lineRange": [
+        31,
+        90
+      ],
+      "summary": "纹理采样函数，根据 UV 坐标获取纹理颜色，支持最近邻和双线性过滤模式。",
+      "tags": [
+        "texture",
+        "sampling",
+        "filtering"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:21-相机/gpu/texture.cpp:checkWrap",
+      "type": "function",
+      "name": "checkWrap",
+      "filePath": "21-相机/gpu/texture.cpp",
+      "lineRange": [
+        92,
+        108
+      ],
+      "summary": "checkWrap 函数实现。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:21-相机/gpu/texture.cpp:setParameter",
+      "type": "function",
+      "name": "setParameter",
+      "filePath": "21-相机/gpu/texture.cpp",
+      "lineRange": [
+        110,
+        124
+      ],
+      "summary": "setParameter 函数实现。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:21-相机/gpu/texture.h",
+      "type": "file",
+      "name": "texture.h",
+      "filePath": "21-相机/gpu/texture.h",
+      "summary": "Texture 类声明，模拟 OpenGL 纹理对象，支持纹理过滤和环绕模式配置。",
+      "tags": [
+        "gpu",
+        "texture",
+        "type-definition",
+        "opengl-simulation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:21-相机/gpu/texture.h:Texture",
+      "type": "class",
+      "name": "Texture",
+      "filePath": "21-相机/gpu/texture.h",
+      "lineRange": [
+        5,
+        28
+      ],
+      "summary": "纹理类，管理纹理数据和采样参数（过滤模式、环绕模式），实现 UV 坐标采样。",
+      "tags": [
+        "gpu",
+        "texture",
+        "sampling",
+        "opengl-simulation"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:21-相机/gpu/vao.cpp",
+      "type": "file",
+      "name": "vao.cpp",
+      "filePath": "21-相机/gpu/vao.cpp",
+      "summary": "顶点数组对象实现，管理顶点属性绑定描述的设置和查询。",
+      "tags": [
+        "gpu",
+        "vao",
+        "vertex-attributes"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:21-相机/gpu/vao.cpp:set",
+      "type": "function",
+      "name": "set",
+      "filePath": "21-相机/gpu/vao.cpp",
+      "lineRange": [
+        6,
+        17
+      ],
+      "summary": "set 函数实现。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:21-相机/gpu/vao.cpp:getBindingMap",
+      "type": "function",
+      "name": "getBindingMap",
+      "filePath": "21-相机/gpu/vao.cpp",
+      "lineRange": [
+        19,
+        21
+      ],
+      "summary": "getBindingMap 函数实现。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:21-相机/gpu/vao.cpp:print",
+      "type": "function",
+      "name": "print",
+      "filePath": "21-相机/gpu/vao.cpp",
+      "lineRange": [
+        23,
+        32
+      ],
+      "summary": "print 函数实现。",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:21-相机/gpu/vao.h",
+      "type": "file",
+      "name": "vao.h",
+      "filePath": "21-相机/gpu/vao.h",
+      "summary": "VertexArrayObject 类声明，模拟 OpenGL 的 VAO，存储顶点属性绑定映射。",
+      "tags": [
+        "gpu",
+        "vao",
+        "type-definition",
+        "opengl-simulation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:21-相机/gpu/vao.h:VertexArrayObject",
+      "type": "class",
+      "name": "VertexArrayObject",
+      "filePath": "21-相机/gpu/vao.h",
+      "lineRange": [
+        5,
+        20
+      ],
+      "summary": "顶点数组对象类，存储顶点属性绑定映射，模拟 OpenGL 的 VAO。",
+      "tags": [
+        "gpu",
+        "vao",
+        "opengl-simulation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:21-相机/main.cpp",
+      "type": "file",
+      "name": "main.cpp",
+      "filePath": "21-相机/main.cpp",
+      "summary": "程序主入口，初始化 Slint UI、创建 GPU 实例和相机，设置立方体顶点数据和纹理，实现渲染循环。",
+      "tags": [
+        "entry-point",
+        "application",
+        "rendering",
+        "initialization"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "使用 Slint 框架创建窗口和事件循环，通过回调函数驱动渲染管线。"
+    },
+    {
+      "id": "function:21-相机/main.cpp:render",
+      "type": "function",
+      "name": "render",
+      "filePath": "21-相机/main.cpp",
+      "lineRange": [
+        45,
+        58
+      ],
+      "summary": "渲染回调函数，设置着色器 uniform 变量并调用 GPU 绘制立方体。",
+      "tags": [
+        "rendering",
+        "callback",
+        "draw-call"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:21-相机/main.cpp:prepare",
+      "type": "function",
+      "name": "prepare",
+      "filePath": "21-相机/main.cpp",
+      "lineRange": [
+        60,
+        129
+      ],
+      "summary": "场景准备函数（70行），创建 GPU 资源（VBO、VAO、EBO、纹理），设置立方体顶点数据和 UV 坐标。",
+      "tags": [
+        "initialization",
+        "resource-setup",
+        "scene-preparation"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:21-相机/main.cpp:main",
+      "type": "function",
+      "name": "main",
+      "filePath": "21-相机/main.cpp",
+      "lineRange": [
+        131,
+        172
+      ],
+      "summary": "程序主函数，初始化 Slint UI 窗口，创建 GPU 实例和相机，启动事件循环。",
+      "tags": [
+        "entry-point",
+        "initialization",
+        "main-loop"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:21-相机/math/math.h",
+      "type": "file",
+      "name": "math.h",
+      "filePath": "21-相机/math/math.h",
+      "summary": "数学库聚合头文件，统一包含向量、矩阵和数学函数模块。",
+      "tags": [
+        "math",
+        "barrel",
+        "aggregation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:21-相机/math/mathFunctions.h",
+      "type": "file",
+      "name": "mathFunctions.h",
+      "filePath": "21-相机/math/mathFunctions.h",
+      "summary": "数学函数库（555行），提供向量运算（点积、叉积、归一化）、矩阵变换（平移、旋转、缩放）、投影矩阵（透视、正交）和 LookAt 矩阵等核心图形数学函数。",
+      "tags": [
+        "math",
+        "utility",
+        "linear-algebra",
+        "projection",
+        "transform"
+      ],
+      "complexity": "complex",
+      "languageNotes": "大量使用 C++ 模板实现泛型向量和矩阵运算，包含 OpenGL 风格的 perspective、lookAt、screenMatrix 等变换函数。"
+    },
+    {
+      "id": "file:21-相机/math/matrix.h",
+      "type": "file",
+      "name": "matrix.h",
+      "filePath": "21-相机/math/matrix.h",
+      "summary": "矩阵模板类定义，实现 3x3 和 4x4 矩阵（Matrix33、Matrix44），支持矩阵乘法、转置和列操作。",
+      "tags": [
+        "math",
+        "type-definition",
+        "matrix",
+        "linear-algebra"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "使用列主序存储（column-major），与 OpenGL 内存布局一致。"
+    },
+    {
+      "id": "file:21-相机/math/vector.h",
+      "type": "file",
+      "name": "vector.h",
+      "filePath": "21-相机/math/vector.h",
+      "summary": "向量模板类定义（326行），实现 Vector2、Vector3、Vector4，支持算术运算、下标访问和跨类型转换。",
+      "tags": [
+        "math",
+        "type-definition",
+        "vector",
+        "linear-algebra"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "模板类之间支持隐式转换（如 Vector4 到 Vector2），使用 assert 进行边界检查。"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:21-相机/gpu/shader/textureShader.h",
+      "target": "file:21-相机/gpu/shader.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:21-相机/gpu/shader/textureShader.h",
+      "target": "file:21-相机/math/math.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:21-相机/gpu/shader/textureShader.h",
+      "target": "class:21-相机/gpu/shader/textureShader.h:TextureShader",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:21-相机/gpu/texture.cpp",
+      "target": "file:21-相机/gpu/texture.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:21-相机/gpu/texture.cpp",
+      "target": "file:21-相机/math/math.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:21-相机/gpu/texture.cpp",
+      "target": "function:21-相机/gpu/texture.cpp:setBufferData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:21-相机/gpu/texture.cpp",
+      "target": "function:21-相机/gpu/texture.cpp:getColor",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:21-相机/gpu/texture.cpp",
+      "target": "function:21-相机/gpu/texture.cpp:checkWrap",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:21-相机/gpu/texture.cpp",
+      "target": "function:21-相机/gpu/texture.cpp:setParameter",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:21-相机/gpu/texture.h",
+      "target": "file:21-相机/global/base.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:21-相机/gpu/texture.h",
+      "target": "file:21-相机/math/math.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:21-相机/gpu/texture.h",
+      "target": "class:21-相机/gpu/texture.h:Texture",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:21-相机/gpu/vao.cpp",
+      "target": "file:21-相机/gpu/vao.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:21-相机/gpu/vao.cpp",
+      "target": "function:21-相机/gpu/vao.cpp:set",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:21-相机/gpu/vao.cpp",
+      "target": "function:21-相机/gpu/vao.cpp:getBindingMap",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:21-相机/gpu/vao.cpp",
+      "target": "function:21-相机/gpu/vao.cpp:print",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:21-相机/gpu/vao.h",
+      "target": "file:21-相机/global/base.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:21-相机/gpu/vao.h",
+      "target": "file:21-相机/gpu/dataStructures.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:21-相机/gpu/vao.h",
+      "target": "class:21-相机/gpu/vao.h:VertexArrayObject",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:21-相机/main.cpp",
+      "target": "file:21-相机/application/camera.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:21-相机/main.cpp",
+      "target": "file:21-相机/application/image.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:21-相机/main.cpp",
+      "target": "file:21-相机/gpu/dataStructures.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:21-相机/main.cpp",
+      "target": "file:21-相机/gpu/gpu.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:21-相机/main.cpp",
+      "target": "file:21-相机/gpu/shader/textureShader.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:21-相机/main.cpp",
+      "target": "function:21-相机/main.cpp:render",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:21-相机/main.cpp",
+      "target": "function:21-相机/main.cpp:prepare",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:21-相机/main.cpp",
+      "target": "function:21-相机/main.cpp:main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:21-相机/math/math.h",
+      "target": "file:21-相机/math/mathFunctions.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:21-相机/math/math.h",
+      "target": "file:21-相机/math/matrix.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:21-相机/math/math.h",
+      "target": "file:21-相机/math/vector.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:21-相机/math/mathFunctions.h",
+      "target": "file:21-相机/global/base.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:21-相机/math/mathFunctions.h",
+      "target": "file:21-相机/math/matrix.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:21-相机/math/mathFunctions.h",
+      "target": "file:21-相机/math/vector.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:21-相机/math/matrix.h",
+      "target": "file:21-相机/math/vector.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    }
+  ]
+}

@@ -1,0 +1,1615 @@
+{
+  "nodes": [
+    {
+      "id": "file:22-鼠标操作/application/camera.cpp",
+      "type": "file",
+      "name": "camera.cpp",
+      "filePath": "22-鼠标操作/application/camera.cpp",
+      "summary": "Camera 类的核心实现，包含鼠标轨道旋转、平移、滚轮缩放等交互逻辑，以及基于四元数的相机姿态更新算法。",
+      "tags": [
+        "camera",
+        "interaction",
+        "quaternion",
+        "orbit-control"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:22-鼠标操作/application/camera.h",
+      "type": "file",
+      "name": "camera.h",
+      "filePath": "22-鼠标操作/application/camera.h",
+      "summary": "Camera 类的头文件，定义了支持轨道旋转和平移的交互式相机，包含视图矩阵、投影矩阵及多种输入事件处理接口。",
+      "tags": [
+        "camera",
+        "header",
+        "interaction",
+        "3d-math"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:22-鼠标操作/application/image.cpp",
+      "type": "file",
+      "name": "image.cpp",
+      "filePath": "22-鼠标操作/application/image.cpp",
+      "summary": "Image 类的实现，负责从文件加载图像数据（通过 stb_image）并管理像素缓冲区的生命周期。",
+      "tags": [
+        "image-loading",
+        "texture-data",
+        "resource-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:22-鼠标操作/application/image.h",
+      "type": "file",
+      "name": "image.h",
+      "filePath": "22-鼠标操作/application/image.h",
+      "summary": "Image 类的头文件，封装了图像的宽高和像素数据指针，提供工厂方法 createImage 和销毁方法。",
+      "tags": [
+        "image",
+        "header",
+        "texture-data"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:22-鼠标操作/application/stb_image.h",
+      "type": "file",
+      "name": "stb_image.h",
+      "filePath": "22-鼠标操作/application/stb_image.h",
+      "summary": "第三方单头文件图像加载库 stb_image，支持 JPEG、PNG、BMP 等多种格式的解码，本项目用于加载纹理贴图。",
+      "tags": [
+        "third-party",
+        "image-decoder",
+        "header-only"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:22-鼠标操作/global/base.h",
+      "type": "file",
+      "name": "base.h",
+      "filePath": "22-鼠标操作/global/base.h",
+      "summary": "全局基础定义头文件，包含 RGBA 颜色结构体和 OpenGL 风格的枚举常量（缓冲区类型、图元类型、深度函数等）。",
+      "tags": [
+        "global-config",
+        "type-definition",
+        "constants"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:22-鼠标操作/gpu/bufferObject.cpp",
+      "type": "file",
+      "name": "bufferObject.cpp",
+      "filePath": "22-鼠标操作/gpu/bufferObject.cpp",
+      "summary": "BufferObject 的实现，管理 GPU 缓冲区对象的内存分配、数据上传和释放。",
+      "tags": [
+        "gpu-buffer",
+        "memory-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:22-鼠标操作/gpu/bufferObject.h",
+      "type": "file",
+      "name": "bufferObject.h",
+      "filePath": "22-鼠标操作/gpu/bufferObject.h",
+      "summary": "BufferObject 类的头文件，封装了缓冲区大小和数据指针，模拟 OpenGL 的 VBO/EBO 概念。",
+      "tags": [
+        "gpu-buffer",
+        "header",
+        "vbo"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:22-鼠标操作/gpu/clipper.cpp",
+      "type": "file",
+      "name": "clipper.cpp",
+      "filePath": "22-鼠标操作/gpu/clipper.cpp",
+      "summary": "软件裁剪器的核心实现，包含 Sutherland-Hodgman 多边形裁剪算法和背面剔除逻辑，用于图元装配后的视锥裁剪。",
+      "tags": [
+        "clipping",
+        "sutherland-hodgman",
+        "cull-face",
+        "gpu-pipeline"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:22-鼠标操作/gpu/clipper.h",
+      "type": "file",
+      "name": "clipper.h",
+      "filePath": "22-鼠标操作/gpu/clipper.h",
+      "summary": "Clipper 类的头文件，声明了裁剪空间裁剪和背面剔除的接口。",
+      "tags": [
+        "clipping",
+        "header",
+        "gpu-pipeline"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:22-鼠标操作/gpu/dataStructures.h",
+      "type": "file",
+      "name": "dataStructures.h",
+      "filePath": "22-鼠标操作/gpu/dataStructures.h",
+      "summary": "GPU 管线核心数据结构定义，包含 BindingDescription（顶点绑定描述）、VsOutput（顶点着色器输出）和 FsOutput（片元着色器输出）。",
+      "tags": [
+        "data-structure",
+        "gpu-pipeline",
+        "vertex-data"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:22-鼠标操作/gpu/frameBuffer.cpp",
+      "type": "file",
+      "name": "frameBuffer.cpp",
+      "filePath": "22-鼠标操作/gpu/frameBuffer.cpp",
+      "summary": "FrameBuffer 的实现，管理颜色缓冲区和深度缓冲区的内存分配与释放。",
+      "tags": [
+        "framebuffer",
+        "render-target"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:22-鼠标操作/gpu/frameBuffer.h",
+      "type": "file",
+      "name": "frameBuffer.h",
+      "filePath": "22-鼠标操作/gpu/frameBuffer.h",
+      "summary": "FrameBuffer 类的头文件，封装了帧缓冲的宽高、颜色缓冲、深度缓冲及外部缓冲指针。",
+      "tags": [
+        "framebuffer",
+        "header",
+        "render-target"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:22-鼠标操作/gpu/gpu.cpp",
+      "type": "file",
+      "name": "gpu.cpp",
+      "filePath": "22-鼠标操作/gpu/gpu.cpp",
+      "summary": "GPU 类的核心实现（488 行），模拟完整的 OpenGL ES 图形管线，包括缓冲区管理、顶点着色、透视除法、屏幕映射、裁剪、深度测试和混合等阶段。",
+      "tags": [
+        "gpu-core",
+        "rendering-pipeline",
+        "software-rasterizer"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:22-鼠标操作/gpu/gpu.h",
+      "type": "file",
+      "name": "gpu.h",
+      "filePath": "22-鼠标操作/gpu/gpu.h",
+      "summary": "GPU 类的头文件，定义了模拟 GPU 的完整公共接口，包括缓冲区、VAO、着色器、纹理、深度测试、面剔除等 OpenGL 风格 API。",
+      "tags": [
+        "gpu-core",
+        "header",
+        "opengl-api"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:22-鼠标操作/gpu/raster.cpp",
+      "type": "file",
+      "name": "raster.cpp",
+      "filePath": "22-鼠标操作/gpu/raster.cpp",
+      "summary": "光栅化器的实现，包含线段和三角形的光栅化算法，使用重心坐标进行属性插值。",
+      "tags": [
+        "rasterization",
+        "triangle-rasterization",
+        "barycentric-interpolation"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:22-鼠标操作/gpu/raster.h",
+      "type": "file",
+      "name": "raster.h",
+      "filePath": "22-鼠标操作/gpu/raster.h",
+      "summary": "Raster 类的头文件，声明了线段和三角形光栅化及其插值接口。",
+      "tags": [
+        "rasterization",
+        "header"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:22-鼠标操作/application/camera.h:Camera",
+      "type": "class",
+      "name": "Camera",
+      "filePath": "22-鼠标操作/application/camera.h",
+      "lineRange": [
+        21,
+        137
+      ],
+      "summary": "交互式相机类，支持轨道旋转、平移和滚轮缩放，使用四元数管理姿态，输出视图和投影矩阵。",
+      "tags": [
+        "camera",
+        "interaction",
+        "quaternion",
+        "orbit-control"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:22-鼠标操作/gpu/bufferObject.h:BufferObject",
+      "type": "class",
+      "name": "BufferObject",
+      "filePath": "22-鼠标操作/gpu/bufferObject.h",
+      "lineRange": [
+        4,
+        18
+      ],
+      "summary": "GPU 缓冲区对象类，管理顶点/索引数据的内存分配和上传。",
+      "tags": [
+        "gpu-buffer",
+        "memory-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:22-鼠标操作/gpu/clipper.h:Clipper",
+      "type": "class",
+      "name": "Clipper",
+      "filePath": "22-鼠标操作/gpu/clipper.h",
+      "lineRange": [
+        5,
+        23
+      ],
+      "summary": "图元裁剪器类，实现 Sutherland-Hodgman 多边形裁剪算法和背面剔除，处理视锥体裁剪。",
+      "tags": [
+        "clipping",
+        "sutherland-hodgman",
+        "cull-face"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:22-鼠标操作/gpu/gpu.h:GPU",
+      "type": "class",
+      "name": "GPU",
+      "filePath": "22-鼠标操作/gpu/gpu.h",
+      "lineRange": [
+        17,
+        124
+      ],
+      "summary": "软件 GPU 核心类（单例），模拟完整的 OpenGL ES 图形管线，管理缓冲区、VAO、着色器、纹理，并执行顶点处理、光栅化、深度测试和混合。",
+      "tags": [
+        "gpu-core",
+        "singleton",
+        "rendering-pipeline",
+        "opengl-api"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:22-鼠标操作/gpu/raster.h:Raster",
+      "type": "class",
+      "name": "Raster",
+      "filePath": "22-鼠标操作/gpu/raster.h",
+      "lineRange": [
+        9,
+        38
+      ],
+      "summary": "光栅化器类，将线段和三角形图元转换为片元，使用重心坐标进行属性插值。",
+      "tags": [
+        "rasterization",
+        "barycentric-interpolation"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:22-鼠标操作/application/camera.cpp:getPanDirectionBit",
+      "type": "function",
+      "name": "getPanDirectionBit",
+      "filePath": "22-鼠标操作/application/camera.cpp",
+      "lineRange": [
+        11,
+        24
+      ],
+      "summary": "将平移方向映射到位标志的工具函数，用于键盘方向键的组合状态管理。",
+      "tags": [
+        "input-handling",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:22-鼠标操作/application/camera.cpp:onMouseMove",
+      "type": "function",
+      "name": "onMouseMove",
+      "filePath": "22-鼠标操作/application/camera.cpp",
+      "lineRange": [
+        83,
+        121
+      ],
+      "summary": "鼠标移动事件处理（39 行），根据当前模式（轨道旋转或平移）更新相机姿态或位置。",
+      "tags": [
+        "input-handling",
+        "mouse",
+        "camera-control"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:22-鼠标操作/application/camera.cpp:onWheelScroll",
+      "type": "function",
+      "name": "onWheelScroll",
+      "filePath": "22-鼠标操作/application/camera.cpp",
+      "lineRange": [
+        40,
+        61
+      ],
+      "summary": "鼠标滚轮事件处理（22 行），根据滚轮增量调整相机与目标点的距离（缩放）。",
+      "tags": [
+        "input-handling",
+        "scroll",
+        "zoom"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:22-鼠标操作/application/camera.cpp:update",
+      "type": "function",
+      "name": "update",
+      "filePath": "22-鼠标操作/application/camera.cpp",
+      "lineRange": [
+        131,
+        156
+      ],
+      "summary": "相机状态更新函数（26 行），根据键盘输入的平移方向和速度更新相机位置，重新计算视图矩阵。",
+      "tags": [
+        "camera",
+        "update",
+        "keyboard-input"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:22-鼠标操作/global/base.h:RGBA",
+      "type": "function",
+      "name": "RGBA",
+      "filePath": "22-鼠标操作/global/base.h",
+      "lineRange": [
+        22,
+        32
+      ],
+      "summary": "RGBA 颜色默认构造函数（11 行），初始化为白色不透明。",
+      "tags": [
+        "constructor",
+        "color"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:22-鼠标操作/gpu/bufferObject.cpp:setBufferData",
+      "type": "function",
+      "name": "setBufferData",
+      "filePath": "22-鼠标操作/gpu/bufferObject.cpp",
+      "lineRange": [
+        12,
+        24
+      ],
+      "summary": "缓冲区数据上传函数（13 行），分配内存并拷贝数据到缓冲区对象。",
+      "tags": [
+        "gpu-buffer",
+        "data-upload"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:22-鼠标操作/gpu/clipper.cpp:cullFace",
+      "type": "function",
+      "name": "cullFace",
+      "filePath": "22-鼠标操作/gpu/clipper.cpp",
+      "lineRange": [
+        146,
+        180
+      ],
+      "summary": "背面剔除函数（35 行），根据三角形朝向（顺时针/逆时针）和剔除模式决定是否丢弃图元。",
+      "tags": [
+        "cull-face",
+        "back-face",
+        "gpu-pipeline"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:22-鼠标操作/gpu/clipper.cpp:doClipSpace",
+      "type": "function",
+      "name": "doClipSpace",
+      "filePath": "22-鼠标操作/gpu/clipper.cpp",
+      "lineRange": [
+        5,
+        50
+      ],
+      "summary": "裁剪空间裁剪入口（46 行），对图元列表执行裁剪并输出裁剪后的三角形。",
+      "tags": [
+        "clipping",
+        "gpu-pipeline"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:22-鼠标操作/gpu/clipper.cpp:intersect",
+      "type": "function",
+      "name": "intersect",
+      "filePath": "22-鼠标操作/gpu/clipper.cpp",
+      "lineRange": [
+        132,
+        144
+      ],
+      "summary": "线段与裁剪平面求交函数，计算交点并在两个顶点间插值属性。",
+      "tags": [
+        "clipping",
+        "intersection",
+        "interpolation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:22-鼠标操作/gpu/clipper.cpp:sutherlandHodgman",
+      "type": "function",
+      "name": "sutherlandHodgman",
+      "filePath": "22-鼠标操作/gpu/clipper.cpp",
+      "lineRange": [
+        53,
+        125
+      ],
+      "summary": "Sutherland-Hodgman 多边形裁剪算法实现，对三角形逐面进行裁剪，输出裁剪后的多边形顶点。",
+      "tags": [
+        "clipping",
+        "algorithm",
+        "sutherland-hodgman"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:22-鼠标操作/gpu/frameBuffer.cpp:FrameBuffer",
+      "type": "function",
+      "name": "FrameBuffer",
+      "filePath": "22-鼠标操作/gpu/frameBuffer.cpp",
+      "lineRange": [
+        3,
+        19
+      ],
+      "summary": "FrameBuffer 构造函数（17 行），分配颜色缓冲和深度缓冲的内存。",
+      "tags": [
+        "constructor",
+        "framebuffer"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:22-鼠标操作/gpu/gpu.cpp:blend",
+      "type": "function",
+      "name": "blend",
+      "filePath": "22-鼠标操作/gpu/gpu.cpp",
+      "lineRange": [
+        473,
+        488
+      ],
+      "summary": "颜色混合函数（16 行），将片元颜色与帧缓冲中的颜色进行 alpha 混合。",
+      "tags": [
+        "blending",
+        "alpha",
+        "gpu-pipeline"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:22-鼠标操作/gpu/gpu.cpp:bufferData",
+      "type": "function",
+      "name": "bufferData",
+      "filePath": "22-鼠标操作/gpu/gpu.cpp",
+      "lineRange": [
+        83,
+        102
+      ],
+      "summary": "缓冲区数据管理（20 行），根据缓冲区类型将数据上传到对应的 VBO 或 EBO。",
+      "tags": [
+        "gpu-buffer",
+        "data-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:22-鼠标操作/gpu/gpu.cpp:deleteBuffer",
+      "type": "function",
+      "name": "deleteBuffer",
+      "filePath": "22-鼠标操作/gpu/gpu.cpp",
+      "lineRange": [
+        62,
+        72
+      ],
+      "summary": "删除缓冲区对象（11 行），释放内存并从映射表中移除。",
+      "tags": [
+        "gpu-buffer",
+        "cleanup"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:22-鼠标操作/gpu/gpu.cpp:deleteTexture",
+      "type": "function",
+      "name": "deleteTexture",
+      "filePath": "22-鼠标操作/gpu/gpu.cpp",
+      "lineRange": [
+        199,
+        209
+      ],
+      "summary": "删除纹理对象（11 行），释放内存并从映射表中移除。",
+      "tags": [
+        "texture",
+        "cleanup"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:22-鼠标操作/gpu/gpu.cpp:deleteVertexArray",
+      "type": "function",
+      "name": "deleteVertexArray",
+      "filePath": "22-鼠标操作/gpu/gpu.cpp",
+      "lineRange": [
+        111,
+        121
+      ],
+      "summary": "删除顶点数组对象（11 行），释放内存并从映射表中移除。",
+      "tags": [
+        "vao",
+        "cleanup"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:22-鼠标操作/gpu/gpu.cpp:depthTest",
+      "type": "function",
+      "name": "depthTest",
+      "filePath": "22-鼠标操作/gpu/gpu.cpp",
+      "lineRange": [
+        435,
+        467
+      ],
+      "summary": "深度测试函数（33 行），根据当前深度比较函数判断片元是否通过深度测试。",
+      "tags": [
+        "depth-test",
+        "gpu-pipeline"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:22-鼠标操作/gpu/gpu.cpp:disable",
+      "type": "function",
+      "name": "disable",
+      "filePath": "22-鼠标操作/gpu/gpu.cpp",
+      "lineRange": [
+        163,
+        178
+      ],
+      "summary": "禁用 GPU 状态（16 行），与 enable 对应的功能关闭接口。",
+      "tags": [
+        "gpu-state",
+        "configuration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:22-鼠标操作/gpu/gpu.cpp:drawElement",
+      "type": "function",
+      "name": "drawElement",
+      "filePath": "22-鼠标操作/gpu/gpu.cpp",
+      "lineRange": [
+        241,
+        365
+      ],
+      "summary": "GPU 绘制元素的主入口（125 行），执行完整的渲染管线：顶点着色、透视除法、屏幕映射、裁剪、光栅化、深度测试和混合写入帧缓冲。",
+      "tags": [
+        "rendering",
+        "draw-call",
+        "gpu-pipeline"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:22-鼠标操作/gpu/gpu.cpp:enable",
+      "type": "function",
+      "name": "enable",
+      "filePath": "22-鼠标操作/gpu/gpu.cpp",
+      "lineRange": [
+        146,
+        161
+      ],
+      "summary": "启用 GPU 状态（16 行），支持面剔除、深度测试、深度写入和混合等功能开关。",
+      "tags": [
+        "gpu-state",
+        "configuration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:22-鼠标操作/gpu/gpu.cpp:perspectiveDivision",
+      "type": "function",
+      "name": "perspectiveDivision",
+      "filePath": "22-鼠标操作/gpu/gpu.cpp",
+      "lineRange": [
+        387,
+        397
+      ],
+      "summary": "透视除法（11 行），将裁剪空间坐标除以 w 分量转换到 NDC 空间。",
+      "tags": [
+        "perspective-division",
+        "gpu-pipeline"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:22-鼠标操作/gpu/gpu.cpp:texImage2D",
+      "type": "function",
+      "name": "texImage2D",
+      "filePath": "22-鼠标操作/gpu/gpu.cpp",
+      "lineRange": [
+        215,
+        226
+      ],
+      "summary": "纹理图像上传（12 行），将像素数据写入当前绑定的纹理对象。",
+      "tags": [
+        "texture",
+        "data-upload"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:22-鼠标操作/gpu/gpu.cpp:texParameter",
+      "type": "function",
+      "name": "texParameter",
+      "filePath": "22-鼠标操作/gpu/gpu.cpp",
+      "lineRange": [
+        228,
+        239
+      ],
+      "summary": "纹理参数设置（12 行），配置过滤和环绕模式。",
+      "tags": [
+        "texture",
+        "configuration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:22-鼠标操作/gpu/gpu.cpp:trim",
+      "type": "function",
+      "name": "trim",
+      "filePath": "22-鼠标操作/gpu/gpu.cpp",
+      "lineRange": [
+        408,
+        433
+      ],
+      "summary": "视锥体裁剪准备函数（26 行），将顶点变换到裁剪空间并进行透视除法和屏幕映射。",
+      "tags": [
+        "clipping",
+        "viewport-transform"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:22-鼠标操作/gpu/gpu.cpp:vertexAttributePointer",
+      "type": "function",
+      "name": "vertexAttributePointer",
+      "filePath": "22-鼠标操作/gpu/gpu.cpp",
+      "lineRange": [
+        127,
+        140
+      ],
+      "summary": "设置顶点属性指针（14 行），将绑定描述写入当前 VAO。",
+      "tags": [
+        "vertex-attribute",
+        "vao"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:22-鼠标操作/gpu/gpu.cpp:vertexShaderStage",
+      "type": "function",
+      "name": "vertexShaderStage",
+      "filePath": "22-鼠标操作/gpu/gpu.cpp",
+      "lineRange": [
+        367,
+        385
+      ],
+      "summary": "顶点着色器实现，执行 MVP 矩阵变换并传递颜色/UV 属性。",
+      "tags": [
+        "shader",
+        "vertex-shader",
+        "mvp-transform"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:22-鼠标操作/gpu/gpu.cpp:~GPU",
+      "type": "function",
+      "name": "~GPU",
+      "filePath": "22-鼠标操作/gpu/gpu.cpp",
+      "lineRange": [
+        16,
+        35
+      ],
+      "summary": "GPU 析构函数（20 行），清理所有缓冲区、VAO、纹理和帧缓冲资源。",
+      "tags": [
+        "destructor",
+        "cleanup",
+        "gpu"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:22-鼠标操作/gpu/raster.cpp:interpolantLine",
+      "type": "function",
+      "name": "interpolantLine",
+      "filePath": "22-鼠标操作/gpu/raster.cpp",
+      "lineRange": [
+        106,
+        121
+      ],
+      "summary": "线段属性插值函数，根据目标点在线段上的位置插值颜色、UV 和深度。",
+      "tags": [
+        "interpolation",
+        "line",
+        "rasterization"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:22-鼠标操作/gpu/raster.cpp:interpolantTriangle",
+      "type": "function",
+      "name": "interpolantTriangle",
+      "filePath": "22-鼠标操作/gpu/raster.cpp",
+      "lineRange": [
+        159,
+        188
+      ],
+      "summary": "三角形重心坐标插值函数，计算给定点在三角形内的属性（颜色、UV、深度、1/W）。",
+      "tags": [
+        "interpolation",
+        "barycentric",
+        "rasterization"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:22-鼠标操作/gpu/raster.cpp:rasterize",
+      "type": "function",
+      "name": "rasterize",
+      "filePath": "22-鼠标操作/gpu/raster.cpp",
+      "lineRange": [
+        9,
+        25
+      ],
+      "summary": "光栅化入口函数（17 行），根据绘制模式（线段或三角形）分发到对应的光栅化算法。",
+      "tags": [
+        "rasterization",
+        "dispatch"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:22-鼠标操作/gpu/raster.cpp:rasterizeLine",
+      "type": "function",
+      "name": "rasterizeLine",
+      "filePath": "22-鼠标操作/gpu/raster.cpp",
+      "lineRange": [
+        27,
+        104
+      ],
+      "summary": "线段光栅化算法（Bresenham），遍历线段上的像素并插值属性（颜色、UV、深度）。",
+      "tags": [
+        "rasterization",
+        "bresenham",
+        "line-drawing"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:22-鼠标操作/gpu/raster.cpp:rasterizeTriangle",
+      "type": "function",
+      "name": "rasterizeTriangle",
+      "filePath": "22-鼠标操作/gpu/raster.cpp",
+      "lineRange": [
+        123,
+        157
+      ],
+      "summary": "三角形光栅化算法，使用包围盒遍历和重心坐标测试确定片元，并进行属性插值。",
+      "tags": [
+        "rasterization",
+        "triangle",
+        "bounding-box"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:22-鼠标操作/application/camera.cpp",
+      "target": "file:22-鼠标操作/application/camera.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:22-鼠标操作/application/camera.h",
+      "target": "file:22-鼠标操作/global/base.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:22-鼠标操作/application/camera.h",
+      "target": "file:22-鼠标操作/math/math.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:22-鼠标操作/application/image.cpp",
+      "target": "file:22-鼠标操作/application/image.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:22-鼠标操作/application/image.cpp",
+      "target": "file:22-鼠标操作/application/stb_image.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:22-鼠标操作/application/image.h",
+      "target": "file:22-鼠标操作/global/base.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/bufferObject.cpp",
+      "target": "file:22-鼠标操作/gpu/bufferObject.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/bufferObject.h",
+      "target": "file:22-鼠标操作/global/base.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/clipper.cpp",
+      "target": "file:22-鼠标操作/gpu/clipper.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/clipper.cpp",
+      "target": "file:22-鼠标操作/math/math.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/clipper.h",
+      "target": "file:22-鼠标操作/gpu/dataStructures.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/dataStructures.h",
+      "target": "file:22-鼠标操作/global/base.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/dataStructures.h",
+      "target": "file:22-鼠标操作/math/math.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/frameBuffer.cpp",
+      "target": "file:22-鼠标操作/gpu/frameBuffer.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/frameBuffer.h",
+      "target": "file:22-鼠标操作/global/base.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/gpu.cpp",
+      "target": "file:22-鼠标操作/gpu/clipper.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/gpu.cpp",
+      "target": "file:22-鼠标操作/gpu/gpu.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/gpu.cpp",
+      "target": "file:22-鼠标操作/gpu/raster.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/gpu.h",
+      "target": "file:22-鼠标操作/global/base.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/gpu.h",
+      "target": "file:22-鼠标操作/gpu/bufferObject.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/gpu.h",
+      "target": "file:22-鼠标操作/gpu/dataStructures.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/gpu.h",
+      "target": "file:22-鼠标操作/gpu/frameBuffer.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/gpu.h",
+      "target": "file:22-鼠标操作/gpu/shader.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/gpu.h",
+      "target": "file:22-鼠标操作/gpu/texture.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/gpu.h",
+      "target": "file:22-鼠标操作/gpu/vao.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/gpu.h",
+      "target": "file:22-鼠标操作/math/math.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/raster.cpp",
+      "target": "file:22-鼠标操作/gpu/dataStructures.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/raster.cpp",
+      "target": "file:22-鼠标操作/gpu/raster.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/raster.cpp",
+      "target": "file:22-鼠标操作/math/math.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/raster.h",
+      "target": "file:22-鼠标操作/global/base.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/raster.h",
+      "target": "file:22-鼠标操作/gpu/dataStructures.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:22-鼠标操作/application/camera.h",
+      "target": "class:22-鼠标操作/application/camera.h:Camera",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/bufferObject.h",
+      "target": "class:22-鼠标操作/gpu/bufferObject.h:BufferObject",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/clipper.h",
+      "target": "class:22-鼠标操作/gpu/clipper.h:Clipper",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/gpu.h",
+      "target": "class:22-鼠标操作/gpu/gpu.h:GPU",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/raster.h",
+      "target": "class:22-鼠标操作/gpu/raster.h:Raster",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:22-鼠标操作/application/camera.cpp",
+      "target": "function:22-鼠标操作/application/camera.cpp:getPanDirectionBit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:22-鼠标操作/application/camera.cpp",
+      "target": "function:22-鼠标操作/application/camera.cpp:onWheelScroll",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:22-鼠标操作/application/camera.cpp",
+      "target": "function:22-鼠标操作/application/camera.cpp:onMouseMove",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:22-鼠标操作/application/camera.cpp",
+      "target": "function:22-鼠标操作/application/camera.cpp:update",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:22-鼠标操作/global/base.h",
+      "target": "function:22-鼠标操作/global/base.h:RGBA",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/bufferObject.cpp",
+      "target": "function:22-鼠标操作/gpu/bufferObject.cpp:setBufferData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/clipper.cpp",
+      "target": "function:22-鼠标操作/gpu/clipper.cpp:doClipSpace",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/clipper.cpp",
+      "target": "function:22-鼠标操作/gpu/clipper.cpp:sutherlandHodgman",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/clipper.cpp",
+      "target": "function:22-鼠标操作/gpu/clipper.cpp:intersect",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/clipper.cpp",
+      "target": "function:22-鼠标操作/gpu/clipper.cpp:cullFace",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/frameBuffer.cpp",
+      "target": "function:22-鼠标操作/gpu/frameBuffer.cpp:FrameBuffer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/gpu.cpp",
+      "target": "function:22-鼠标操作/gpu/gpu.cpp:~GPU",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/gpu.cpp",
+      "target": "function:22-鼠标操作/gpu/gpu.cpp:deleteBuffer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/gpu.cpp",
+      "target": "function:22-鼠标操作/gpu/gpu.cpp:bufferData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/gpu.cpp",
+      "target": "function:22-鼠标操作/gpu/gpu.cpp:deleteVertexArray",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/gpu.cpp",
+      "target": "function:22-鼠标操作/gpu/gpu.cpp:vertexAttributePointer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/gpu.cpp",
+      "target": "function:22-鼠标操作/gpu/gpu.cpp:enable",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/gpu.cpp",
+      "target": "function:22-鼠标操作/gpu/gpu.cpp:disable",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/gpu.cpp",
+      "target": "function:22-鼠标操作/gpu/gpu.cpp:deleteTexture",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/gpu.cpp",
+      "target": "function:22-鼠标操作/gpu/gpu.cpp:texImage2D",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/gpu.cpp",
+      "target": "function:22-鼠标操作/gpu/gpu.cpp:texParameter",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/gpu.cpp",
+      "target": "function:22-鼠标操作/gpu/gpu.cpp:drawElement",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/gpu.cpp",
+      "target": "function:22-鼠标操作/gpu/gpu.cpp:vertexShaderStage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/gpu.cpp",
+      "target": "function:22-鼠标操作/gpu/gpu.cpp:perspectiveDivision",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/gpu.cpp",
+      "target": "function:22-鼠标操作/gpu/gpu.cpp:trim",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/gpu.cpp",
+      "target": "function:22-鼠标操作/gpu/gpu.cpp:depthTest",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/gpu.cpp",
+      "target": "function:22-鼠标操作/gpu/gpu.cpp:blend",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/raster.cpp",
+      "target": "function:22-鼠标操作/gpu/raster.cpp:rasterize",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/raster.cpp",
+      "target": "function:22-鼠标操作/gpu/raster.cpp:rasterizeLine",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/raster.cpp",
+      "target": "function:22-鼠标操作/gpu/raster.cpp:interpolantLine",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/raster.cpp",
+      "target": "function:22-鼠标操作/gpu/raster.cpp:rasterizeTriangle",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/raster.cpp",
+      "target": "function:22-鼠标操作/gpu/raster.cpp:interpolantTriangle",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:22-鼠标操作/application/camera.h",
+      "target": "class:22-鼠标操作/application/camera.h:Camera",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/bufferObject.h",
+      "target": "class:22-鼠标操作/gpu/bufferObject.h:BufferObject",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/clipper.h",
+      "target": "class:22-鼠标操作/gpu/clipper.h:Clipper",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/gpu.h",
+      "target": "class:22-鼠标操作/gpu/gpu.h:GPU",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/raster.h",
+      "target": "class:22-鼠标操作/gpu/raster.h:Raster",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:22-鼠标操作/application/camera.cpp",
+      "target": "function:22-鼠标操作/application/camera.cpp:getPanDirectionBit",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:22-鼠标操作/application/camera.cpp",
+      "target": "function:22-鼠标操作/application/camera.cpp:onWheelScroll",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:22-鼠标操作/application/camera.cpp",
+      "target": "function:22-鼠标操作/application/camera.cpp:onMouseMove",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:22-鼠标操作/application/camera.cpp",
+      "target": "function:22-鼠标操作/application/camera.cpp:update",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:22-鼠标操作/global/base.h",
+      "target": "function:22-鼠标操作/global/base.h:RGBA",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/bufferObject.cpp",
+      "target": "function:22-鼠标操作/gpu/bufferObject.cpp:setBufferData",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/clipper.cpp",
+      "target": "function:22-鼠标操作/gpu/clipper.cpp:doClipSpace",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/clipper.cpp",
+      "target": "function:22-鼠标操作/gpu/clipper.cpp:sutherlandHodgman",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/clipper.cpp",
+      "target": "function:22-鼠标操作/gpu/clipper.cpp:intersect",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/clipper.cpp",
+      "target": "function:22-鼠标操作/gpu/clipper.cpp:cullFace",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/frameBuffer.cpp",
+      "target": "function:22-鼠标操作/gpu/frameBuffer.cpp:FrameBuffer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/gpu.cpp",
+      "target": "function:22-鼠标操作/gpu/gpu.cpp:~GPU",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/gpu.cpp",
+      "target": "function:22-鼠标操作/gpu/gpu.cpp:deleteBuffer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/gpu.cpp",
+      "target": "function:22-鼠标操作/gpu/gpu.cpp:bufferData",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/gpu.cpp",
+      "target": "function:22-鼠标操作/gpu/gpu.cpp:deleteVertexArray",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/gpu.cpp",
+      "target": "function:22-鼠标操作/gpu/gpu.cpp:vertexAttributePointer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/gpu.cpp",
+      "target": "function:22-鼠标操作/gpu/gpu.cpp:enable",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/gpu.cpp",
+      "target": "function:22-鼠标操作/gpu/gpu.cpp:disable",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/gpu.cpp",
+      "target": "function:22-鼠标操作/gpu/gpu.cpp:deleteTexture",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/gpu.cpp",
+      "target": "function:22-鼠标操作/gpu/gpu.cpp:texImage2D",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/gpu.cpp",
+      "target": "function:22-鼠标操作/gpu/gpu.cpp:texParameter",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/gpu.cpp",
+      "target": "function:22-鼠标操作/gpu/gpu.cpp:drawElement",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/gpu.cpp",
+      "target": "function:22-鼠标操作/gpu/gpu.cpp:vertexShaderStage",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/gpu.cpp",
+      "target": "function:22-鼠标操作/gpu/gpu.cpp:perspectiveDivision",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/gpu.cpp",
+      "target": "function:22-鼠标操作/gpu/gpu.cpp:trim",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/gpu.cpp",
+      "target": "function:22-鼠标操作/gpu/gpu.cpp:depthTest",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/gpu.cpp",
+      "target": "function:22-鼠标操作/gpu/gpu.cpp:blend",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/raster.cpp",
+      "target": "function:22-鼠标操作/gpu/raster.cpp:rasterize",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/raster.cpp",
+      "target": "function:22-鼠标操作/gpu/raster.cpp:rasterizeLine",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/raster.cpp",
+      "target": "function:22-鼠标操作/gpu/raster.cpp:interpolantLine",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/raster.cpp",
+      "target": "function:22-鼠标操作/gpu/raster.cpp:rasterizeTriangle",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:22-鼠标操作/gpu/raster.cpp",
+      "target": "function:22-鼠标操作/gpu/raster.cpp:interpolantTriangle",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:22-鼠标操作/gpu/gpu.cpp:bufferData",
+      "target": "function:22-鼠标操作/gpu/texture.cpp:setBufferData",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:22-鼠标操作/gpu/gpu.cpp:vertexAttributePointer",
+      "target": "function:22-鼠标操作/gpu/vao.cpp:set",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:22-鼠标操作/gpu/gpu.cpp:texImage2D",
+      "target": "function:22-鼠标操作/gpu/texture.cpp:setBufferData",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:22-鼠标操作/gpu/gpu.cpp:texParameter",
+      "target": "function:22-鼠标操作/gpu/texture.cpp:setParameter",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:22-鼠标操作/gpu/gpu.cpp:drawElement",
+      "target": "function:22-鼠标操作/gpu/shader/textureShader.cpp:fragmentShader",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:22-鼠标操作/gpu/gpu.cpp:vertexShaderStage",
+      "target": "function:22-鼠标操作/gpu/shader/textureShader.cpp:vertexShader",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

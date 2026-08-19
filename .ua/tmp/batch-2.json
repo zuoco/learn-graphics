@@ -1,0 +1,321 @@
+{
+  "batchIndex": 2,
+  "files": [
+    {
+      "path": "20-高级纹理/application/application.cpp",
+      "language": "cpp",
+      "sizeLines": 24,
+      "fileCategory": "code"
+    },
+    {
+      "path": "20-高级纹理/application/application.h",
+      "language": "c",
+      "sizeLines": 24,
+      "fileCategory": "code"
+    },
+    {
+      "path": "20-高级纹理/application/image.cpp",
+      "language": "cpp",
+      "sizeLines": 54,
+      "fileCategory": "code"
+    },
+    {
+      "path": "20-高级纹理/application/image.h",
+      "language": "c",
+      "sizeLines": 15,
+      "fileCategory": "code"
+    },
+    {
+      "path": "20-高级纹理/application/stb_image.h",
+      "language": "c",
+      "sizeLines": 7762,
+      "fileCategory": "code"
+    },
+    {
+      "path": "20-高级纹理/global/base.h",
+      "language": "c",
+      "sizeLines": 63,
+      "fileCategory": "code"
+    },
+    {
+      "path": "20-高级纹理/gpu/bufferObject.cpp",
+      "language": "cpp",
+      "sizeLines": 32,
+      "fileCategory": "code"
+    },
+    {
+      "path": "20-高级纹理/gpu/bufferObject.h",
+      "language": "c",
+      "sizeLines": 17,
+      "fileCategory": "code"
+    },
+    {
+      "path": "20-高级纹理/gpu/clipper.cpp",
+      "language": "cpp",
+      "sizeLines": 179,
+      "fileCategory": "code"
+    },
+    {
+      "path": "20-高级纹理/gpu/clipper.h",
+      "language": "c",
+      "sizeLines": 21,
+      "fileCategory": "code"
+    },
+    {
+      "path": "20-高级纹理/gpu/dataStructures.h",
+      "language": "c",
+      "sizeLines": 24,
+      "fileCategory": "code"
+    },
+    {
+      "path": "20-高级纹理/gpu/frameBuffer.cpp",
+      "language": "cpp",
+      "sizeLines": 29,
+      "fileCategory": "code"
+    },
+    {
+      "path": "20-高级纹理/gpu/frameBuffer.h",
+      "language": "c",
+      "sizeLines": 18,
+      "fileCategory": "code"
+    },
+    {
+      "path": "20-高级纹理/gpu/gpu.cpp",
+      "language": "cpp",
+      "sizeLines": 491,
+      "fileCategory": "code"
+    },
+    {
+      "path": "20-高级纹理/gpu/gpu.h",
+      "language": "c",
+      "sizeLines": 127,
+      "fileCategory": "code"
+    },
+    {
+      "path": "20-高级纹理/gpu/raster.cpp",
+      "language": "cpp",
+      "sizeLines": 187,
+      "fileCategory": "code"
+    },
+    {
+      "path": "20-高级纹理/gpu/raster.h",
+      "language": "c",
+      "sizeLines": 37,
+      "fileCategory": "code"
+    },
+    {
+      "path": "20-高级纹理/gpu/shader.cpp",
+      "language": "cpp",
+      "sizeLines": 38,
+      "fileCategory": "code"
+    },
+    {
+      "path": "20-高级纹理/gpu/shader.h",
+      "language": "c",
+      "sizeLines": 42,
+      "fileCategory": "code"
+    },
+    {
+      "path": "20-高级纹理/gpu/shader/defaultShader.cpp",
+      "language": "cpp",
+      "sizeLines": 35,
+      "fileCategory": "code"
+    },
+    {
+      "path": "20-高级纹理/gpu/shader/defaultShader.h",
+      "language": "c",
+      "sizeLines": 22,
+      "fileCategory": "code"
+    },
+    {
+      "path": "20-高级纹理/gpu/shader/textureShader.cpp",
+      "language": "cpp",
+      "sizeLines": 41,
+      "fileCategory": "code"
+    },
+    {
+      "path": "20-高级纹理/gpu/shader/textureShader.h",
+      "language": "c",
+      "sizeLines": 24,
+      "fileCategory": "code"
+    },
+    {
+      "path": "20-高级纹理/gpu/texture.cpp",
+      "language": "cpp",
+      "sizeLines": 132,
+      "fileCategory": "code"
+    },
+    {
+      "path": "20-高级纹理/gpu/texture.h",
+      "language": "c",
+      "sizeLines": 64,
+      "fileCategory": "code"
+    },
+    {
+      "path": "20-高级纹理/gpu/vao.cpp",
+      "language": "cpp",
+      "sizeLines": 31,
+      "fileCategory": "code"
+    },
+    {
+      "path": "20-高级纹理/gpu/vao.h",
+      "language": "c",
+      "sizeLines": 19,
+      "fileCategory": "code"
+    },
+    {
+      "path": "20-高级纹理/main.cpp",
+      "language": "cpp",
+      "sizeLines": 225,
+      "fileCategory": "code"
+    },
+    {
+      "path": "20-高级纹理/math/math.h",
+      "language": "c",
+      "sizeLines": 4,
+      "fileCategory": "code"
+    },
+    {
+      "path": "20-高级纹理/math/mathFunctions.h",
+      "language": "c",
+      "sizeLines": 526,
+      "fileCategory": "code"
+    },
+    {
+      "path": "20-高级纹理/math/matrix.h",
+      "language": "c",
+      "sizeLines": 209,
+      "fileCategory": "code"
+    },
+    {
+      "path": "20-高级纹理/math/vector.h",
+      "language": "c",
+      "sizeLines": 322,
+      "fileCategory": "code"
+    }
+  ],
+  "batchImportData": {
+    "20-高级纹理/application/application.cpp": [
+      "20-高级纹理/application/application.h"
+    ],
+    "20-高级纹理/application/application.h": [
+      "20-高级纹理/global/base.h"
+    ],
+    "20-高级纹理/application/image.cpp": [
+      "20-高级纹理/application/image.h",
+      "20-高级纹理/application/stb_image.h"
+    ],
+    "20-高级纹理/application/image.h": [
+      "20-高级纹理/global/base.h"
+    ],
+    "20-高级纹理/application/stb_image.h": [],
+    "20-高级纹理/global/base.h": [],
+    "20-高级纹理/gpu/bufferObject.cpp": [
+      "20-高级纹理/gpu/bufferObject.h"
+    ],
+    "20-高级纹理/gpu/bufferObject.h": [
+      "20-高级纹理/global/base.h"
+    ],
+    "20-高级纹理/gpu/clipper.cpp": [
+      "20-高级纹理/gpu/clipper.h",
+      "20-高级纹理/math/math.h"
+    ],
+    "20-高级纹理/gpu/clipper.h": [
+      "20-高级纹理/gpu/dataStructures.h"
+    ],
+    "20-高级纹理/gpu/dataStructures.h": [
+      "20-高级纹理/global/base.h",
+      "20-高级纹理/math/math.h"
+    ],
+    "20-高级纹理/gpu/frameBuffer.cpp": [
+      "20-高级纹理/gpu/frameBuffer.h"
+    ],
+    "20-高级纹理/gpu/frameBuffer.h": [
+      "20-高级纹理/global/base.h"
+    ],
+    "20-高级纹理/gpu/gpu.cpp": [
+      "20-高级纹理/gpu/clipper.h",
+      "20-高级纹理/gpu/gpu.h",
+      "20-高级纹理/gpu/raster.h"
+    ],
+    "20-高级纹理/gpu/gpu.h": [
+      "20-高级纹理/global/base.h",
+      "20-高级纹理/gpu/bufferObject.h",
+      "20-高级纹理/gpu/dataStructures.h",
+      "20-高级纹理/gpu/frameBuffer.h",
+      "20-高级纹理/gpu/shader.h",
+      "20-高级纹理/gpu/texture.h",
+      "20-高级纹理/gpu/vao.h",
+      "20-高级纹理/math/math.h"
+    ],
+    "20-高级纹理/gpu/raster.cpp": [
+      "20-高级纹理/gpu/dataStructures.h",
+      "20-高级纹理/gpu/raster.h",
+      "20-高级纹理/math/math.h"
+    ],
+    "20-高级纹理/gpu/raster.h": [
+      "20-高级纹理/global/base.h",
+      "20-高级纹理/gpu/dataStructures.h"
+    ],
+    "20-高级纹理/gpu/shader.cpp": [
+      "20-高级纹理/gpu/shader.h"
+    ],
+    "20-高级纹理/gpu/shader.h": [
+      "20-高级纹理/global/base.h",
+      "20-高级纹理/gpu/bufferObject.h",
+      "20-高级纹理/gpu/dataStructures.h",
+      "20-高级纹理/gpu/texture.h"
+    ],
+    "20-高级纹理/gpu/shader/defaultShader.cpp": [
+      "20-高级纹理/gpu/shader/defaultShader.h"
+    ],
+    "20-高级纹理/gpu/shader/defaultShader.h": [
+      "20-高级纹理/gpu/shader.h",
+      "20-高级纹理/math/math.h"
+    ],
+    "20-高级纹理/gpu/shader/textureShader.cpp": [
+      "20-高级纹理/gpu/shader/textureShader.h"
+    ],
+    "20-高级纹理/gpu/shader/textureShader.h": [
+      "20-高级纹理/gpu/shader.h",
+      "20-高级纹理/math/math.h"
+    ],
+    "20-高级纹理/gpu/texture.cpp": [
+      "20-高级纹理/gpu/texture.h",
+      "20-高级纹理/math/math.h"
+    ],
+    "20-高级纹理/gpu/texture.h": [
+      "20-高级纹理/global/base.h",
+      "20-高级纹理/math/math.h"
+    ],
+    "20-高级纹理/gpu/vao.cpp": [
+      "20-高级纹理/gpu/vao.h"
+    ],
+    "20-高级纹理/gpu/vao.h": [
+      "20-高级纹理/global/base.h",
+      "20-高级纹理/gpu/dataStructures.h"
+    ],
+    "20-高级纹理/main.cpp": [
+      "20-高级纹理/application/application.h",
+      "20-高级纹理/application/image.h",
+      "20-高级纹理/gpu/dataStructures.h",
+      "20-高级纹理/gpu/gpu.h",
+      "20-高级纹理/gpu/shader/textureShader.h"
+    ],
+    "20-高级纹理/math/math.h": [
+      "20-高级纹理/math/mathFunctions.h",
+      "20-高级纹理/math/matrix.h",
+      "20-高级纹理/math/vector.h"
+    ],
+    "20-高级纹理/math/mathFunctions.h": [
+      "20-高级纹理/global/base.h",
+      "20-高级纹理/math/matrix.h",
+      "20-高级纹理/math/vector.h"
+    ],
+    "20-高级纹理/math/matrix.h": [
+      "20-高级纹理/math/vector.h"
+    ],
+    "20-高级纹理/math/vector.h": []
+  },
+  "neighborMap": {}
+}

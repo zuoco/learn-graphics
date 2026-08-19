@@ -1,0 +1,359 @@
+{
+  "nodes": [
+    {
+      "id": "file:16-透视校正/application/application.cpp",
+      "type": "file",
+      "name": "application.cpp",
+      "filePath": "16-透视校正/application/application.cpp",
+      "summary": "Application 类的构造函数和析构函数实现，负责应用窗口的初始化和销毁。",
+      "tags": ["entry-point", "application-layer", "initialization"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:16-透视校正/application/application.h",
+      "type": "file",
+      "name": "application.h",
+      "filePath": "16-透视校正/application/application.h",
+      "summary": "Application 类的头文件，定义应用窗口基类，提供窗口尺寸获取和单例管理功能。",
+      "tags": ["type-definition", "application-layer", "singleton"],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:16-透视校正/application/application.h:Application",
+      "type": "class",
+      "name": "Application",
+      "filePath": "16-透视校正/application/application.h",
+      "lineRange": [6, 19],
+      "summary": "应用窗口基类，采用单例模式管理窗口实例，提供获取窗口宽度和高度的接口。",
+      "tags": ["singleton", "application-layer", "window-management"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:16-透视校正/application/image.cpp",
+      "type": "file",
+      "name": "image.cpp",
+      "filePath": "16-透视校正/application/image.cpp",
+      "summary": "Image 类的实现文件，封装图像数据的创建、存储和销毁逻辑，支持从内存数据构造图像。",
+      "tags": ["data-model", "image-processing", "resource-management"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:16-透视校正/application/image.h",
+      "type": "file",
+      "name": "image.h",
+      "filePath": "16-透视校正/application/image.h",
+      "summary": "Image 类的头文件，定义图像数据结构，包含宽高和像素数据指针。",
+      "tags": ["type-definition", "image-processing", "data-model"],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:16-透视校正/application/image.h:Image",
+      "type": "class",
+      "name": "Image",
+      "filePath": "16-透视校正/application/image.h",
+      "lineRange": [4, 16],
+      "summary": "图像数据类，管理图像的宽度、高度和像素数据，提供工厂方法创建和销毁图像资源。",
+      "tags": ["data-model", "image-processing", "resource-management"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:16-透视校正/application/stb_image.h",
+      "type": "file",
+      "name": "stb_image.h",
+      "filePath": "16-透视校正/application/stb_image.h",
+      "summary": "第三方单头文件图像加载库，支持 JPEG、PNG、BMP、GIF 等多种格式的解码，是业界广泛使用的轻量级图像 I/O 方案。",
+      "tags": ["third-party", "image-processing", "library"],
+      "complexity": "complex",
+      "languageNotes": "典型的单头文件（single-header）C 库设计，通过 STB_IMAGE_IMPLEMENTATION 宏控制实现的编译。"
+    },
+    {
+      "id": "file:16-透视校正/global/base.h",
+      "type": "file",
+      "name": "base.h",
+      "filePath": "16-透视校正/global/base.h",
+      "summary": "全局基础类型定义文件，定义 RGBA 颜色结构体和基础数据类型别名，作为整个渲染器的公共依赖。",
+      "tags": ["type-definition", "global", "color"],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:16-透视校正/global/base.h:RGBA",
+      "type": "class",
+      "name": "RGBA",
+      "filePath": "16-透视校正/global/base.h",
+      "lineRange": [16, 33],
+      "summary": "RGBA 颜色结构体，以 BGRA 内存布局存储蓝、绿、红、透明度四个分量，兼容常见图像格式的像素排列。",
+      "tags": ["data-model", "color", "pixel-format"],
+      "complexity": "simple",
+      "languageNotes": "使用 BGRA 内存排列顺序，与 Windows BMP 和 stb_image 的默认输出格式一致。"
+    },
+    {
+      "id": "file:16-透视校正/gpu/bufferObject.cpp",
+      "type": "file",
+      "name": "bufferObject.cpp",
+      "filePath": "16-透视校正/gpu/bufferObject.cpp",
+      "summary": "BufferObject 类的实现，管理 GPU 缓冲区对象的数据分配和内存拷贝操作。",
+      "tags": ["gpu-resource", "buffer-management", "memory"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:16-透视校正/gpu/bufferObject.h",
+      "type": "file",
+      "name": "bufferObject.h",
+      "filePath": "16-透视校正/gpu/bufferObject.h",
+      "summary": "BufferObject 类的头文件，定义 GPU 缓冲区对象接口，用于存储顶点和索引数据。",
+      "tags": ["type-definition", "gpu-resource", "buffer-management"],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:16-透视校正/gpu/bufferObject.h:BufferObject",
+      "type": "class",
+      "name": "BufferObject",
+      "filePath": "16-透视校正/gpu/bufferObject.h",
+      "lineRange": [4, 18],
+      "summary": "GPU 缓冲区对象类，模拟 OpenGL 的 VBO/EBO，管理缓冲区大小和数据存储，支持数据上传和大小查询。",
+      "tags": ["gpu-resource", "buffer-management", "opengl-simulation"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:16-透视校正/gpu/dataStructures.h",
+      "type": "file",
+      "name": "dataStructures.h",
+      "filePath": "16-透视校正/gpu/dataStructures.h",
+      "summary": "GPU 管线核心数据结构定义，包含顶点属性绑定描述、顶点着色器输出和片段着色器输出结构。",
+      "tags": ["type-definition", "gpu-pipeline", "data-structures"],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:16-透视校正/gpu/dataStructures.h:BindingDescription",
+      "type": "class",
+      "name": "BindingDescription",
+      "filePath": "16-透视校正/gpu/dataStructures.h",
+      "lineRange": [8, 13],
+      "summary": "顶点属性绑定描述结构体，记录 VBO ID、单个属性的分量大小、步长和偏移量，对应 OpenGL 的 glVertexAttribPointer 参数。",
+      "tags": ["gpu-pipeline", "vertex-attribute", "opengl-simulation"],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:16-透视校正/gpu/dataStructures.h:VsOutput",
+      "type": "class",
+      "name": "VsOutput",
+      "filePath": "16-透视校正/gpu/dataStructures.h",
+      "lineRange": [15, 27],
+      "summary": "顶点着色器输出结构体，包含裁剪空间位置、透视校正因子（1/w）、颜色和纹理坐标，在透视校正中起关键作用。",
+      "tags": ["gpu-pipeline", "vertex-shader", "perspective-correction"],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:16-透视校正/gpu/dataStructures.h:FsOutput",
+      "type": "class",
+      "name": "FsOutput",
+      "filePath": "16-透视校正/gpu/dataStructures.h",
+      "lineRange": [29, 33],
+      "summary": "片段着色器输出结构体，包含像素位置、深度值和最终颜色，用于帧缓冲写入。",
+      "tags": ["gpu-pipeline", "fragment-shader", "pixel-output"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:16-透视校正/gpu/frameBuffer.cpp",
+      "type": "file",
+      "name": "frameBuffer.cpp",
+      "filePath": "16-透视校正/gpu/frameBuffer.cpp",
+      "summary": "FrameBuffer 类的实现，负责帧缓冲区的创建和内存分配，支持外部缓冲区绑定。",
+      "tags": ["gpu-resource", "frame-buffer", "render-target"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:16-透视校正/gpu/frameBuffer.h",
+      "type": "file",
+      "name": "frameBuffer.h",
+      "filePath": "16-透视校正/gpu/frameBuffer.h",
+      "summary": "FrameBuffer 类的头文件，定义帧缓冲区接口，管理颜色缓冲和深度信息。",
+      "tags": ["type-definition", "frame-buffer", "render-target"],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:16-透视校正/gpu/frameBuffer.h:FrameBuffer",
+      "type": "class",
+      "name": "FrameBuffer",
+      "filePath": "16-透视校正/gpu/frameBuffer.h",
+      "lineRange": [8, 18],
+      "summary": "帧缓冲区类，模拟 OpenGL 的 FBO，管理颜色缓冲区的宽高和像素数据存储。",
+      "tags": ["gpu-resource", "frame-buffer", "opengl-simulation"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:16-透视校正/gpu/gpu.cpp",
+      "type": "file",
+      "name": "gpu.cpp",
+      "filePath": "16-透视校正/gpu/gpu.cpp",
+      "summary": "GPU 类的核心实现，模拟完整的 OpenGL ES 图形管线，包括缓冲区管理、顶点处理、透视除法、屏幕映射和绘制调用。本章新增透视校正（perspective correction）逻辑。",
+      "tags": ["gpu-pipeline", "rendering", "perspective-correction", "opengl-simulation"],
+      "complexity": "complex",
+      "languageNotes": "drawElement 方法实现了完整的渲染管线流程：顶点着色→裁剪→透视除法→屏幕映射→光栅化→片段着色。新增 perspectiveRecover 方法用于在光栅化前恢复透视校正所需的 1/w 信息。"
+    },
+    {
+      "id": "file:16-透视校正/gpu/gpu.h",
+      "type": "file",
+      "name": "gpu.h",
+      "filePath": "16-透视校正/gpu/gpu.h",
+      "summary": "GPU 类的头文件，定义软件光栅化器的核心接口，包含 VBO/VAO/EBO 管理、着色器绑定和绘制调用等 OpenGL 风格 API。",
+      "tags": ["type-definition", "gpu-pipeline", "opengl-simulation", "singleton"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:16-透视校正/gpu/gpu.h:GPU",
+      "type": "class",
+      "name": "GPU",
+      "filePath": "16-透视校正/gpu/gpu.h",
+      "lineRange": [13, 90],
+      "summary": "软件 GPU 核心类，采用单例模式，模拟 OpenGL ES 的完整图形管线状态机，管理缓冲区对象、顶点数组对象、着色器程序和帧缓冲区。本章重点实现透视校正的完整流程。",
+      "tags": ["gpu-pipeline", "singleton", "state-machine", "opengl-simulation"],
+      "complexity": "complex",
+      "languageNotes": "类内部维护缓冲区映射表（mBufferMap）和 VAO 映射表（mVaoMap），通过 ID 索引模拟 OpenGL 的对象命名机制。"
+    },
+    {
+      "id": "function:16-透视校正/gpu/gpu.cpp:drawElement",
+      "type": "function",
+      "name": "drawElement",
+      "filePath": "16-透视校正/gpu/gpu.cpp",
+      "lineRange": [157, 231],
+      "summary": "核心绘制调用实现，执行完整的渲染管线：获取 VAO 绑定信息、顶点着色、裁剪、透视除法、屏幕映射、光栅化和片段着色。本章新增透视校正恢复步骤。",
+      "tags": ["rendering", "draw-call", "gpu-pipeline", "perspective-correction"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:16-透视校正/gpu/gpu.cpp:vertexShaderStage",
+      "type": "function",
+      "name": "vertexShaderStage",
+      "filePath": "16-透视校正/gpu/gpu.cpp",
+      "lineRange": [234, 260],
+      "summary": "顶点着色器阶段，遍历索引数组，从 VBO 中提取顶点属性数据，调用用户自定义的顶点着色器处理每个顶点。",
+      "tags": ["vertex-shader", "gpu-pipeline", "attribute-fetching"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:16-透视校正/gpu/gpu.cpp:perspectiveDivision",
+      "type": "function",
+      "name": "perspectiveDivision",
+      "filePath": "16-透视校正/gpu/gpu.cpp",
+      "lineRange": [265, 282],
+      "summary": "透视除法实现，将裁剪空间坐标除以 w 分量转换到 NDC 空间，同时保存 1/w 用于后续透视校正插值。",
+      "tags": ["perspective-division", "coordinate-transform", "gpu-pipeline"],
+      "complexity": "moderate",
+      "languageNotes": "透视除法是透视投影的关键步骤，此处保存的 1/w 值将在光栅化阶段用于属性的透视校正插值。"
+    },
+    {
+      "id": "function:16-透视校正/gpu/gpu.cpp:perspectiveRecover",
+      "type": "function",
+      "name": "perspectiveRecover",
+      "filePath": "16-透视校正/gpu/gpu.cpp",
+      "lineRange": [286, 289],
+      "summary": "透视校正恢复，在光栅化之后将属性乘以 1/w，为片段着色器阶段的透视校正做准备。",
+      "tags": ["perspective-correction", "gpu-pipeline", "attribute-processing"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:16-透视校正/gpu/gpu.cpp:trim",
+      "type": "function",
+      "name": "trim",
+      "filePath": "16-透视校正/gpu/gpu.cpp",
+      "lineRange": [300, 328],
+      "summary": "视口裁剪函数，将超出屏幕范围的顶点裁剪到可视区域内，防止光栅化阶段的越界访问。",
+      "tags": ["clipping", "viewport", "gpu-pipeline"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:16-透视校正/math/mathFunctions.h",
+      "type": "file",
+      "name": "mathFunctions.h",
+      "filePath": "16-透视校正/math/mathFunctions.h",
+      "summary": "数学函数库，提供向量和矩阵的运算函数，包括线性插值（lerp）、点积、叉积、长度、归一化、矩阵变换（缩放、平移、旋转）和投影矩阵（正交、透视、屏幕映射）。",
+      "tags": ["math", "utility", "linear-algebra", "transformation"],
+      "complexity": "complex",
+      "languageNotes": "大量使用 C++ 模板和函数重载，为 float/double 和 RGBA 类型提供统一的数学运算接口。perspective 和 screenMatrix 函数是本章透视校正的数学基础。"
+    },
+    {
+      "id": "function:16-透视校正/math/mathFunctions.h:perspective",
+      "type": "function",
+      "name": "perspective",
+      "filePath": "16-透视校正/math/mathFunctions.h",
+      "lineRange": [493, 504],
+      "summary": "构建透视投影矩阵，根据视场角（FOV）、宽高比和近远裁剪面参数生成标准的透视投影变换矩阵。",
+      "tags": ["projection", "perspective", "matrix-transform"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:16-透视校正/math/mathFunctions.h:inverse",
+      "type": "function",
+      "name": "inverse",
+      "filePath": "16-透视校正/math/mathFunctions.h",
+      "lineRange": [296, 375],
+      "summary": "4x4 矩阵求逆函数，通过伴随矩阵法计算逆矩阵，用于视图矩阵的计算。",
+      "tags": ["matrix-operation", "linear-algebra", "utility"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:16-透视校正/math/matrix.h",
+      "type": "file",
+      "name": "matrix.h",
+      "filePath": "16-透视校正/math/matrix.h",
+      "summary": "矩阵类模板定义，提供 3x3 和 4x4 矩阵的数据结构和基本运算，包括矩阵乘法、转置、行列访问和单位矩阵初始化。",
+      "tags": ["type-definition", "math", "linear-algebra", "matrix"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:16-透视校正/math/vector.h",
+      "type": "file",
+      "name": "vector.h",
+      "filePath": "16-透视校正/math/vector.h",
+      "summary": "向量类模板定义，提供 2D、3D 和 4D 向量的数据结构和基本运算，包括加减乘除、取反、下标访问等操作符重载。",
+      "tags": ["type-definition", "math", "linear-algebra", "vector"],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {"source": "file:16-透视校正/application/application.cpp", "target": "file:16-透视校正/application/application.h", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:16-透视校正/application/application.h", "target": "file:16-透视校正/global/base.h", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:16-透视校正/application/image.cpp", "target": "file:16-透视校正/application/image.h", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:16-透视校正/application/image.cpp", "target": "file:16-透视校正/application/stb_image.h", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:16-透视校正/application/image.h", "target": "file:16-透视校正/global/base.h", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:16-透视校正/gpu/bufferObject.cpp", "target": "file:16-透视校正/gpu/bufferObject.h", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:16-透视校正/gpu/bufferObject.h", "target": "file:16-透视校正/global/base.h", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:16-透视校正/gpu/frameBuffer.cpp", "target": "file:16-透视校正/gpu/frameBuffer.h", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:16-透视校正/gpu/frameBuffer.h", "target": "file:16-透视校正/global/base.h", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:16-透视校正/gpu/gpu.cpp", "target": "file:16-透视校正/gpu/clipper.h", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:16-透视校正/gpu/gpu.cpp", "target": "file:16-透视校正/gpu/gpu.h", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:16-透视校正/gpu/gpu.cpp", "target": "file:16-透视校正/gpu/raster.h", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:16-透视校正/gpu/gpu.h", "target": "file:16-透视校正/application/application.h", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:16-透视校正/gpu/gpu.h", "target": "file:16-透视校正/global/base.h", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:16-透视校正/gpu/gpu.h", "target": "file:16-透视校正/gpu/bufferObject.h", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:16-透视校正/gpu/gpu.h", "target": "file:16-透视校正/gpu/dataStructures.h", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:16-透视校正/gpu/gpu.h", "target": "file:16-透视校正/gpu/frameBuffer.h", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:16-透视校正/gpu/gpu.h", "target": "file:16-透视校正/gpu/shader.h", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:16-透视校正/gpu/gpu.h", "target": "file:16-透视校正/gpu/vao.h", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:16-透视校正/gpu/gpu.h", "target": "file:16-透视校正/math/math.h", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:16-透视校正/math/mathFunctions.h", "target": "file:16-透视校正/global/base.h", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:16-透视校正/math/mathFunctions.h", "target": "file:16-透视校正/math/matrix.h", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:16-透视校正/math/mathFunctions.h", "target": "file:16-透视校正/math/vector.h", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:16-透视校正/math/math.h", "target": "file:16-透视校正/math/mathFunctions.h", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:16-透视校正/math/math.h", "target": "file:16-透视校正/math/matrix.h", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:16-透视校正/math/math.h", "target": "file:16-透视校正/math/vector.h", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:16-透视校正/math/matrix.h", "target": "file:16-透视校正/math/vector.h", "type": "imports", "direction": "forward", "weight": 0.7},
+    {"source": "file:16-透视校正/application/application.h", "target": "class:16-透视校正/application/application.h:Application", "type": "contains", "direction": "forward", "weight": 1.0},
+    {"source": "file:16-透视校正/application/image.h", "target": "class:16-透视校正/application/image.h:Image", "type": "contains", "direction": "forward", "weight": 1.0},
+    {"source": "file:16-透视校正/global/base.h", "target": "class:16-透视校正/global/base.h:RGBA", "type": "contains", "direction": "forward", "weight": 1.0},
+    {"source": "file:16-透视校正/gpu/bufferObject.h", "target": "class:16-透视校正/gpu/bufferObject.h:BufferObject", "type": "contains", "direction": "forward", "weight": 1.0},
+    {"source": "file:16-透视校正/gpu/dataStructures.h", "target": "class:16-透视校正/gpu/dataStructures.h:BindingDescription", "type": "contains", "direction": "forward", "weight": 1.0},
+    {"source": "file:16-透视校正/gpu/dataStructures.h", "target": "class:16-透视校正/gpu/dataStructures.h:VsOutput", "type": "contains", "direction": "forward", "weight": 1.0},
+    {"source": "file:16-透视校正/gpu/dataStructures.h", "target": "class:16-透视校正/gpu/dataStructures.h:FsOutput", "type": "contains", "direction": "forward", "weight": 1.0},
+    {"source": "file:16-透视校正/gpu/frameBuffer.h", "target": "class:16-透视校正/gpu/frameBuffer.h:FrameBuffer", "type": "contains", "direction": "forward", "weight": 1.0},
+    {"source": "file:16-透视校正/gpu/gpu.h", "target": "class:16-透视校正/gpu/gpu.h:GPU", "type": "contains", "direction": "forward", "weight": 1.0},
+    {"source": "file:16-透视校正/gpu/gpu.cpp", "target": "function:16-透视校正/gpu/gpu.cpp:drawElement", "type": "contains", "direction": "forward", "weight": 1.0},
+    {"source": "file:16-透视校正/gpu/gpu.cpp", "target": "function:16-透视校正/gpu/gpu.cpp:vertexShaderStage", "type": "contains", "direction": "forward", "weight": 1.0},
+    {"source": "file:16-透视校正/gpu/gpu.cpp", "target": "function:16-透视校正/gpu/gpu.cpp:perspectiveDivision", "type": "contains", "direction": "forward", "weight": 1.0},
+    {"source": "file:16-透视校正/gpu/gpu.cpp", "target": "function:16-透视校正/gpu/gpu.cpp:perspectiveRecover", "type": "contains", "direction": "forward", "weight": 1.0},
+    {"source": "file:16-透视校正/gpu/gpu.cpp", "target": "function:16-透视校正/gpu/gpu.cpp:trim", "type": "contains", "direction": "forward", "weight": 1.0},
+    {"source": "file:16-透视校正/math/mathFunctions.h", "target": "function:16-透视校正/math/mathFunctions.h:perspective", "type": "contains", "direction": "forward", "weight": 1.0},
+    {"source": "file:16-透视校正/math/mathFunctions.h", "target": "function:16-透视校正/math/mathFunctions.h:inverse", "type": "contains", "direction": "forward", "weight": 1.0}
+  ]
+}
